@@ -21,8 +21,8 @@
 ### hillpow(infitary)
 .https://hillpow-gdp.aliexpress.com/store/2184116
 .https://www.aliexpress.com/store/5246058
-https://www.aliexpress.com/store/1859798
-https://www.aliexpress.com/store/1491927
+.https://www.aliexpress.com/store/1859798
+.https://www.aliexpress.com/store/1491927
 
 ### ezt
 .https://www.aliexpress.com/store/5491050
