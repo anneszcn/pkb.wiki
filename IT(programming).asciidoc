@@ -1,10 +1,11 @@
 跳表skiplist
+
 int RandomLevel(void)
 {
-	int layer=0;
+    int layer=0;
 	
-	srand(time(0));
-	while (rand()%2) layer++;
+    srand(time(0));
+    while (rand()%2) layer++;
 	
-	return layer;
+    return layer;
 }
