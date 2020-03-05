@@ -61,8 +61,12 @@ CO<sub>2</sub>
   列表项2  
   ...  
   列表项n  
-</details>  
-10. 表格  
-11. 注释  
+</details>
+10. 复选框  
+[x] Finish my changes  
+[] Push my comments to GitHub  
+[] Open a pull request  
+11. 表格  
+12. 注释  
 三个单引号放在文本两边  
 '''Hi,are you ok?'''  
