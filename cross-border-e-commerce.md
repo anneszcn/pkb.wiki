@@ -3,9 +3,12 @@
 <details>
   <summary>aliexpress</summary>
   
-  top brand  
-. [junsun](https://junsun.aliexpress.com/store/1182006)  
-. [qss](https://okqss.aliexpress.com/store/916581)  
+<details>
+  <summary>top brand</summary>
+  
+  [junsun](https://junsun.aliexpress.com/store/1182006)  
+  [qss](https://okqss.aliexpress.com/store/916581)  
+</details> 
   zonestar  
   otf  
   hillpow(infitary)  
