@@ -7,7 +7,7 @@
   列表项1  
   列表项2  
   列表项3 跳表（skiplist）：插入结点占据层级  
-```
+``` c
 代码说明  
 int RandomLevel(void)
 {
@@ -33,7 +33,7 @@ int RandomLevel(void)
 </details>
  ---
 跳表（skiplist）：插入结点占据层级
-```
+``` c
 int RandomLevel(void)
 {
     int layer=0;
@@ -50,18 +50,5 @@ int RandomLevel(void)
 
     int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;int a,b,c;  
 
-***
-int KimLarsen(int y,int m,int d)
-{
-	if (m==1 || m==2) {
-		y--;
-		m += 12;
-	}
-	
-	return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;
-}
-***
-
-int KimLarsen(int y,int m,int d) {if (m==1 || m==2) {y--;m += 12;}return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;}
     
     
