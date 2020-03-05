@@ -38,12 +38,92 @@ a-b=a+2<sup>n</sup>-b
 <details>
   <summary>c</summary>
 
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> are supported
-- [x] list syntax is required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
- 
+- 位运算
+``` c
+/**
+    判断奇偶性 
+*/
+int Parity(int n)
+{
+    /*
+      0010    1111          
+      0001    0001
+    */
+	
+    return n & 1;
+}
 
+/**
+    求绝对值 
+*/
+int FastAbs(int n)
+{
+    return n ^ (n >> 31) - (n >> 31);
+ /* 
+   对负数：异或即取反   -(-1)=+1
+    n>>31=11...11算术右移- (n >> 31)
+    n^(n>>31)=n^11...11 =-(-1)
+             =  取反   + 1
+              ------------
+              即：[负数的补码]再取补码=对应的正数 
+ */
+}
+
+/**
+    去掉（二进制）最右边的1 
+*/
+int RemoveRightOne(int n)
+{
+    return n & (n-1);
+}
+
+/**
+    统计（二进制）中有多少个1 
+*/
+int GetNumberOfOne(int n)
+{
+    int res=0;
+    while (n) {
+        res++;
+    	n &= n-1;
+    }
+
+    return res;
+}
+
+/**
+    判断一个数是不是2的幂
+    原理：2的幂，其二进制只有一个1
+*/
+int IsPowerof2(int n)
+{
+	return ((n&(n-1))==0)&&(n!=0); /* 排除0 */
+}
+
+/**
+    求不大于n的最大2次幂
+    例：15->8;17->16...
+*/
+int GetMax2Power(int n)
+{
+    int res;
+
+    while (n) {
+	res=n;    /* res保存位运算（去掉最右边的1）之前的值 */
+    	n &= n-1; /* 当循环至最左边的1去掉得0退出循环，res保存此前仅最左边/高位为1的值 */
+    }
+	
+    return res;
+}
+
+/**
+    符号函数sign
+*/
+int sign(int n)
+{
+	return !!n - (((unsigned)n >> 31) << 1); 
+}
+```
 - 列表项2    
 </details>
 
@@ -90,7 +170,7 @@ void GetCurrentTime(void)
 }
 ```
 - 跳表插入时占据层数
-```c
+``` c
 /** 
     随机法确定占据层数
 */
