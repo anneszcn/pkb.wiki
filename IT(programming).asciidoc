@@ -1,4 +1,0 @@
-跳表skiplist  
-插入结点提升层级 RandomLevel:while (rand()%2) layer++;
-
- 
