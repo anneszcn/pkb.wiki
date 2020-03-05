@@ -63,9 +63,9 @@ CO<sub>2</sub>
   列表项n  
 </details>
 10. 复选框  
-[x] Finish my changes  
-[] Push my comments to GitHub  
-[] Open a pull request  
+- [x] Finish my changes  
+- [ ] Push my comments to GitHub  
+- [ ] Open a pull request  
 11. 表格  
 12. 注释  
 三个单引号放在文本两边  
