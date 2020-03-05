@@ -12,5 +12,9 @@ Welcome to the pkb wiki!
 [GitHub](https://github.com)  
 [i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
 3. 字体、上下标等  
-**粗体**
-*斜体*
+**粗体**  
+*斜体*  
+2<sup>n</sup>  
+CO<sub>2</sub>  
+~~删除线~~  
+<u>下划线</u>  
