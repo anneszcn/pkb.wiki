@@ -16,7 +16,7 @@
   - [otfplus](https://www.aliexpress.com/store/4690009)  
   - [kim](https://www.aliexpress.com/store/3224148)  
   - [jane](https://pluseyepro.aliexpress.com/store/3107090)   
--  hillpow(infitary)  
+- hillpow(infitary)  
   - [DD car lights](https://hillpow-gdp.aliexpress.com/store/2184116)  
   - [hillpow official](https://www.aliexpress.com/store/5246058)  
   - [infitary VIP](https://www.aliexpress.com/store/1859798)  
