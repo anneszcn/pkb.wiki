@@ -58,11 +58,12 @@ a-b=a+2<sup>n</sup>-b
   <summary>algorithm</summary>
   
 - Kim Larsen公式 
-```
+``` c
 /**
- *  Kim Larsen公式 
- *  由年月日确定星期几
-/*  用 0 - 6 表示星期1 ~ 7 */
+    Kim Larsen公式 
+    由年月日确定星期几
+    用 0 - 6 表示星期1 ~ 7
+*/
 int KimLarsen(int y,int m,int d)
 {
 	if (m==1 || m==2) {
