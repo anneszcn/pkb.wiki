@@ -37,6 +37,13 @@
 <details>
   <summary>English</summary>
   
-列表项1  
-列表项2    
+- 列表项1  
+- 列表项2    
+</details>
+
+<details>
+  <summary>other</summary>
+  
+- 列表项1  
+- 列表项2    
 </details>
