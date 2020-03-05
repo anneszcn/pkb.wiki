@@ -72,6 +72,7 @@ CO<sub>2</sub>
  - [x] This is a complete item  
  - [ ] This is an incomplete item  
   3. 表格  
-`:Left-aligned`| `:Center-aligned:`|`Right-aligned:`  
+|:---|:---:|---:|  
+|Left-aligned|Center-aligned|Right-aligned|  
   4. 公式
 [插入公式](https://blog.csdn.net/dta0502/article/details/92642634)  
