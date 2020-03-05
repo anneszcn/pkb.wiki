@@ -50,14 +50,29 @@ a-b=a+2<sup>n</sup>-b
 <details>
   <summary>data structure</summary>
   
-- 列表项1  
+- 列表项1 
 - 列表项2    
 </details>
 
 <details>
   <summary>algorithm</summary>
   
-- 列表项1  
+- Kim Larsen公式 
+```
+/**
+ *  Kim Larsen公式 
+ *  由年月日确定星期几
+/*  用 0 - 6 表示星期1 ~ 7 */
+int KimLarsen(int y,int m,int d)
+{
+	if (m==1 || m==2) {
+		y--;
+		m += 12;
+	}
+	
+	return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;
+}
+``` 
 - 列表项2    
 </details>
 
