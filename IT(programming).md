@@ -1,7 +1,11 @@
 # 算法（功能模块、函数）  
-100=10 <sup>2</sup>
-CO<sub>2</sub>
-<u>下划内容</u>
+100=10 <sup>2</sup>  
+CO<sub>2</sub>  
+<u>下划内容</u>  
+
+**试验**  
+*试验*  
+~~试验~~  
 
 <details>
   <summary>下来列表</summary>
