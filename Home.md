@@ -2,7 +2,7 @@ Welcome to the pkb wiki!
 [Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199)
 
 模式选择：Markdown  
-1. 标题
+1. 标题  
 （注意：#后有一个空格）  
 `# 一级标题`  
 `## 二级标题`  
@@ -11,3 +11,6 @@ Welcome to the pkb wiki!
 2. 链接  
 [GitHub](https://github.com)  
 [i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
+3. 字体、上下标等  
+**粗体**
+*斜体*
