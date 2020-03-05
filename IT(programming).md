@@ -6,7 +6,20 @@
   
   列表项1  
   列表项2  
-  列表项3  
+  列表项3 跳表（skiplist）：插入结点占据层级  
+```
+int RandomLevel(void)
+{
+    int layer=0;
+	
+    srand(time(0));
+    while (rand()%2) layer++;
+
+    return layer;
+}
+```
+```
+``` 
   列表项4  
   列表项5  
 </details>
