@@ -1,5 +1,18 @@
 # platform
 
+<details>
+  <summary>aliexpress</summary>
+  
+  top brand  
+. [junsun](https://junsun.aliexpress.com/store/1182006)  
+. [qss](https://okqss.aliexpress.com/store/916581)  
+  zonestar  
+  otf  
+  hillpow(infitary)  
+  ezt  
+  amzaon  
+</details>
+```
 ## aliexpress
 
 ### top brand
@@ -36,3 +49,4 @@
 
 [JNET](www.j-net.cn)  
 [yw](www.yw56.com.cn)  
+```
