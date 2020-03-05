@@ -1,10 +1,7 @@
 Welcome to the pkb wiki!  
 [Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199)
 
-模式选择：Markdown  
-10. 复选框  
- - [x] This is a complete item  
- - [ ] This is an incomplete item  
+模式选择：Markdown   
 1. 标题  
 （注意：#后有一个空格）  
 `# 一级标题`  
@@ -71,7 +68,7 @@ CO<sub>2</sub>
 </details>
 10. 复选框  
  - [x] This is a complete item  
- - [ ] This is an incomplete item   
+ - [ ] This is an incomplete item  
 11. 表格  
 `:Left-aligned`| `:Center-aligned:`|`Right-aligned:`  
 12. 注释  
