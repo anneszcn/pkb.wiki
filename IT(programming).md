@@ -8,6 +8,7 @@
   列表项2  
   列表项3 跳表（skiplist）：插入结点占据层级  
 ```
+代码说明  
 int RandomLevel(void)
 {
     int layer=0;
