@@ -1,7 +1,7 @@
 <details>
   <summary>c</summary>
   
-<details>
+- <details>
   <summary>补码</summary>
   
 - 列表项1  
