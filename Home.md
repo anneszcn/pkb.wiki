@@ -67,6 +67,7 @@ CO<sub>2</sub>
 - [ ] Push my comments to GitHub  
 - [ ] Open a pull request  
 11. 表格  
+`:Left-aligned`| `:Center-aligned:`|`Right-aligned:`  
 12. 注释  
 三个单引号放在文本两边  
 '''Hi,are you ok?'''  
