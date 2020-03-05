@@ -54,8 +54,8 @@ CO<sub>2</sub>
 <details>
 <summary>下拉列表</summary>
   
-  列表项1
-  列表项2
-  ...
-  列表项n
+  列表项1  
+  列表项2  
+  ...  
+  列表项n  
 </details>
