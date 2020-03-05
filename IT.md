@@ -1,6 +1,10 @@
 <details>
   <summary>c</summary>
-  
+
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> are supported
+- [x] list syntax is required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
 [TOC]  
 - 计算机基础知识  
   - 补码  
