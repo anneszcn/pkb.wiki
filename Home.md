@@ -3,15 +3,11 @@ Welcome to the pkb wiki!
 
 模式选择：Markdown  
 1. 标题
-```
-（注意：#后有一个空格）
-# 一级标题
-## 一级标题
-### 一级标题
-#### 一级标题
-```
+（注意：#后有一个空格）  
+`# 一级标题`
+`## 一级标题`
+`### 一级标题`
+`#### 一级标题`
 2. 链接
-- 网址
-- 图片
--- 1
--- 2
+[GitHub](https://github.com)
+[i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)
