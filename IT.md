@@ -124,7 +124,24 @@ int sign(int n)
 	return !!n - (((unsigned)n >> 31) << 1); 
 }
 ```
-- 列表项2    
+- 最大公约数
+``` c
+/**
+    辗转相除法
+*/
+int gcd(int a,int b)
+{
+    int t=a%b;
+
+    while (t){
+        a=b;
+	b=t;
+	t=a%b;
+    }
+	
+    return b;
+}
+```    
 </details>
 
 <details>
