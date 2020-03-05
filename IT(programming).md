@@ -23,6 +23,13 @@ int RandomLevel(void)
 ``` 
   列表项4  
   列表项5  
+<details>
+  <summary>这里是下拉2</summary>
+  
+  这里是下拉内显示的内容1，记得先空一行
+  这里是下拉内显示的内容2，记得先空一行
+</details>
+  列表项6  
 </details>
  ---
 跳表（skiplist）：插入结点占据层级
