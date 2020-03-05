@@ -8,7 +8,6 @@ Welcome to the pkb wiki!
 `## 二级标题`  
 `### 三级标题`  
 `#### 四级标题`  
-```
-2. 链接
+2. 链接  
 [GitHub](https://github.com)  
-[i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)
+[i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
