@@ -1,15 +1,7 @@
 <details>
-  <summary>c</summary>
-
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> are supported
-- [x] list syntax is required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
-[TOC]  
-- 计算机基础知识  
-  - 补码  
-
-region{在计算机里面，整数是以补码形式存储的。 
+  <summary>补码</summary>
+  
+在计算机里面，整数是以补码形式存储的。 
 设字长n，则整数范围：[-2\^n,2^n -1]   
 最小负数100...00 只有补码，没有原码和反码。  
 
@@ -46,7 +38,17 @@ region{在计算机里面，整数是以补码形式存储的。
 a-b=a+2^n-b  
     若a>=b 则上式=a-b+2^n=a-b=[a-b]补（a-b>0,2^n溢出）  
     若a<b  则上式==2^n-(b-a)=[-(b-a)]补=[a-b]补（b-a>0  
-    综上恒有：[a]补+[-b]补=[a-b]补}  
+    综上恒有：[a]补+[-b]补=[a-b]补}     
+</details>
+
+<details>
+  <summary>c</summary>
+
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> are supported
+- [x] list syntax is required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
+ 
 
 - 列表项2    
 </details>
