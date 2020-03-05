@@ -2,9 +2,13 @@
 
 
 <details>
-  <summary>这里是下拉</summary>
+  <summary>下来列表</summary>
   
-  这里是下拉内显示的内容，记得先空一行
+  列表项1  
+  列表项2  
+  列表项3  
+  列表项4  
+  列表项5  
 </details>
  ---
 跳表（skiplist）：插入结点占据层级
