@@ -1,5 +1,5 @@
 # 算法（功能模块、函数）  
-
+100=10 <sup>2</sup>
 
 <details>
   <summary>下来列表</summary>
