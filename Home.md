@@ -63,8 +63,6 @@ CO<sub>2</sub>
   列表项n  
 </details>
 10. 表格  
-11. 注释
+11. 注释  
 三个单引号放在文本两边    
-'''
-Hi,are you ok?
-'''
+'''Hi,are you ok?'''
