@@ -36,9 +36,8 @@ a-b=a+2<sup>n</sup>-b
 </details>
 
 <details>
-  <summary>c</summary>
+<summary>位运算</summary>
 
-- 位运算
 ``` c
 /**
     判断奇偶性 
@@ -121,27 +120,16 @@ int GetMax2Power(int n)
 */
 int sign(int n)
 {
-	return !!n - (((unsigned)n >> 31) << 1); 
+    return !!n - (((unsigned)n >> 31) << 1); 
 }
 ```
-- 最大公约数
-``` c
-/**
-    辗转相除法
-*/
-int gcd(int a,int b)
-{
-    int t=a%b;
+</details>
 
-    while (t){
-        a=b;
-	b=t;
-	t=a%b;
-    }
-	
-    return b;
-}
-```    
+<details>
+  <summary>c</summary>
+
+- 列表项1  
+- 列表项2  
 </details>
 
 <details>
@@ -199,6 +187,23 @@ int RandomLevel(void)
     while (rand()%2) layer++;
 	
     return layer;
+}
+- 最大公约数
+``` c
+/**
+    辗转相除法
+*/
+int gcd(int a,int b)
+{
+    int t=a%b;
+
+    while (t){
+        a=b;
+	b=t;
+	t=a%b;
+    }
+	
+    return b;
 }
 ```
 </details>
