@@ -74,10 +74,9 @@ int KimLarsen(int y,int m,int d)
     return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;
 }
 ``` 
-- 列表项2  
+- 获取当前时间  
 ``` c
-/**
-    获取当前时间 
+/** 
     年月日时分秒
 */
 void GetCurrentTime(void)
@@ -88,6 +87,21 @@ void GetCurrentTime(void)
 
     p=localtime(&t);  //获得当地的时间
     printf("%d-%d-%d %d:%d:%d",1900+p->tm_year,1+p->tm_mon,p->tm_mday,p->tm_hour,p->tm_min,p->tm_sec);
+}
+```
+- 跳表插入时占据层数
+```c
+/** 
+    随机法确定占据层数
+*/
+int RandomLevel(void)
+{
+    int layer=0;
+	
+    srand(time(0));
+    while (rand()%2) layer++;
+	
+    return layer;
 }
 ```
 </details>
