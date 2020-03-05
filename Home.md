@@ -67,8 +67,8 @@ CO<sub>2</sub>
   列表项n  
 </details>
 10. 复选框  
-- [x] This is a complete item  
-- [ ] This is an incomplete item   
+-[x] This is a complete item  
+-[ ] This is an incomplete item   
 11. 表格  
 `:Left-aligned`| `:Center-aligned:`|`Right-aligned:`  
 12. 注释  
