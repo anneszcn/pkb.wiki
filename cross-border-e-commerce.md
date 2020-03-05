@@ -37,7 +37,11 @@
 <details>
   <summary>English</summary>
   
-- 列表项1  
+- words and expression  
+```
+rest assured(that)  
+```
+- sentence  
 - 列表项2    
 </details>
 
