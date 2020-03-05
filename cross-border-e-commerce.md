@@ -12,11 +12,11 @@
 . [on the way](https://zonestarontheway.aliexpress.com/store/2214028)  
 
 ### otf
-. [utc](https://shenzhenutc.aliexpress.com/store/1977029)  
-. [otfplus](https://www.aliexpress.com/store/2654185)  
-. [otfplus](https://www.aliexpress.com/store/4690009)  
-. [kim](https://www.aliexpress.com/store/3224148)  
-. [jane(https://pluseyepro.aliexpress.com/store/3107090)  
+. [utc](https://shenzhenutc.aliexpress.com/store/1977029)
+. [otfplus](https://www.aliexpress.com/store/2654185)
+. [otfplus](https://www.aliexpress.com/store/4690009)
+. [kim](https://www.aliexpress.com/store/3224148)
+. [jane](https://pluseyepro.aliexpress.com/store/3107090)
 
 ### hillpow(infitary)
 . [DD car lights](https://hillpow-gdp.aliexpress.com/store/2184116)  
