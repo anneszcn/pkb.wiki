@@ -66,15 +66,30 @@ a-b=a+2<sup>n</sup>-b
 */
 int KimLarsen(int y,int m,int d)
 {
-	if (m==1 || m==2) {
-		y--;
-		m += 12;
-	}
-	
-	return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;
+    if (m==1 || m==2) {
+        y--;
+	m += 12;
+    }
+
+    return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;
 }
 ``` 
-- 列表项2    
+- 列表项2  
+``` c
+/**
+    获取当前时间 
+    年月日时分秒
+*/
+void GetCurrentTime(void)
+{
+    time_t t;         //将t声明为时间变量
+    time(&t);
+    struct tm *p;     //struct tm是一个结构体，声明一个结构体指针
+
+    p=localtime(&t);  //获得当地的时间
+    printf("%d-%d-%d %d:%d:%d",1900+p->tm_year,1+p->tm_mon,p->tm_mday,p->tm_hour,p->tm_min,p->tm_sec);
+}
+```
 </details>
 
 <details>
