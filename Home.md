@@ -28,11 +28,14 @@ CO<sub>2</sub>
 5. 列表  
 ```
 * 无序列表  
-* 有序列表  
+* 无序列表
+  * 二级
+  * 二级  
 - 无序列表  
-- 有序列表  
-. 无序列表  
-. 有序列表  
+- 无序列表  
+  - 二级
+  - 二级 
+无序列表可以嵌套，在下一级前加两个空格即可   
 1. 无序列表  
 2. 有序列表  
 ```
@@ -40,6 +43,7 @@ CO<sub>2</sub>
 > 第一层引用  
 >> 第二层引用  
 >>> 第三层引用  
+如果你想对某段文本进行引用，请在每行之前使用 > 字符  
 7. 水平分隔符  
 一行只有“***”（3个*）或“---”（3个-）在开头  
 8. 换行  
@@ -63,11 +67,12 @@ CO<sub>2</sub>
   列表项n  
 </details>
 10. 复选框  
-- [x] Finish my changes  
-- [ ] Push my comments to GitHub  
-- [ ] Open a pull request  
+- [x] This is a complete item  
+- [ ] This is an incomplete item   
 11. 表格  
 `:Left-aligned`| `:Center-aligned:`|`Right-aligned:`  
 12. 注释  
 三个单引号放在文本两边  
 '''Hi,are you ok?'''  
+13. 公式
+[插入公式](https://blog.csdn.net/dta0502/article/details/92642634)  
