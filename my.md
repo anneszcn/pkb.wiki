@@ -240,19 +240,55 @@ int sign(int n)
 <details>
   <summary>data structure</summary>
   
-- item 1 
-- item 2    
+<details>
+<summary>linear list<summary>
+
+<details>
+<summary>linear list<summary>
+
+
+</details>
+<details>
+<summary>stack<summary>
+
+
+</details>
+<details>
+<summary>queue<summary>
+
+
+</details>
+</details>
+
+<details>
+<summary>tree</summary>
+
+<details>
+<summary>traverse<summary>
+
+
+</details>
+<details>
+<summary>Haffman tree<summary>
+
+
+</details>
+</details>
+<details>
+<summary>graph<summary>
+
+
+</details>
 </details>
 
 <details>
   <summary>algorithm</summary>
   
 <details>
-<summary>Kim Larsen公式</summary>
+<summary>Kim Larsen</summary>
 
 ``` c
 /**
-    Kim Larsen  
     determine what day is today by year,month and date  
     0~6:monday~sunday  
 */
