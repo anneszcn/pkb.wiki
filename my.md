@@ -1,7 +1,4 @@
-<details>
-<summary>markdown</summary>
-
-[Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199)  
+[Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199) 
 <details>
 <summary>语法<summary>
 
@@ -53,7 +50,6 @@ CO<sub>2</sub>
 9. 注释  
 三个单引号放在文本两边  
 '''Hi,are you ok?''' 
-</details>
 </details>
 
 ***
