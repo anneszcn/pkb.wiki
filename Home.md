@@ -5,6 +5,11 @@ Welcome to the pkb wiki!
   <summary>这里是下拉</summary>
   
   这里是下拉内显示的内容，记得先空一行
+  <details>
+  <summary>这里是下拉</summary>
+  
+  这里是下拉内显示的内容，记得先空一行
+</details>
 </details>
 <details>
   <summary>这里是下拉</summary>
