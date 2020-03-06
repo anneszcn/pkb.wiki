@@ -350,6 +350,94 @@ int BinarySearch(int v[],int n,int k)
 }
 ```
 </details>
+<details>
+<summary>BinarySearch2</summary>
+
+``` c
+/**
+    when there are equal elements in the list,find the left bound and right bound of specific element.
+*/
+void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
+{
+    *lb=-1;
+    *rb=-1;
+	
+    int left=0,right=n-1,mid;
+
+    /* solution 1 */
+    while(left<=right) {
+	mid=left+(right-left)/2;  /* 取值偏左 */
+
+	if (k<v[mid])      right=mid-1;
+	else if (k>v[mid]) left=mid+1;
+	else if (k==v[mid]) {
+		if (left==right) {
+		    *lb=mid;
+		    break;
+		}
+		right=mid; /* 从右向左压缩区间 */
+	     }
+    }
+    
+    if (!(*lb==-1)) {
+        left=0;
+        right=n-1;
+
+        while(!(*lb==-1) && left<=right) {
+	    mid=right-(right-left)/2;   /* 取值偏右 */
+
+            if (k<v[mid])      right=mid-1;
+	    else if (k>v[mid]) left=mid+1;
+	    else if (k==v[mid]) {
+		     if (left==right) {
+		         *rb=mid;
+		         break;
+		     }
+		     left=mid; /* 从右向左压缩区间 */
+		 }
+       }
+    }
+    return;
+
+    /* solution 2 */
+    while(left<=right) {
+	mid=left+(right-left)/2;
+
+	if (k<v[mid]) right=mid-1;
+	else if (k>v[mid]) left=mid+1;
+	else if (k==v[mid]) {
+	         if (v[left]==k) {   /* 直接比较left!!! */
+		     *lb=left;
+		     break;
+		 }
+		 left++;
+		 right=mid;
+	     }
+    }
+
+    if (!(*lb==-1)) {
+    	left=*lb;
+	right=n-1;
+
+	while(left<=right) {
+	    mid=left+(right-left)/2;
+
+            if (k<v[mid])      right=mid-1;
+	    else if (k>v[mid]) left=mid+1;
+            else if (k==v[mid]){
+		     if (k==v[right]) {  /* 直接比较right!!! */
+		         *rb=right;
+			 break;
+		     }
+		     right--;
+		     left=mid;
+		 }
+	}
+    }
+    return;  
+}
+```
+</details>
 </details>
 <details>
 <summary>sort</summary>
