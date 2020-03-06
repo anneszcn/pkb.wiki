@@ -684,7 +684,7 @@ int gcd(int a,int b)
 ```
 </details>
 <details>
-<summary>quick pow</summary>
+<summary>quick pow(a<sup>n</sup>)</summary>
 
 ``` c
 /**
@@ -731,7 +731,6 @@ int anm(int a,int n,int m)
     return res;
 }
 ```
-<summary>
 </details>
 </details>
 
