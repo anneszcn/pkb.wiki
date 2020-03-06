@@ -241,7 +241,7 @@ int sign(int n)
   <summary>data structure</summary>
   
 <details>
-<summary>linear list<summary>
+<summary>linear list</summary>
 
 <details>
 <summary>linear list</summary>
