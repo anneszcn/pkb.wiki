@@ -458,6 +458,146 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
 <details>
 <summary>sort</summary>
 
+<details>
+<summary>bubble sort</summary>
+
+``` c
+/**
+    
+*/
+void BubbleSort(int v[],int n)
+{
+    int i,j;
+    int temp;
+
+    int sorted=0;
+    for (j=n-1;!sorted && j>0;j--) { 
+    	sorted=1;
+	for (i=0;i<j;i++) {
+	    if (v[i]>v[i+1]) {
+	        temp=v[i];
+		v[i]=v[i+1];
+		v[i+1]=temp;
+		sorted=0;
+	    }
+	}	
+    }
+} 
+```
+</details>
+<details>
+<summary>select sort</summary>
+
+``` c
+/**
+    
+*/
+void SelectSort(int v[],int n)
+{
+    int i,j;
+    int temp;
+
+    int max,imax;
+    for (j=n-1;j>0;j--) {
+    	max=v[0];
+    	imax=0;
+
+	for (i=1;i<=j;i++) {
+	    if (v[i]>max) {
+		max=v[i];
+	        imax=i;
+	    }
+	}
+		
+       if (imax!=j) {
+           temp=v[imax];
+	   v[imax]=v[j];
+	   v[j]=temp;
+       }	
+    }
+}
+```
+</details>
+<details>
+<summary>insert sort</summary>
+
+``` c
+/**
+    
+*/
+void InsertSort(int v[],int n)
+{
+    int i,j;
+    int temp;
+    
+    for (i=1;i<n;i++) {
+        for (j=i-1; j>=0 && v[j]>v[j+1];j--) {
+	    temp=v[j];
+	    v[j]=v[j+1];
+	    v[j+1]=temp;
+	}
+    }
+}
+```
+</details>
+<details>
+<summary>shell sort</summary>
+
+``` c
+/**
+    
+*/
+void ShellSort(int v[],int n)
+{
+    int i,j,gap,temp;
+
+    for (gap=n/2;gap>0;gap /=2)
+	for (i=gap;i<n;i++) {
+	    for (j=i-gap; j>=0 && v[j]>v[j+gap];j-=gap) {
+	        temp=v[j];
+		v[j]=v[j+gap];
+		v[j+gap]=temp;
+	    }
+	}
+}
+```
+</details>
+<details>
+<summary>quick sort</summary>
+
+``` c
+/**
+    
+*/
+void swap(int v[],int i,int j);
+void qsort(int v[],int left,int right)
+{
+    int i,last;
+    
+    if (left>=right)
+	return;
+    swap(v,left,(left+right)/2);
+    last=left;
+
+    for (i=left+1;i<=right;i++)
+	if (v[i]<v[left])
+	    swap(v,++last,i);
+	
+    swap(v,left,last);
+    qsort(v,left,last-1);
+    qsort(v,last+1,right);
+}
+
+void swap(int v[],int i,int j)
+{
+    int temp;
+	
+    temp=v[i];
+    v[i]=v[j];
+    v[j]=temp;
+}
+```
+</details>
 </details>
 </details>
 
