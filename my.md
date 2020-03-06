@@ -684,7 +684,7 @@ int gcd(int a,int b)
 ```
 </details>
 <details>
-<summary>quick pow(a<sup>n</sup>)</summary>
+<summary>(a<sup>n</sup>)</summary>
 
 ``` c
 /**
@@ -729,6 +729,19 @@ int anm(int a,int n,int m)
     }
 	
     return res;
+}
+```
+</details>
+<details>
+<summary>(A<sup>N</sup>)</summary>
+
+``` c
+/**
+
+*/
+void qpow2()
+{
+    
 }
 ```
 </details>
