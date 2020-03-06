@@ -1,6 +1,6 @@
 [Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199) 
 <details>
-<summary>语法<summary>
+<summary>语法</summary>
 
 1.标题    
 （注意：#后有一个空格）  
