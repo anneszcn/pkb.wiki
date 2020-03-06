@@ -2,60 +2,10 @@ Welcome to the pkb wiki!
 [Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199)
 ***
 <details>
-<summary>第一章</summary>
-  
-/*  
-第一章内容  
-*/
-  <details>
-  <summary>第一节</summary>
-  
-/*  
-第一节内容  
-*/  
-  <details>
-    <summary>第一段</summary>
-  
-/*    
-第一段内容
-*/
-  </details>
-<details>
-    <summary>第二段</summary>
-  
-/*    
-第二段内容
-*/
-  </details>
-  </details>
-</details>
-<summary>第二节</summary>
-  
-/*  
-第二节内容  
-*/  
-  <details>
-    <summary>第一段</summary>
-  
-/*    
-第一段内容
-*/
-  </details>
-<details>
-    <summary>第二段</summary>
-  
-/*    
-第二段内容
-*/
-  </details>
-  </details>
-</details>
-<details>
 <summary>第二章</summary>
 
 这里是下拉内显示的内容，记得先空一行
-</details>
-
+</details>  
 ***
 
 模式选择：Markdown   
