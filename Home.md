@@ -2,25 +2,32 @@ Welcome to the pkb wiki!
 [Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199)
 ***
 <details>
-<summary>第一层</summary>
+<summary>第一章</summary>
   
   第一行  
 第二行  
   <details>
-  <summary>第二层</summary>
+  <summary>第一节</summary>
   
   这里是下拉内显示的内容，记得先空一行
   <details>
-    <summary>第三层</summary>
+    <summary>第一段</summary>
   
-  这里是下拉内显示的内容，记得先空一行
+  第一段内容  
+第一段内容2
+  </details>
+<details>
+    <summary>第二段</summary>
+  
+  第二段内容  
+第二段内容2
   </details>
   </details>
 </details>
 <details>
-<summary>第一层</summary>
-  
-  这里是下拉内显示的内容，记得先空一行
+<summary>第二章</summary>
+
+这里是下拉内显示的内容，记得先空一行
 </details>
 
 ***
