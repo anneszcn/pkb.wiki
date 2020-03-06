@@ -4,23 +4,49 @@ Welcome to the pkb wiki!
 <details>
 <summary>第一章</summary>
   
-  第一行  
-第二行  
+/*  
+第一章内容  
+*/
   <details>
   <summary>第一节</summary>
   
-  这里是下拉内显示的内容，记得先空一行
+/*  
+第一节内容  
+*/  
   <details>
     <summary>第一段</summary>
   
-  第一段内容  
-第一段内容2
+/*    
+第一段内容
+*/
   </details>
 <details>
     <summary>第二段</summary>
   
-  第二段内容  
-第二段内容2
+/*    
+第二段内容
+*/
+  </details>
+  </details>
+</details>
+<summary>第二节</summary>
+  
+/*  
+第二节内容  
+*/  
+  <details>
+    <summary>第一段</summary>
+  
+/*    
+第一段内容
+*/
+  </details>
+<details>
+    <summary>第二段</summary>
+  
+/*    
+第二段内容
+*/
   </details>
   </details>
 </details>
