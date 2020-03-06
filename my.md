@@ -135,7 +135,7 @@ void inputandoutput(void)
     char *va="";
     char *w="76Faf0821c0bc21";
     char *z="79163Ee48fb9b2698f";
-    char *zz="B8623231d02c0a8";
+    char *_="B8623231d02c0a8";
     
 
     char p[20];
