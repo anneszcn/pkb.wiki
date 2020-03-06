@@ -275,7 +275,7 @@ int sign(int n)
 </details>
 </details>
 <details>
-<summary>graph<summary>
+<summary>graph</summary>
 
 
 </details>
