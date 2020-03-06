@@ -14,8 +14,6 @@
 [GitHub](https://github.com)  
 [i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
 ![i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg) 
-</details>
- 
 3. 字体、上下标等  
 **粗体**  
 *斜体*  
@@ -52,6 +50,31 @@ CO<sub>2</sub>
 9. 注释  
 三个单引号放在文本两边  
 '''Hi,are you ok?''' 
+10. 下拉列表  
+```
+<details>
+  <summary>这里是下拉</summary>
+  
+  这里是下拉内显示的内容，记得先空一行
+</details>
+```
+<details>
+<summary>下拉列表</summary>
+  
+  列表项1  
+  列表项2  
+  ...  
+  列表项n  
+</details>
+11. 复选框  
+ - [x] This is a complete item  
+ - [ ] This is an incomplete item  
+12. 表格  
+|:---|:---:|---:|  
+|Left-aligned|Center-aligned|Right-aligned|  
+13. 公式
+[插入公式](https://blog.csdn.net/dta0502/article/details/92642634)  
+</details>
 
 ***
 <details>
