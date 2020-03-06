@@ -73,28 +73,28 @@ CO<sub>2</sub>
   <summary>c</summary>
 
 <details>
-  <summary>补码</summary>
+  <summary>complement</summary>
   
-在计算机中，整数是以补码形式存储的。设字长为n，则整数范围：[-2<sup>n</sup>,2<sup>n</sup> -1]。  
+In computers, integers are stored in the form of complemen. Let the word length of computer be n, then the integer range:[-2<sup>n</sup>,2<sup>n</sup> -1]。  
 
-### 为什么要用补码？
-- 将减法转化为加法，只需设计加法器； 
-- 符号位直接参与运算； 
-- 0的表示形式唯一（-0=100..00规定用来表示最小负数即-2<sup>n</sup>，它只有补码，没有原码和反码）。   
+### why?
+- convert subtraction into addition, only the adder needed  
+- the sign bit directly participates in the operation  
+- 0 has the only form of representation (-0 = 100..00 is used to represent the smallest negative number,-2 <sup> n </ sup>, which has only complement,no original code and no inverse code  
 
-### 补码求法
-  设字长为n，则模2<sup>n</sup> = 1 00...00 = 11...11 + 1                                    			         
-  设a为正数：则-a的补码：  
-  [-a]补=2<sup>n</sup>-a        // 负数（-a）的补码=2<sup>n</sup>-对应的正数(a)=该正数（整体，包括符号位）取反+1  
-        =100...00-a  
-        = 11...11-a+1  // 11...11-a就是对a取反  
+### how?
+  Let the word length of computer be n,module:2<sup>n</sup> = 1 00...00 = 11...11 + 1                                    			         
+  Let a be a positive number,-a'complement:  
+  [-a]c=2<sup>n</sup>-a        // 负数（-a）的补码=2<sup>n</sup>-对应的正数(a)=该正数（整体，包括符号位）取反+1  
+       =100...00-a  
+       = 11...11-a+1  // 11...11-a就是对a取反  
   [[-a]补]补=2^n- [-a]补 = 2<sup>n</sup>- (2<sup>n</sup>-a)=a   // 负数的补码再执行求补码操作=对应的正数  
-  设n为负数
+  let n be a negative number
    n^(n>>31)- (n>>31)=n^11...11-(-1)  
   说明：n^(n>>31)就是取反，- (n>>31)=+1  
 
-### 补码性质
- 设a、b均为正数  
+### properties 
+ Let a and b be positive numbers,  
 [-a]补+[-b]补=[-a-b]补  
 -a-b=
     =2<sup>n</sup>-a+2<sup>n</sup>-b  
@@ -110,7 +110,7 @@ a-b=a+2<sup>n</sup>-b
 </details>
 
 <details>
-<summary>输入输出语句</summary>
+<summary>input & output</summary>
 
 ``` c
 void inputandoutput(void)
@@ -146,11 +146,11 @@ void inputandoutput(void)
 ```
 </details>
 <details>
-<summary>位运算</summary>
+<summary>digit</summary>
 
 ``` c
 /**
-    判断奇偶性 
+    parity:odd or even  
 */
 int Parity(int n)
 {
@@ -163,7 +163,10 @@ int Parity(int n)
 }
 
 /**
-    求绝对值 
+    absolute value  
+         a (a>0)  
+    |a|= 0 (a=0)  
+        -a (a<0)  
 */
 int FastAbs(int n)
 {
@@ -179,15 +182,14 @@ int FastAbs(int n)
 }
 
 /**
-    去掉（二进制）最右边的1 
-*/
+    remove the rightmost '1' */
 int RemoveRightOne(int n)
 {
     return n & (n-1);
 }
 
 /**
-    统计（二进制）中有多少个1 
+    count the quantity of '1' 
 */
 int GetNumberOfOne(int n)
 {
@@ -201,8 +203,7 @@ int GetNumberOfOne(int n)
 }
 
 /**
-    判断一个数是不是2的幂
-    原理：2的幂，其二进制只有一个1
+    judge if a number is a power of 2  
 */
 int IsPowerof2(int n)
 {
@@ -210,8 +211,8 @@ int IsPowerof2(int n)
 }
 
 /**
-    求不大于n的最大2次幂
-    例：15->8;17->16...
+    find the maximum 2 power not greater than n
+    for example：15->8;17->16...
 */
 int GetMax2Power(int n)
 {
@@ -226,7 +227,7 @@ int GetMax2Power(int n)
 }
 
 /**
-    符号函数sign
+    sign
 */
 int sign(int n)
 {
@@ -239,8 +240,8 @@ int sign(int n)
 <details>
   <summary>data structure</summary>
   
-- 列表项1 
-- 列表项2    
+- item 1 
+- item 2    
 </details>
 
 <details>
@@ -251,9 +252,9 @@ int sign(int n)
 
 ``` c
 /**
-    Kim Larsen公式 
-    由年月日确定星期几
-    用 0 - 6 表示星期1 ~ 7
+    Kim Larsen  
+    determine what day is today by year,month and date  
+    0~6:monday~sunday  
 */
 int KimLarsen(int y,int m,int d)
 {
@@ -268,30 +269,30 @@ int KimLarsen(int y,int m,int d)
 </details>
 
 <details>
-<summary>获取当前时间</summary>
+<summary>What time is it now</summary>
 
 ``` c
 /** 
-    年月日时分秒
+    year,month,date,hour,minute,second)
 */
 void GetCurrentTime(void)
 {
-    time_t t;         //将t声明为时间变量
-    time(&t);
-    struct tm *p;     //struct tm是一个结构体，声明一个结构体指针
+    time_t t;  
+    time(&t);  
+    struct tm *p;  
 
-    p=localtime(&t);  //获得当地的时间
+    p=localtime(&t);  
     printf("%d-%d-%d %d:%d:%d",1900+p->tm_year,1+p->tm_mon,p->tm_mday,p->tm_hour,p->tm_min,p->tm_sec);
 }
 ```
 </details>
 
 <details>
-<summary>跳表插入时占据层数</summary>
+<summary>determine the level when inserting a node in a skiplist</summary>
 
 ``` c
 /** 
-    随机法确定占据层数
+    by random function
 */
 int RandomLevel(void)
 {
@@ -306,11 +307,11 @@ int RandomLevel(void)
 </details>
 
 <details>
-<summary>最大公约数</summary>
+<summary>gcd</summary>
 
 ``` c
 /**
-    辗转相除法
+    Euclidean algorithm
 */
 int gcd(int a,int b)
 {
@@ -331,8 +332,8 @@ int gcd(int a,int b)
 <details>
   <summary>OA,app,etc</summary>
   
-- 列表项1  
-- 列表项2    
+- item 1  
+- item 2    
 </details>
 
 ***
