@@ -139,6 +139,26 @@ int sign(int n)
 <details>
   <summary>algorithm</summary>
   
+<details>
+<summary>Kim Larsen公式</summary>
+
+``` c
+/**
+    Kim Larsen公式 
+    由年月日确定星期几
+    用 0 - 6 表示星期1 ~ 7
+*/
+int KimLarsen(int y,int m,int d)
+{
+    if (m==1 || m==2) {
+        y--;
+	m += 12;
+    }
+
+    return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;
+}
+```
+</details>
 - Kim Larsen公式 
 ``` c
 /**
