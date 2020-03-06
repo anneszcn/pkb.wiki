@@ -13,7 +13,9 @@
 2. 链接  
 [GitHub](https://github.com)  
 [i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
-![i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
+![i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg) 
+</details>
+ 
 3. 字体、上下标等  
 **粗体**  
 *斜体*  
@@ -50,7 +52,6 @@ CO<sub>2</sub>
 9. 注释  
 三个单引号放在文本两边  
 '''Hi,are you ok?''' 
-</details>
 
 ***
 <details>
