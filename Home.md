@@ -2,10 +2,11 @@ Welcome to the pkb wiki!
 [Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199)
 ***
 <details>
-<summary>第二章</summary>
+<summary>第一章</summary>
 
 这里是下拉内显示的内容，记得先空一行
-</details>  
+</details>
+
 ***
 
 模式选择：Markdown   
