@@ -244,17 +244,17 @@ int sign(int n)
 <summary>linear list<summary>
 
 <details>
-<summary>linear list<summary>
+<summary>linear list</summary>
 
 
 </details>
 <details>
-<summary>stack<summary>
+<summary>stack</summary>
 
 
 </details>
 <details>
-<summary>queue<summary>
+<summary>queue</summary>
 
 
 </details>
@@ -264,12 +264,12 @@ int sign(int n)
 <summary>tree</summary>
 
 <details>
-<summary>traverse<summary>
+<summary>traverse</summary>
 
 
 </details>
 <details>
-<summary>Haffman tree<summary>
+<summary>Haffman tree</summary>
 
 
 </details>
