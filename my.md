@@ -683,6 +683,55 @@ int gcd(int a,int b)
 }
 ```
 </details>
+<details>
+<summary>quick pow</summary>
+
+``` c
+/**
+    
+*/
+int qpow(int a,int n)
+{   
+    int res=1;
+
+    while (n) {
+	if (n & 1) {
+	    res=res*a;
+	}
+		
+	a *= a;
+	n >>= 1;
+    }
+	
+    return res;
+}
+```
+</details>
+<details>a<>sup>n</sup>%m</summary>
+
+``` c
+/**
+    
+*/
+int anm(int a,int n,int m)
+{
+    a %= m;
+    int res=1;
+    
+    while (n) {
+        if (n & 1) {
+	    res=(res*a)% m;
+	}
+
+        a=(a*a)% m;
+        n >>= 1;
+    }
+	
+    return res;
+}
+```
+<summary>
+</details>
 </details>
 
 <details>
