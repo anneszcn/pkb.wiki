@@ -707,7 +707,8 @@ int qpow(int a,int n)
 }
 ```
 </details>
-<details>anm</summary>
+<details>
+<summary>anm</summary>
 
 ``` c
 /**
