@@ -251,17 +251,17 @@ int sign(int n)
 
 ``` c
 /**
-    linear list is null..................................null //循环体不执行
+    linear list is null..................................null //循环体不执行，p指向NULL；当k=1时有i==k
     linear list not null:k < 1...........................null //循环体不执行，但p指向第一个结点，需处理
-                         k > length of linear list.......null //循环体执行完后指向NULL
-                         1<=k<=length of linear list.....p
+                         k > length of linear list.......null //循环体执行，p指向NULL；当k=表长+1时有i==k，反之i<k
+                         1<=k<=length of linear list.....p    //当k=1时不执行，反之执行，均有i==k
 */
-List FindKth(int K,List PtrL)
+List FindKth(int k,List head)
 {
-    List p=PtrL;
+    List p=head;
     int i=1;
 
-    while(p && i<K){
+    while(p && i<k){
         i++;
         p=p->Next;
     }
