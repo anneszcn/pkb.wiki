@@ -58,14 +58,6 @@ CO<sub>2</sub>
   这里是下拉内显示的内容，记得先空一行
 </details>
 ```
-<details>
-<summary>下拉列表</summary>
-  
-  列表项1  
-  列表项2  
-  ...  
-  列表项n  
-</details>
 11. 复选框  
  - [x] This is a complete item  
  - [ ] This is an incomplete item  
