@@ -351,7 +351,6 @@ int BinarySearch(int v[],int n,int k)
 ```
 </details>
 </details>
-</details>
 <details>
 <summary>sort</summary>
 
