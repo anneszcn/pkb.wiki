@@ -246,7 +246,30 @@ int sign(int n)
 <details>
 <summary>linear list</summary>
 
+<details>
+<summary>Find Kth</summary>
 
+``` c
+/**
+    linear list is null..................................null //循环体不执行
+    linear list not null:k < 1...........................null //循环体不执行，但p指向第一个结点，需处理
+                         k > length of linear list.......null //循环体执行完后指向NULL
+                         1<=k<=length of linear list.....p
+*/
+List FindKth(int K,List PtrL)
+{
+    List p=PtrL;
+    int i=1;
+
+    while(p && i<K){
+        i++;
+        p=p->Next;
+    }
+
+    return (k<1)?NULL:p;
+}
+```
+</details>
 </details>
 <details>
 <summary>stack</summary>
