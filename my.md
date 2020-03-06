@@ -305,7 +305,7 @@ List FindKth(int k,List head)
 <summary>search</summary>
 
 <details>
-<summary>Sequential search</summary>
+<summary>SequentialSearch</summary>
 
 ``` c
 /**
