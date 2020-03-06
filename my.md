@@ -610,7 +610,7 @@ void swap(int v[],int i,int j)
 ``` c
 /**
     determine what day is today by year,month and date  
-    0~6:monday~sunday  
+    0~6:monday,tuesday,wednesday,thursday,friday,saturday,sunday  
 */
 int KimLarsen(int y,int m,int d)
 {
@@ -629,7 +629,7 @@ int KimLarsen(int y,int m,int d)
 
 ``` c
 /** 
-    year,month,date,hour,minute,second)
+    year,month,date,hour,minute,second
 */
 void GetCurrentTime(void)
 {
