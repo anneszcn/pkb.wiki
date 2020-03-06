@@ -300,11 +300,14 @@ List FindKth(int k,List head)
 <details>
 <summary>graph</summary>
 
-
 </details>
 <details>
 <summary>search</summary>
 
+<details>
+<summary>Sequential search</summary>
+
+</details>
 </details>
 <details>
 <summary>sort</summary>
