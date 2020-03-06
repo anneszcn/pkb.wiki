@@ -6,6 +6,7 @@ Welcome to the pkb wiki!
 
 这里是下拉内显示的内容，记得先空一行
 </details>
+<details>
 <summary>第二章</summary>
 
 这里是下拉内显示的内容，记得先空一行
