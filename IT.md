@@ -160,24 +160,9 @@ int KimLarsen(int y,int m,int d)
 ```
 </details>
 
-- Kim Larsen公式 
-``` c
-/**
-    Kim Larsen公式 
-    由年月日确定星期几
-    用 0 - 6 表示星期1 ~ 7
-*/
-int KimLarsen(int y,int m,int d)
-{
-    if (m==1 || m==2) {
-        y--;
-	m += 12;
-    }
+<details>
+<summary>获取当前时间</summary>
 
-    return (d+2*m+3*(m+1)/5+y+y/4-y/100+y/400)%7;
-}
-``` 
-- 获取当前时间  
 ``` c
 /** 
     年月日时分秒
@@ -192,7 +177,11 @@ void GetCurrentTime(void)
     printf("%d-%d-%d %d:%d:%d",1900+p->tm_year,1+p->tm_mon,p->tm_mday,p->tm_hour,p->tm_min,p->tm_sec);
 }
 ```
-- 跳表插入时占据层数
+</details>
+
+<details>
+<summary>跳表插入时占据层数</summary>
+
 ``` c
 /** 
     随机法确定占据层数
@@ -206,7 +195,12 @@ int RandomLevel(void)
 	
     return layer;
 }
-- 最大公约数
+```
+</details>
+
+<details>
+<summary>最大公约数</summary>
+
 ``` c
 /**
     辗转相除法
@@ -224,6 +218,7 @@ int gcd(int a,int b)
     return b;
 }
 ```
+</details>
 </details>
 
 <details>
