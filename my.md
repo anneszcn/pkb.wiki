@@ -70,7 +70,7 @@ CO<sub>2</sub>
 
 ***
 <details>
-  <summary>$\color{#FF3030}{c}$</summary>
+  <summary>c</summary>
 
 <details>
   <summary>complement</summary>
