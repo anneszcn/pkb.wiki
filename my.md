@@ -64,7 +64,7 @@ CO<sub>2</sub>
 12. 表格  
 |:---|:---:|---:|  
 |Left-aligned|Center-aligned|Right-aligned|  
-13. 公式
+13. 公式  
 [插入公式](https://blog.csdn.net/dta0502/article/details/92642634)  
 </details>
 
