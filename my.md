@@ -366,7 +366,7 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
 
     /* solution 1 */
     while(left<=right) {
-	mid=left+(right-left)/2;  /* 取值偏左 */
+	mid=left+(right-left)/2;  /* the value is left-center */
 
 	if (k<v[mid])      right=mid-1;
 	else if (k>v[mid]) left=mid+1;
@@ -375,7 +375,7 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
 		    *lb=mid;
 		    break;
 		}
-		right=mid; /* 从右向左压缩区间 */
+		right=mid; /* compress interval from right to left */
 	     }
     }
     
@@ -384,7 +384,7 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
         right=n-1;
 
         while(!(*lb==-1) && left<=right) {
-	    mid=right-(right-left)/2;   /* 取值偏右 */
+	    mid=right-(right-left)/2;   /* the value is right-center */
 
             if (k<v[mid])      right=mid-1;
 	    else if (k>v[mid]) left=mid+1;
@@ -393,7 +393,7 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
 		         *rb=mid;
 		         break;
 		     }
-		     left=mid; /* 从右向左压缩区间 */
+		     left=mid; /* compress interval form left to right */
 		 }
        }
     }
@@ -406,7 +406,7 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
 	if (k<v[mid]) right=mid-1;
 	else if (k>v[mid]) left=mid+1;
 	else if (k==v[mid]) {
-	         if (v[left]==k) {   /* 直接比较left!!! */
+	         if (v[left]==k) {   /* compare to the leftmost directly */
 		     *lb=left;
 		     break;
 		 }
@@ -425,7 +425,7 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
             if (k<v[mid])      right=mid-1;
 	    else if (k>v[mid]) left=mid+1;
             else if (k==v[mid]){
-		     if (k==v[right]) {  /* 直接比较right!!! */
+		     if (k==v[right]) {  /* compare to the rightmost directly */
 		         *rb=right;
 			 break;
 		     }
