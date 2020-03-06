@@ -115,6 +115,22 @@ a-b=a+2<sup>n</sup>-b
 ``` c
 void inputandoutput(void)
 {
+    char *month[]={
+                      "January",
+                      "February",
+                      "March",
+                      "April",
+                      "May",
+                      "June",
+                      "July",
+                      "August",
+                      "September",
+                      "October",
+                      "November",
+                      "December"
+                  };
+    char *week[]={"Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"};
+    char *color[]={"red","orange","yellow","green","cyan","blue","purple"};
     char *a="48C74d1a9ee2693";
     char *gt="3C2bf3b3890947c";
     char *ga="***************";
