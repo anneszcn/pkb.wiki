@@ -625,7 +625,7 @@ int KimLarsen(int y,int m,int d)
 </details>
 
 <details>
-<summary>What time is it now</summary>
+<summary>Now:y m d h m s</summary>
 
 ``` c
 /** 
