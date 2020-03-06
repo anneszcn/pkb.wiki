@@ -110,6 +110,42 @@ a-b=a+2<sup>n</sup>-b
 </details>
 
 <details>
+<summary>输入输出语句</summary>
+
+``` c
+void inputandoutput(void)
+{
+    char *a="48C74d1a9ee2693";
+    char *gt="3C2bf3b3890947c";
+    char *ga="***************";
+    char *gh="";
+    char *_163r="111A1c3f2e7a2d4";
+    char *_163h="S18K26971qkzj";
+    char *q8="S18Kgd26971qkzj";
+    char *q16="";
+    char *q17="";
+    char *dt="00D8103d1970d03";
+    char *da="4Edaf0ae4ebabd7";
+    char *g_g_steel="";
+    char *o="C8d672b6eacc811";
+    char *tt="855F581241d761a";
+    char *pt="A91906cefc4b508";
+    char *pa="Fba32b4b968c305";
+    char *f="906B2e033e99695!";
+    char *va="";
+    char *w="76Faf0821c0bc21";
+    char *z="79163Ee48fb9b2698f";
+    char *zz="B8623231d02c0a8";
+    
+
+    char p[20];
+    
+    scanf("%s",p);
+    printf("%s",);
+}
+```
+</details>
+<details>
 <summary>位运算</summary>
 
 ``` c
