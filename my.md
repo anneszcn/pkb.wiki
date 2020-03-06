@@ -707,7 +707,7 @@ int qpow(int a,int n)
 }
 ```
 </details>
-<details>a<>sup>n</sup>%m</summary>
+<details>(a^n)%m</summary>
 
 ``` c
 /**
