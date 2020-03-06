@@ -708,7 +708,7 @@ int qpow(int a,int n)
 ```
 </details>
 <details>
-<summary>anm</summary>
+<summary>(a^n)%m</summary>
 
 ``` c
 /**
