@@ -1,5 +1,5 @@
 <details>
-<summary> markdown<summanry>
+<summary> markdown<summary>
 
 技巧
 </details>
