@@ -644,7 +644,7 @@ void GetCurrentTime(void)
 </details>
 
 <details>
-<summary>determine the level when inserting a node in a skiplist</summary>
+<summary>RamdonLevel of Skiplist</summary>
 
 ``` c
 /** 
