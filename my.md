@@ -327,7 +327,183 @@ List FindKth(int k,List head)
 /**
     
 */
+struct SkipListNode{
+    int val;
+    struct SkipListNode *next,*down;
+};
+typedef struct SkipListNode *SkipList;
 
+/**
+    Create a skiplist by the initial list
+    And in order to operate easily,the first node of the initial list had better be INT_MIN
+*/
+void CreateSkipList(SkipList &head) /Note:it is "&" here. **/
+{
+    SkipList p,head2,tail2,p2;
+    int i,space=1;
+
+    while (head && head->next && head->next->next) { /* at least 3 nodes  */
+        space *= 2;
+
+        /* the first node of new level */
+        if (!(head2=(SkipList)malloc(sizeof(struct SkipListNode)))) exit(1);
+        head2->val=head->val;
+        head2->next=NULL;
+        head2->down=head;
+        tail2=head2;
+		
+        /* the other nodes of new level */
+        p=head;
+        while (p && p->next && p->next->next) {
+            p=p->next->next;
+	    if (!(p2=(SkipList)malloc(sizeof(struct SkipListNode)))) break;
+	    p2->val=p->val;
+	    p2->next=NULL;
+	    p2->down=p;
+	    tail2->next=p2;
+	    tail2=p2;
+        }
+	    
+	head=head2;
+    }
+}
+
+void FreeSkipList(SkipList head)
+{
+    SkipList head2=head,p2;
+
+    while (head2) {
+	head=head2->down;
+		
+	while (head2) {
+	    p2=head2;
+	    head2=head2->next;
+	    free(p2);
+	}
+		
+	head2=head;
+    }
+}
+
+SkipList Find(SkipList head,int x)
+{
+    SkipList p=head;
+	
+    while (p) {
+	if (p->val==x) return p;
+	else if (p->val>x) return NULL;
+	else if (p->val<x)
+		if (p->next && p->next->val<=x) p=p->next;
+                else p=p->down;
+    }
+}
+
+void Insert(SkipList &head,int x)
+{	
+    int space=GetSpaceSkipList(head);
+    
+    // record every level largest value which smaller than insert value in update[] 
+    int layer=GetLevelSkipList(head);
+    SkipList update[layer];
+    SkipList p=head,q;
+    int i=layer-1;
+    
+    while (p) {
+    	q=(i==layer-1)?p:update[i+1]->down;
+    	while (q->next && q->next->val<=x) q=q->next;
+    	update[i]=q;
+    	
+    	i--;
+    	p=p->down;
+    }
+	
+    int level=RandomLevel();
+    q=NULL;
+    for (i=0;i<=level;i++) {
+        if (!(p=(SkipList)malloc(sizeof(struct SkipListNode)))) exit(1);
+	p->val=x;
+	p->down=q;
+	p->next=update[i]->next;
+	update[i]->next=p;
+		
+	q=p;
+    }
+	
+    SkipList head2;
+    if (level==layer-1) {
+        /* new top level */
+	if (!(head2=(SkipList)malloc(sizeof(struct SkipListNode)))) exit(1);
+	head2->val=head->val;
+	head2->next=NULL;
+	head2->down=head;
+		
+	if (!(p=(SkipList)malloc(sizeof(struct SkipListNode)))) exit(1);
+	p->val=head->next->next->val;
+	p->next=NULL;
+	p->down=head->next->next;
+		
+	head2->next=p;
+	head=head2;
+    }
+}
+
+void Delete(SkipList &head,int x)
+{
+    if (!Find(head,x)) return;
+    
+    // record every level value whose next = insert value in update[];else NULL
+    int layer=GetLevelSkipList(head);
+    SkipList update[layer];
+    SkipList p=head,q;
+    int i=layer-1;
+    
+    while (p) {
+	if ((i<layer-1) && update[i+1]) q=update[i+1]->down;
+	else q=p;
+    	while (q->next && q->next->val!=x) q=q->next;
+	if (q->next==NULL) q=NULL;
+    	update[i]=q;
+    	
+    	i--;
+    	p=p->down;
+    }
+	
+    for (i=layer-1;i>=0;i--) {
+	p=update[i];
+	if (p) {
+	    q=p->next;
+	    p->next=q->next;
+	    free(q);
+	}
+    }
+
+    if (head->next==NULL) { /* only one node on top level */
+	q=head;
+	head=head->down;
+	free(q);
+    }
+}
+
+int GetLevelSkipList(SkipList head)
+{
+    int level=1;
+    while (head->down) {
+	level++;
+	head=head->down;
+    }
+	
+    return level;
+}
+
+int RandomLevel(void)
+{
+    int level=0;
+	
+    srand(time(0));
+    while (rand()%2) level++;
+	
+    return level;
+}
 ```
 </details>
 </details>
@@ -675,26 +851,6 @@ void GetCurrentTime(void)
 }
 ```
 </details>
-
-<details>
-<summary>RamdonLevel of Skiplist</summary>
-
-``` c
-/** 
-    by random function
-*/
-int RandomLevel(void)
-{
-    int layer=0;
-	
-    srand(time(0));
-    while (rand()%2) layer++;
-	
-    return layer;
-}
-```
-</details>
-
 <details>
 <summary>gcd</summary>
 
