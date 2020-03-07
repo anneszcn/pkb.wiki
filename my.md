@@ -824,6 +824,16 @@ rest assured(that)
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
+Happy life there are three indispensable factors: one is the hope, the two is something to do, three is to love.  
+What does not kill me, makes me stronger.  
+Was mich nicht umbringt, macht mich stärker.  
+Power tends to corrupt; absolute power corrupts absolutely.  
+I know not with what weapons World War III will be fought, but World War IV will be fought with sticks and stones.  
+Two things are infinite: the universe and human stupidity; and I’m not sure about the universe.  
+I leave no trace of wings in the air,but I am glad I have had my flight. 
+有两种东西，我对它们的思考越是深沉和持久，它们在我心灵中唤起的惊奇和敬畏就会越来越历久弥新，一个是我们头顶浩瀚灿烂的星空，另一个就是我们心中崇高的道德法则。  
+道德是靠不住的,真正靠得住的是力量的平衡。  
+黑夜给了我黑色的眼睛, 我却用它来寻找光明。  
 欲悲闻鬼叫，我哭豺狼笑。洒泪祭雄杰，扬眉剑出鞘。  
 人们对“深刻”的追求，存在误区。常识就是从最深刻的道理和最频繁的实践中拎出来的。常识是深刻中的深刻。  
 社会的进步，至少从我们每个人都不做假开始；把标准再放低点：至少从我们每个人不配合做假开始。  
