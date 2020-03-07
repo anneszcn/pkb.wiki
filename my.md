@@ -130,16 +130,20 @@ void inputandoutput(void)
                       "December"
                   };
     char *week[]={"Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"};
-    char *color[]={"red","orange","yellow","green","cyan","blue","purple"};
+    enum color={red,orange,yellow,green,cyan,blue,purple};
+    enum rgb={red,green,blue};
+    enum direction={east,south,west,north};
+    enum direction2={up,down,left,right};
+    enum direction3={front,back,left,right};
     char *a="48C74d1a9ee2693";
     char *gt="3C2bf3b3890947c";
     char *ga="***************";
-    char *gh="";
+    char *gh=">";
     char *_163r="111A1c3f2e7a2d4";
     char *_163h="S18K26971qkzj";
-    char *q8="S18Kgd26971qkzj";
-    char *q16="";
-    char *q17="";
+    char *q8="^";
+    char *q16="<";
+    char *q17=">>";
     char *dt="00D8103d1970d03";
     char *da="4Edaf0ae4ebabd7";
     char *g_g_steel="";
@@ -148,10 +152,15 @@ void inputandoutput(void)
     char *pt="A91906cefc4b508";
     char *pa="Fba32b4b968c305";
     char *f="906B2e033e99695!";
-    char *va="";
+    char *va="<<";
     char *w="76Faf0821c0bc21";
     char *z="79163Ee48fb9b2698f";
-    char *_="B8623231d02c0a8";
+    char *_="↓";
+    char *symbol[]={"△","▲","□","■","☆","★","○","●","√","≠","≤","≥","≈","≡","∞","℃","©","♂","♀"};
+    char *character[]={"岜沙bia","饕餮tāo tiè","耄耋mào dié","圐圙kū lüè"};
+    enum GreekAlphabet={α,β,γ,δ,ε,ζ,η,θ,ι,κ,λ,μ,ν,ξ,ο,π,ρ,σ,τ,υ,φ,χ,ψ,ω};
+    enum GreekAlphabet2={Γ,Π,Σ,Φ,Ψ,Ω};
+    
     
 
     char p[20];
@@ -805,7 +814,8 @@ rest assured(that)
 ***
 <details>
   <summary>other</summary>
-  
+
+[那些漂亮到无法翻译的各国单词](https://www.sohu.com/a/15795945_128411)  
 欲悲闻鬼叫，我哭豺狼笑。洒泪祭雄杰，扬眉剑出鞘。  
 人们对“深刻”的追求，存在误区。常识就是从最深刻的道理和最频繁的实践中拎出来的。常识是深刻中的深刻。  
 社会的进步，至少从我们每个人都不做假开始；把标准再放低点：至少从我们每个人不配合做假开始。  
