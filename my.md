@@ -310,6 +310,26 @@ List FindKth(int k,List head)
 
 
 </details>
+<details>
+<summary>GenList/VirList</summary>
+
+```  c
+/**
+    
+*/
+
+```
+</details>
+<details>
+<summary>SkipList</summary>
+
+```  c
+/**
+    
+*/
+
+```
+</details>
 </details>
 
 <details>
