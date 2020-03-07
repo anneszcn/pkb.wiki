@@ -867,7 +867,13 @@ With enough courage, you can do without a reputation.
 - 菜根谭  
 [待小人不难于严，而难于不恶；待君子不难于恭，而难于有礼](https://baijiahao.baidu.com/s?id=1622152910820870515&wfr=spider&for=pc)  
 - 罗辑思维  
-《看不懂的英美法》：  
+《看不懂的英美法》：一个法律原则一旦到社会现实当中，它就会遇到很多这样的具体案例的挑战……（放炮仗）……所以法律从来一旦遇到具体问题的时候，抽象的原则是没有用的。
 - 非诚勿扰  
-顾贞观《活着》  
+[顾贞观《活着》](https://v.youku.com/v_show/id_XMzkwMjYzMzA4MA==.html?spm=a2h0k.11417342.soresults.dselectbutton&s=7d04efbfbdefbfbdd8b8)    
+```
+活着，还要活着，是呀，可世间万物，谁个不是为了活着？！
+蜘蛛结网、蚯蚓松土为了活着，缸里的金鱼摆尾、架上的鹦鹉学舌为了活着、满世界蜂忙蝶乱、牛马奔走、狗跳鸡飞谁个不是为了活着？！
+可是人呢，人生在世也只是为了活着？！
+人，万物之灵长亿斯年修炼的形骸，天地间无与伦比的精魂，也只是为了活着？！
+```
 </details>
