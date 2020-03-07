@@ -746,7 +746,7 @@ int anm(int a,int n,int m)
 ```
 </details>
 <details>
-<summary>(A<sup>N</sup>)</summary>
+<summary>(A<sup>n</sup>)</summary>
 
 ``` c
 /**
