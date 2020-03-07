@@ -315,7 +315,21 @@ List FindKth(int k,List head)
 
 ```  c
 /**
-    
+    GenList
+*/
+typedef struct tagGenListNode{
+    void *data;
+    struct tagGenListNode *next;	
+}GenListNode;
+
+typedef struct{
+    GenListNode *head,*tail;
+    int length;
+    int data_len;
+}GenList;
+
+/**
+    VirList  
 */
 
 ```
