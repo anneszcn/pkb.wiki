@@ -764,6 +764,7 @@ void qpow2()
   <summary>OA,app,etc</summary>
   
 [1024](https://1024tools.com/)  
+[coolshell](https://coolshell.cn/)  
 - item 1  
 - item 2    
 </details>
