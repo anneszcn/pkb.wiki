@@ -156,7 +156,7 @@ void inputandoutput(void)
     char *w="76Faf0821c0bc21";
     char *z="79163Ee48fb9b2698f";
     char *_="↓";
-    char *symbol[]={"△","▲","□","■","☆","★","○","●","√","≠","≤","≥","≈","≡","∞","℃","©","♂","♀"};
+    char *symbol[]={"△","▲","□","■","☆","★","○","●","√","≠","≤","≥","≈","≡","∞","℃","©","♂","♀","「","」"};
     char *character[]={"岜沙bia","饕餮tāo tiè","耄耋mào dié","圐圙kū lüè","夶","猇"};
     enum GreekAlphabet={α,β,γ,δ,ε,ζ,η,θ,ι,κ,λ,μ,ν,ξ,ο,π,ρ,σ,τ,υ,φ,χ,ψ,ω};
     enum GreekAlphabet2={Γ,Π,Σ,Φ,Ψ,Ω};
@@ -828,6 +828,7 @@ Chance favors the prepared mind.
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
+「迟来的正义非正义」（Justice delayed is justice denied）  
 幸福的生活有三个不可缺少的因素：一是有希望，二是有事做，三是能爱人。出自当代英国爱尔兰著名《圣经》注释学家巴克莱博士《花香满径》开篇。  
 Happy life there  are three indispensable factors:one  is the hope,the two is something to do,three is to love.  William Barclay  
 What does not kill me, makes me stronger.  
@@ -858,11 +859,15 @@ I have suffered and despaired and known death,and I am glad that I am in  this g
 - [瑞·达利欧](https://m.sohu.com/a/258981318_384324)   
 亚里士多德：悲剧往往都是因为当局者某些性格缺陷所引起的。  
 大多数人之所以一事无成，都是因为两个障碍：一是自我意识障碍，二是思维盲点障碍。自我意识障碍：就是每个人潜意识中的防卫机制，它使人难以接受自己的错误和弱点，并且把建设性的批评教训看做是对自己的冒犯。思维盲点障碍：我们思考问题的结果，往往并不取决于问题本身，而是我们的思维方式，而每个人的思维方式都是有局限性的，因为我们无法理解自己看不到或想象不到的东西。  
-- 乱世佳人(Gone with the wind)   
+- 《乱世佳人(Gone with the wind) 》  
 坦白说，亲爱的，我不在乎。  
 Frankly, my dear, l don't give a damn.  
 只要足够的勇气，你无需虚名。  
 With enough courage, you can do without a reputation.  
 - 菜根谭  
 [待小人不难于严，而难于不恶；待君子不难于恭，而难于有礼](https://baijiahao.baidu.com/s?id=1622152910820870515&wfr=spider&for=pc)  
+- 罗辑思维  
+《看不懂的英美法》：  
+- 非诚勿扰  
+顾贞观《活着》  
 </details>
