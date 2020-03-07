@@ -466,13 +466,13 @@ void Delete(SkipList &head,int x)
     if (!Find(head,x)) return;
     
     // record every level value whose next = insert value in update[];else NULL
-    int layer=GetLevelSkipList(head);
+    int level=GetLevelSkipList(head);
     SkipList update[layer];
     SkipList p=head,q;
-    int i=layer-1;
+    int i=level-1;
     
     while (p) {
-	if ((i<layer-1) && update[i+1]) q=update[i+1]->down;
+	if ((i<level-1) && update[i+1]) q=update[i+1]->down;
 	else q=p;
     	while (q->next && q->next->val!=x) q=q->next;
 	if (q->next==NULL) q=NULL;
@@ -482,7 +482,7 @@ void Delete(SkipList &head,int x)
     	p=p->down;
     }
 	
-    for (i=layer-1;i>=0;i--) {
+    for (i=level-1;i>=0;i--) {
 	p=update[i];
 	if (p) {
 	    q=p->next;
