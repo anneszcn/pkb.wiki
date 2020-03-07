@@ -162,6 +162,10 @@ void inputandoutput(void)
     enum GreekAlphabet2={Γ,Π,Σ,Φ,Ψ,Ω};
     enum RomanNumerals={I,II,III,IV,V,VI,VII,VIII,IX,X,XL=40,L=50,XC=90,C=100,CD=400,D=500,CM=900,M=1000};
     enum units={hundred=100,thousand=1000,million=1000000,billion=1000000000};
+    enum poweroftwo={1,2,4,8,16,32,64,127,256,512,1024, \   
+                       2048,4096,8192,16484,32768,65536,131072,262144,524288,1048576, \
+                       2097152,4194304,8388608,16777216,33554432,67108864,134217728,268435456,536870912,1073741824, \                          
+                       2147483648};2<sup>31</sup>
 
     char p[20];
     
