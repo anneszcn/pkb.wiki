@@ -337,7 +337,7 @@ typedef struct SkipListNode *SkipList;
     Create a skiplist by the initial list
     And in order to operate easily,the first node of the initial list had better be INT_MIN
 */
-void CreateSkipList(SkipList &head) /Note:it is "&" here. **/
+void CreateSkipList(SkipList &head) /* Note:it is "&" here. */
 {
     SkipList p,head2,tail2,p2;
     int i,space=1;
