@@ -1143,6 +1143,7 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 
 <details>
 <summary>store</summary>
+
 - top brand  
   - [junsun](https://junsun.aliexpress.com/store/1182006)  
   - [qss](https://okqss.aliexpress.com/store/916581)   
