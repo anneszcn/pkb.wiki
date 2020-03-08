@@ -208,7 +208,7 @@ void inputandoutput(void)
 数组名在两种情况下不被视为指向起始元素的指针  
 1.作为sizeof运算符的操作数出现时  
 2.作为取址运算符&的操作数出现时。  
-
+- 动态数组  
 ``` c
 /**
     A[m][n]
@@ -221,6 +221,9 @@ int **A,i,m,n;
 A=(int**)malloc(sizeof(int*)*m);
 for (i=0;i<m;i++)
     A[i]=(int*)malloc(sizeof(int)*n);
+...
+for (i=0;i<m;i++) free(A[i]);
+free(A);
 ```
 
 </details>
