@@ -331,7 +331,102 @@ typedef struct{
 /**
     VirList  
 */
+#define list_entry(ptr, type, member) \
+    ((type *)( (char *)(ptr) - (unsigned long)(&((type*)0)->member))) 
 
+struct list_head {
+	struct list_head *next,*prev;
+	char nodetype; // represent different type nodes,'\0':head node 
+};
+
+typedef struct list_head *vlist; 
+
+vlist VirList_Init(void)
+{
+    list *p=(vlist)malloc(sizeof(struct list_head));
+    if (p) {
+	p->next=p;
+	p->prev=p;
+	p->nodetype='\0';
+	}
+	
+    return p;
+}
+
+void VirList_Clear(vlist head)
+{
+    vlist p;
+	
+    while (head->next!=head) {
+	p=head->next;
+	VirList_Delete(head,p);
+    }
+}
+
+void VirList_Destroy(vlist head)
+{
+    list p;
+	
+    while (head->next!=head) {
+	p=head->next;
+	VirList_Delete(head,p);
+    }
+    
+    free(head);
+    head=NULL;
+}
+
+void VirList_AddHead(vlist head,vlist *p)
+{
+    head->next->prev=p;
+    p->prev=head;
+    p->next=head->next;
+    head->next=p;
+}
+
+void VirList_AddTail(vlist head,vlist p)
+{
+    list tail=head->prev;
+    tail->next->prev=p;
+    p->prev=tail;
+    p->next=tail->next;
+    tail->next=p;
+}
+
+void VirList_Delete(vlist head,vlist p)
+{
+    p->prev->next=p->next;
+    p->next->prev=p->prev;
+
+    switch (p->nodetype) {
+	case '\0':
+	    break;
+	case 'A':
+	    {
+		Atype *pa=list_entry(p,Atype,list);
+		free(pa);
+		pa=NULL;
+	    }
+			
+	    break;
+	case 'B':
+	    {
+		Btype *pb=list_entry(p,Btype,list);
+		free(pb);
+		pb=NULL;
+	    }
+	case 'C':
+	    {
+		Ctype *pc=list_entry(p,Ctype,list);
+		free(pc);
+		pc=NULL;
+	    }
+			
+	    break;
+	default:
+	    break;
+    }
+}
 ```
 </details>
 <details>
