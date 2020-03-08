@@ -70,10 +70,37 @@ CO<sub>2</sub>
 
 ***  
 <details>
-  <summary>c</summary>
+<summary>c</summary>
+
+-注释  
+代码本身就是自解释的，根本不需要注释。这是最高境界。注释应该说明下面的代码主要完成什么样的功能，为什么需要他，其主要算法怎么设计的，等等。而不是解释代码是怎么工作的——注释是给人看的，想想：5年或10年之后，我还能不能很快看懂我写的程序；或者，把程序交给另外一个程序员，他能不能很快地理解代码并进行维护。  
+-功能性能智能  
+功能：编程  
+性能：（技术基础）操作系统的文件管理，进程调度，内存管理，网络的七层模型，TCP/UDP的协议，语言用法、编译和类库的实现，数据结构，算法等  
+智能：（计算机学院派论文）搜索算法，推荐算法，预测，统计，机器学习，图像识别，分布式架构和算法等  
+
+- 重定向  
+清空输入缓冲区  
+char ch;  
+while ((ch = getchar()) != '\n' && ch != EOF);  
+freopen("in.txt", "r", stdin);          输入重定向   
+freopen("Debug\\out.txt", "w", stdout); 输出重定向  
+freopen("CON", "r", stdin);             切换为标准输入（重定向到控制台）  
+freopen("CON", "w", stdout);            切换为标准输出（重定向到控制台）  
+<details>
+- 内存拷贝  
+内存拷贝函数：将起始位置des长度n的内存以字节为单位拷贝到起始位置res  
+void memcpy(char*des,char*res,int n)    
+void memmove(char*des,char*res,int n)   
+区别：当des、res空间有重叠时，第一个函数可能不成功，第二个都可以；  
+原理：当des<res时，两个一样，都ok；反之，第二个函数从res+n逆序拷贝到des+n  
+- '\0'  
+‘\0’作为字符，等价于’ ’，输出一个空格；在字符串中时（如出现在printf中），表示字符串结束  
+当字符数组中有一个元素为’\0’时，则它同时也是一个字符串；当有多个时，第一个起作用  
+字符串，在最后隐含加了一个’\0’，占据内存空间，但不计入字符串长度；当有多个时，第一个起作用；一般而言，即是最后元素为’\0’的字符数组  
 
 <details>
-  <summary>complement</summary>
+<summary>complement</summary>
   
 In computers, integers are stored in the form of complemen. Let the word length of computer be n, then the integer range:[-2<sup>n</sup>,2<sup>n</sup> -1]。  
 
@@ -830,6 +857,7 @@ void BinarySearch2(int v[],int n,int k,int *lb,int *rb)
 <details>
 <summary>sort</summary>
 
+排序的稳定性的意义：除非要排序的内容是一个复杂对象的多个数字属性，且其原本的初始顺序存在意义，那么我们需要在二次排序的基础上保持原有排序的意义，才需要使用到稳定性的算法，例如要排序的内容是一组原本按照价格高低排序的对象，如今需要按照销量高低排序，使用稳定性算法，可以使得想同销量的对象依旧保持着价格高低的排序展现，只有销量不同的才会重新排序。（当然，如果需求不需要保持初始的排序意义，那么使用稳定性算法依旧将毫无意义）。  
 <details>
 <summary>bubble sort</summary>
 
@@ -975,7 +1003,13 @@ void swap(int v[],int i,int j)
 
 <details>
   <summary>algorithm</summary>
-  
+
+Program=Data Structure+Algorithm  
+time complexity:O(1),O(logn),O(n),O(nlogn),O(n^2),O(2^n),O(n!),O(n^n) 
+correct:  程序执行逻辑正是自己设定和期待的，执行结果正确  
+clear:让自己（及别人）在N年之后稍加研究即可迅速理解、看懂；不刻意追求极致效率和简洁而牺牲可读性；多用简单、易懂、成熟、稳定的代码、算法等   
+Robustness:容错、安全，对各种（非法、无效、错误等）输入及各种边界、临界、极限、特例等情况都能正确处理  
+cost:时间、空间等资源的消耗  
 <details>
 <summary>Kim Larsen</summary>
 
@@ -1144,6 +1178,13 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 <details>
 <summary>store</summary>
 
+```
+不计入成交不卖                             计入成交不卖
+I do not need this order any more.       The sellers raised the price of this order.
+other reasons.                           The seller is unable to ship my order by selected shipping method.
+                                         The seller did not respond to my question.
+                                         Products out of stock.
+```
 - top brand  
   - [junsun](https://junsun.aliexpress.com/store/1182006)  
   - [qss](https://okqss.aliexpress.com/store/916581)   
@@ -1189,6 +1230,13 @@ fooling around瞎折腾
 - sentence
 ```
 Chance favors the prepared mind.
+Dear fans,
+we know you've been excited to get your hands on the ROG phone II. While we have had steady availability for long,but due to the disruption in supply chain caused by the prevailing situation in Asia.
+Rest assured we are working hard to ensure that your favourite gaming smartphone will be back in stock soon,we will keep you updated.
+Thank you for your patience!
+
+Team ASUS
+
 ```
 - 列表项2    
 </details>
@@ -1235,7 +1283,35 @@ I have suffered and despaired and known death,and I am glad that I am in  this g
 坦白说，亲爱的，我不在乎。  
 Frankly, my dear, l don't give a damn.  
 只要足够的勇气，你无需虚名。  
-With enough courage, you can do without a reputation.  
+With enough courage, you can do without a reputation. 
+“在核心技术领域，一个伟大而自尊的民族决不能幻想别人的恩赐，自主创新之路，注定是一条艰辛之路，但更是一条希望之路。”------ 中国航空发动机之父吴大观  
+“中国在国际上那么隐忍退让，甚至以大慈善家的豪气用巨资援助他国，为何国际上还不断提及中国威胁论？”一位位德国人说了一句话：“一个敢卖给自己同胞有毒食品的民族，一个不惜以残害自己同胞来追逐金钱的民族，一个不懂得爱自己同胞的国家，底线在哪里？什么事不敢做？你难道不觉得这很可怕吗？”  
+摄影时机身后面的头比前面的头更重要  
+户外安全只与参与者的心态、对安全的意识及责任感有关，无关于装备。最安全的装备是自己大脑中的那一根弦！人是最根本的，意識是最重要的。  
+老八太幼稚了，一个靠对官员封官许愿搞收买的帝位竞争者，上位后会损害皇权的权威和利益。老皇帝只要洞若观火就不会作为储君……选一个在政治上更有手段的继承人，比仅仅能在明面上赢得民心的更重要。  
+爱因斯坦的名言――“只要你有一件合理的事去做，你的生活就会显得特别美好”  
+嫌弃父母除了给本来亲近的亲子关系带来裂痕以外，基本毫无用处。试想你父母活了四五十岁，他们自身的世界观价值观已经成型，你不过十几二十岁，还想把他们活了几十年的价值观改过来？更不用说你还是他们的子女，在传统意义上需要孝“顺”父母。与其怨天尤人，不如自强不息，靠自己的成功让父母过上上一个阶层的生活，或许能改变一点点他们的价值观。既然无用，那么为什么要嫌弃父母呢？归根结底还是埋怨父母没有给自己带来更好的生活，所以基本可以断定有此想法的人都有依靠外力的习惯，生活出了问题喜欢从外部找原因而不是自身。所谓子不嫌母丑，狗不嫌家贫，出身是一个人不能选择的，是命，这是每个人必须认识到的生活的残酷一面。与其怨天尤人，不如逆天改命，我命由我不由天，有时候人真的需要一点情怀才能更好地面对现实的残酷。  
+“Morir cuerdo y Vivir loco”。译为“一生惑幻，监殁见真”的这句墓志铭可解释为“人生在世时沉迷于其中，顿然醒悟时却已走到尽头”。要记住塞万提斯曾说过，“除了死亡，世上没有什么解决不了的事情”。
+很多时候，经常会听到人说，死都不怕，还怕活着吗，为什么要选择去自杀？这里面有逃避，应该也有解脱的成分，没有勇气再去面对，却产生了不惧死的新勇气，自杀也并是那么简单的，让你站在天台上跳下去，也许给你一万个理由，你都不会跳，但对于折磨致残的精神来说，跳下去的这个肉体已经死了，那一刻要解放的其实是灵魂。  
+古人早就把人的职业进阶分成了七层：奴、徒、工、匠、家、师、圣。  
+ 奴： 非自愿和靠人监督的人  
+ 徒： 能力不足，肯自愿学习的人  
+ 工： 老老实实，按规矩做事的人  
+ 匠： 精通一门技艺或手艺的人  
+ 师： 掌握了规律，又能将其传授给他人的人  
+ 家： 有固定的信念，让别人生活得更好的人  
+ 圣： 精通事理，通达万物的人  
+KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“保持简单易懂”。其实KISS原则是Keep it Simple and Stupid的缩写，即把一个产品写得连白痴都会看得懂，因而也被称为“懒人原则”。  
+武力决定权利，权利决定货币。所以LMT根本不需要和为了挣钱而拼搏的公司相比较，不在一个维度上。它是坐庄的层面里，可以洗其它公司的牌。  
+保存好你写过的所有的程序--那是你最好的积累之一。  
+-coolshell  
+人多可能恰恰说明你可能在干一个劳动密集型的事情，这并没有什么可自豪的。真正自豪的不是在战争中用人海战术让大量的人去当炮灰，而是用一个小分队端掉敌军的军火库或指挥部。所以，关键不是你有多少人，关键是你做的事是不是有非凡的意义，而且你用了最小当量的资源。  
+工作狂往往不得要领。他们花大把大把的时间去解决问题，他们以为能靠蛮力来弥补思维上的惰性，其结果就是折腾出一堆粗糙无用的解决方案。  
+工作狂不是英雄。他们不是在节约时间而是在浪费生命。**真正的英雄早已想出了办法，搞定一切，然后回家了。**  
+模仿的问题在于，简单的复制扼杀了深层的理解——而理解才能激发成长。你不但要知其然，还要知其所以然。而当你复制时，你会忽视这一点。你照搬的只是表面，而不是本质。  
+写作是一种深度思考，当你把你脑子里想的东西写下来的时候，你就会发现你的思考更多了。  
+只有简约的东西，才会显得更精致，才会显得更专业。简化不是简陋，简化是对事物一种抽象和归纳能力。  
+很多人都觉得技术就是找几个人来写代码这么简单，这就好像他们觉得在家里安个自来水安个电灯很简单，他们忘了水笼头后面的那个自来水厂那个发电厂有多复杂。  
 - 菜根谭  
 [待小人不难于严，而难于不恶；待君子不难于恭，而难于有礼](https://baijiahao.baidu.com/s?id=1622152910820870515&wfr=spider&for=pc)  
 - 罗辑思维  
