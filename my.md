@@ -317,17 +317,67 @@ List FindKth(int k,List head)
 /**
     GenList
 */
-typedef struct tagGenListNode{
+struct GenListNode{
     void *data;
-    struct tagGenListNode *next;	
-}GenListNode;
+    struct GenListNode *next,*prev;
+    char nodetype;	
+};
 
-typedef struct{
-    GenListNode *head,*tail;
-    int length;
-    int data_len;
-}GenList;
+typedef struct GenListNode *glist;
 
+glist GenList_Init(void)
+{
+    glist *p=(glist)malloc(sizeof(struct GenListNode));
+    if (p) {
+	p->next=p;
+	p->prev=p;
+	p->nodetype=NULL;
+	}
+	
+    return p;
+}
+
+void GenList_Clear(glist head)
+{
+    glist p;
+	
+    while (head->next!=head) {
+	p=head->next;
+	GenList_Delete(head,p);
+    }
+}
+
+void GenList_Destroy(glist head)
+{
+    glist p;
+	
+    while (head->next!=head) {
+	p=head->next;
+	GenList_Delete(head,p);
+    }
+    
+    free(head);
+    head=NULL;
+}
+
+void GenList_AddHead(glist head,glist *p)
+{
+    head->next->prev=p;
+    p->prev=head;
+    p->next=head->next;
+    head->next=p;
+}
+
+void GenList_Delete(glist head,glist p)
+{
+    if (!p) return;
+    p->prev->next=p->next;
+    p->next->prev=p->prev;
+
+    free(p->data);
+    free(p);
+    p=NULL;
+}
 /**
     VirList  
 */
@@ -343,7 +393,7 @@ typedef struct list_head *vlist;
 
 vlist VirList_Init(void)
 {
-    list *p=(vlist)malloc(sizeof(struct list_head));
+    vlist *p=(vlist)malloc(sizeof(struct list_head));
     if (p) {
 	p->next=p;
 	p->prev=p;
@@ -395,6 +445,7 @@ void VirList_AddTail(vlist head,vlist p)
 
 void VirList_Delete(vlist head,vlist p)
 {
+    if (!p) return;
     p->prev->next=p->next;
     p->next->prev=p->prev;
 
@@ -562,7 +613,7 @@ void Delete(SkipList &head,int x)
     
     // record every level value whose next = insert value in update[];else NULL
     int level=GetLevelSkipList(head);
-    SkipList update[layer];
+    SkipList update[level];
     SkipList p=head,q;
     int i=level-1;
     
