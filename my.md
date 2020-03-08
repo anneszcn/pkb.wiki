@@ -498,6 +498,9 @@ void Delete(SkipList &head,int x)
     }
 }
 
+/**
+total:level;from top to down:level-1,...,1,0
+*/
 int GetLevelSkipList(SkipList head)
 {
     int level=1;
@@ -1012,7 +1015,7 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
   - [infitary official](https://www.aliexpress.com/store/1491927)  
 - ezt  
   - [ezt](https://www.aliexpress.com/store/5491050) 
-- amzaon  
+- amazon  
 [skywalker](https://www.amazon.com/sp?_encoding=UTF8&asin=B07Q2P4V2R&isAmazonFulfilled=0&isCBA=&marketplaceID=ATVPDKIKX0DER&orderID=&seller=A2PKNZXPNIZ66N&tab=&vasStoreID=) 
 </details>
 
