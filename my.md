@@ -1013,7 +1013,7 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 - ezt  
   - [ezt](https://www.aliexpress.com/store/5491050) 
 - amzaon  
-  - [skywalker](www.amazon.com) 
+[skywalker](https://www.amazon.com/sp?_encoding=UTF8&asin=B07Q2P4V2R&isAmazonFulfilled=0&isCBA=&marketplaceID=ATVPDKIKX0DER&orderID=&seller=A2PKNZXPNIZ66N&tab=&vasStoreID=) 
 </details>
 
 <details>
