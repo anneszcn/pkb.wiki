@@ -8,7 +8,7 @@
 `## 二级标题`  
 `### 三级标题`  
 `#### 四级标题`  
-`##### 五级标题`  
+`##### 五级标题`
 `###### 六级标题`  
 2. 链接  
 [GitHub](https://github.com)  
@@ -200,6 +200,29 @@ void inputandoutput(void)
     printf("%s",);
 }
 ```
+</details>
+<details>
+<summary>array,pointer</summary>
+
+对一个变量赋值，就是对变量所在的地址写入相应的值  
+数组名在两种情况下不被视为指向起始元素的指针  
+1.作为sizeof运算符的操作数出现时  
+2.作为取址运算符&的操作数出现时。  
+
+``` c
+/**
+    A[m][n]
+    A---A[0]--->第0行n个元素    A[0][0],A[0][1]...A[0][n-1]
+        A[1]--->第1行n个元素    A[1][0],A[1][1]...A[1][n-1]
+        ... --->   ...
+      A[m-1]--->第m-1行n个元素  A[m-1][0]...      A[m-1][n-1]
+*/
+int **A,i,m,n;
+A=(int**)malloc(sizeof(int*)*m);
+for (i=0;i<m;i++)
+    A[i]=(int*)malloc(sizeof(int)*n);
+```
+
 </details>
 <details>
 <summary>digit</summary>
