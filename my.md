@@ -1314,6 +1314,12 @@ Was mich nicht umbringt, macht mich stärker.
 Power tends to corrupt; absolute power corrupts absolutely.  
 I know not with what weapons World War III will be fought, but World War IV will be fought with sticks and stones.  
 Two things are infinite: the universe and human stupidity; and I’m not sure about the universe.  
+“只要你有一件合理的事去做，你的生活就会显得特别美好。”  
+Imagination is more important than knowledge. Imagination is more important than knowledge. Logic will get you from A to B. Imagination will take you everywhere.  
+Innovation is not the product of logical thought,even though the final product is tied to a logical structure.
+创新不是由逻辑思维带来的，尽管最后的产物有赖于一个符合逻辑的结构。  
+If you can't explain it simply,you don't understand it well enough. When the solution is simple,God is answering.  
+If we knew what we were doing,it wouldn't be called research,would it?
 I leave no trace of wings in the air,but I am glad I have had my flight. 
 There is a crack in everything,that's how the light get in. ---Leonard Cohen《Anthem》  
 Bill Gates:Don't compare yourself with anyone in this world...if you do so,you are insulting yourself.  
@@ -1337,7 +1343,6 @@ With enough courage, you can do without a reputation.
 摄影时机身后面的头比前面的头更重要  
 户外安全只与参与者的心态、对安全的意识及责任感有关，无关于装备。最安全的装备是自己大脑中的那一根弦！人是最根本的，意識是最重要的。  
 老八太幼稚了，一个靠对官员封官许愿搞收买的帝位竞争者，上位后会损害皇权的权威和利益。老皇帝只要洞若观火就不会作为储君……选一个在政治上更有手段的继承人，比仅仅能在明面上赢得民心的更重要。  
-爱因斯坦的名言――“只要你有一件合理的事去做，你的生活就会显得特别美好”  
 嫌弃父母除了给本来亲近的亲子关系带来裂痕以外，基本毫无用处。试想你父母活了四五十岁，他们自身的世界观价值观已经成型，你不过十几二十岁，还想把他们活了几十年的价值观改过来？更不用说你还是他们的子女，在传统意义上需要孝“顺”父母。与其怨天尤人，不如自强不息，靠自己的成功让父母过上上一个阶层的生活，或许能改变一点点他们的价值观。既然无用，那么为什么要嫌弃父母呢？归根结底还是埋怨父母没有给自己带来更好的生活，所以基本可以断定有此想法的人都有依靠外力的习惯，生活出了问题喜欢从外部找原因而不是自身。所谓子不嫌母丑，狗不嫌家贫，出身是一个人不能选择的，是命，这是每个人必须认识到的生活的残酷一面。与其怨天尤人，不如逆天改命，我命由我不由天，有时候人真的需要一点情怀才能更好地面对现实的残酷。  
 “Morir cuerdo y Vivir loco”。译为“一生惑幻，监殁见真”的这句墓志铭可解释为“人生在世时沉迷于其中，顿然醒悟时却已走到尽头”。要记住塞万提斯曾说过，“除了死亡，世上没有什么解决不了的事情”。
 很多时候，经常会听到人说，死都不怕，还怕活着吗，为什么要选择去自杀？这里面有逃避，应该也有解脱的成分，没有勇气再去面对，却产生了不惧死的新勇气，自杀也并是那么简单的，让你站在天台上跳下去，也许给你一万个理由，你都不会跳，但对于折磨致残的精神来说，跳下去的这个肉体已经死了，那一刻要解放的其实是灵魂。  
