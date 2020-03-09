@@ -1327,7 +1327,7 @@ Was mich nicht umbringt, macht mich stärker.
 Power tends to corrupt; absolute power corrupts absolutely.  
 I know not with what weapons World War III will be fought, but World War IV will be fought with sticks and stones.  
 Two things are infinite: the universe and human stupidity; and I’m not sure about the universe.  
-“只要你有一件合理的事去做，你的生活就会显得特别美好。”  
+**只要你有一件合理的事去做，你的生活就会显得特别美好。**  
 Imagination is more important than knowledge. Imagination is more important than knowledge. Logic will get you from A to B. Imagination will take you everywhere.  
 Innovation is not the product of logical thought,even though the final product is tied to a logical structure.
 创新不是由逻辑思维带来的，尽管最后的产物有赖于一个符合逻辑的结构。  
