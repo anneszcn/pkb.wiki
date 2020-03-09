@@ -217,6 +217,18 @@ void inputandoutput(void)
         ... --->   ...
       A[m-1]--->第m-1行n个元素  A[m-1][0]...      A[m-1][n-1]
 */
+int *p,size,newsize,;
+p=(int*)malloc(sizeof(int)*size);
+int *newp;
+newp=(int*)realloc(p,newsize);
+if (!newp) {
+    //error
+    
+}
+p=newp;
+free(p);
+p=NULL;
+
 int **A,i,m,n;
 A=(int**)malloc(sizeof(int*)*m);
 for (i=0;i<m;i++)
