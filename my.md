@@ -1309,7 +1309,7 @@ Team ASUS
 「迟来的正义非正义」（Justice delayed is justice denied）  
 
 
-“正义不但要伸张，还要被看着伸张！”（Justice not only must be served, it must be seen to be served!）  
+Justice not only must be served, it must be seen to be served!  
 世上有两样东西不可直视，一是太阳，二是人心。  
 道德是靠不住的,真正靠得住的是力量的平衡。  
 欲悲闻鬼叫，我哭豺狼笑。洒泪祭雄杰，扬眉剑出鞘。  
@@ -1320,8 +1320,7 @@ Team ASUS
 工业软件的本质是工业品。它从来都是工业的结晶，而非IT的产物。工业软件是工业化长期积累的工业知识与诀窍的结晶，是工业化进程的不可缺少的伴生物。  
 - quotes by famous people,etc  
 “在核心技术领域，一个伟大而自尊的民族决不能幻想别人的恩赐，自主创新之路，注定是一条艰辛之路，但更是一条希望之路。”------ 中国航空发动机之父吴大观  
-幸福的生活有三个不可缺少的因素：一是有希望，二是有事做，三是能爱人。出自当代英国爱尔兰著名《圣经》注释学家巴克莱博士《花香满径》开篇。  
-Happy life there  are three indispensable factors:one  is the hope,the two is something to do,three is to love.  William Barclay  
+Happy life there are three indispensable factors:one is the hope,the two is something to do,three is to love.  William Barclay  
 What does not kill me, makes me stronger.  
 Was mich nicht umbringt, macht mich stärker.  
 Power tends to corrupt; absolute power corrupts absolutely.  
@@ -1338,8 +1337,7 @@ There is a crack in everything,that's how the light get in. ---Leonard Cohen《A
 Bill Gates:Don't compare yourself with anyone in this world...if you do so,you are insulting yourself.  
 There are two forms of life in the world: one is rotten and the other is burning.  
 生命的形式无外乎两种，一种是燃烧，一种是腐朽。  
-I have suffered and despaired and known the death and I am glad that I am in this great world.  
-我曾经受苦过，曾经失望过，曾经体会过死亡，于是我以我在这伟大的世界里为乐。  
+I have suffered and despaired and known the death and I am glad that I am in this great world.    
 在无情地破除一系列自我异化的物态追求之后，自私因无聊而受到嘲弄；真正的自我在剥除虚妄后变得既本真又空灵。《相约星期二》  
 有两种东西，我对它们的思考越是深沉和持久，它们在我心灵中唤起的惊奇和敬畏就会越来越历久弥新，一个是我们头顶浩瀚灿烂的星空，另一个就是我们心中崇高的道德法则。  
 未经思考的人生毫无意义。 
@@ -1387,10 +1385,8 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 《看不懂的英美法》：一个法律原则一旦到社会现实当中，它就会遇到很多这样的具体案例的挑战……（放炮仗）……所以法律从来一旦遇到具体问题的时候，抽象的原则是没有用的。
 - 非诚勿扰  
 [顾贞观《活着》](https://v.youku.com/v_show/id_XMzkwMjYzMzA4MA==.html?spm=a2h0k.11417342.soresults.dselectbutton&s=7d04efbfbdefbfbdd8b8)    
-```
-活着，还要活着，是呀，可世间万物，谁个不是为了活着？！
-蜘蛛结网、蚯蚓松土为了活着，缸里的金鱼摆尾、架上的鹦鹉学舌为了活着、满世界蜂忙蝶乱、牛马奔走、狗跳鸡飞谁个不是为了活着？！
-可是人呢，人生在世也只是为了活着？！
-人，万物之灵长亿斯年修炼的形骸，天地间无与伦比的精魂，也只是为了活着？！
-```
+活着，还要活着，是呀，可世间万物，谁个不是为了活着？！  
+蜘蛛结网、蚯蚓松土为了活着，缸里的金鱼摆尾、架上的鹦鹉学舌为了活着、满世界蜂忙蝶乱、牛马奔走、狗跳鸡飞谁个不是为了活着？！  
+可是人呢，人生在世也只是为了活着？！  
+人，万物之灵长亿斯年修炼的形骸，天地间无与伦比的精魂，也只是为了活着？！  
 </details>
