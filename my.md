@@ -1076,6 +1076,10 @@ cost:时间、空间等资源的消耗
 [递归实现二叉树的基本操作](https://www.cnblogs.com/acgoto/p/8952527.html)  
 [二叉树的递归](https://www.cnblogs.com/rnanprince/p/11595176.html)  
 [二叉树基本算法](https://blog.csdn.net/Youyou_0826/article/details/70303504)  
+[算法：树和图-理论](https://blog.csdn.net/Rabbit_Judy/article/details/85303604)  
+[算法：树和图-实战](https://blog.csdn.net/weixin_43126117/article/details/98626668)  
+[二叉树的常见算法](https://blog.csdn.net/qq_25467397/article/details/81432330?depth_1-utm_source=distribute.pc_relevant.none-task&utm_source=distribute.pc_relevant.none-task)  
+
 </details>
 <details>
 <summary>Kim Larsen</summary>
