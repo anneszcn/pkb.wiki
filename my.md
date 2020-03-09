@@ -1067,6 +1067,15 @@ cost:时间、空间等资源的消耗
 这就是递归，拍拍小朋友的背可以类比函数调用，而小朋友们都记得要传消息、送本子，是因为他们有记忆力，这可以类比栈。
 ```
 [内涵与应用](https://blog.csdn.net/justloveyou_/article/details/71787149)  
+[二叉树与递归的前世今生](https://www.jianshu.com/p/2db48864c314)  
+[二叉树递归算法](https://blog.csdn.net/cheng_cuo_tuo/article/details/80197990)  
+[二叉树和递归](https://blog.csdn.net/goldfish3/article/details/89056912)  
+[二叉树与递归](https://blog.csdn.net/qq_37050329/article/details/84195758)  
+[二叉树的各种操作](https://blog.csdn.net/zxzxzx0119/article/details/79808127)  
+[二叉树基本操作-C语言实现](https://www.cnblogs.com/zhengyu-ahu/p/12038823.html)  
+[递归实现二叉树的基本操作](https://www.cnblogs.com/acgoto/p/8952527.html)  
+[二叉树的递归](https://www.cnblogs.com/rnanprince/p/11595176.html)  
+[二叉树基本算法](https://blog.csdn.net/Youyou_0826/article/details/70303504)  
 </details>
 <details>
 <summary>Kim Larsen</summary>
