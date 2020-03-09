@@ -5,8 +5,9 @@
 
 ***
 <details>
-<summary>Markdown</summary>
+<summary>GiHubt</summary>
 
+[GitHub使用指南](https://github.com/xirong/my-git/blob/master/how-to-use-github.md)  
 [Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199) 
 1. 标题    
 （注意：#后有一个空格）   
