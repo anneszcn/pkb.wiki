@@ -1079,6 +1079,9 @@ cost:时间、空间等资源的消耗
 [算法：树和图-理论](https://blog.csdn.net/Rabbit_Judy/article/details/85303604)  
 [算法：树和图-实战](https://blog.csdn.net/weixin_43126117/article/details/98626668)  
 [二叉树的常见算法](https://blog.csdn.net/qq_25467397/article/details/81432330?depth_1-utm_source=distribute.pc_relevant.none-task&utm_source=distribute.pc_relevant.none-task)  
+[二叉树的常见操作实现](https://www.cnblogs.com/utank/p/12058322.html)  
+[树与二叉树相关算法](https://www.cnblogs.com/brianyi/p/10179100.html)  
+[二叉树操作（面试必备）](https://segmentfault.com/a/1190000008850005)  
 
 </details>
 <details>
@@ -1355,6 +1358,11 @@ I have suffered and despaired and known the death and I am glad that I am in thi
 有两种东西，我对它们的思考越是深沉和持久，它们在我心灵中唤起的惊奇和敬畏就会越来越历久弥新，一个是我们头顶浩瀚灿烂的星空，另一个就是我们心中崇高的道德法则。  
 未经思考的人生毫无意义。 
 黑夜给了我黑色的眼睛, 我却用它来寻找光明。 
+尽管很多行业看起来门槛很低，但真正的门槛都在入门之后，看起来简单的行业没有一个是好做的。归根结底，现代人比拼的就是对本行业的理解和洞察。人们宁愿花三五天考虑要不要买一件昂贵的衣服，也不愿花三五小时静静地坐下来思考，比如升学、择业、创业这些重要的人生问题。并不是这些人生关键问题太简单了，相反的，是太难了，**很多人会潜意识回避这些问题，拒绝思考**的结果就是未来得到一份痛苦的回忆。一直在走下坡路的人，要么缺乏认知，要么缺乏执行。认知不达标，就没办法提出切实可行的愿景和计划；执行不到位，再好的愿景和计划都是瞎扯淡。认知缺失往往是对大环境、行业、自身认识不到位，对发展规律、趋势、规则、现状一无所知，要么表现为不知道自己不知道，要么表现为自以为知道，其实不知道。但认知升级何其艰难，如果你不能够走过自我否定的痛苦之路，努力的发现自己的无知，不断的思考和请教别人，你就永远不可能做到这一点。  
+- thinking  
+Thinking is the hardest work there is, which is probably the reason so few engage in it.  
+思考是最难的工作，因此，很少有人从事这项工作。——福特  
+假如别人和我一样深刻和持久地思考数学,他们也会做出同样的发现。——高斯  
 - 关于工具  
 不要刻意追求工具的使用，不要为了「使用工具」而使用工具。就像用再好的笔，也不能写出更好的文章。一味追求新工具的使用，过分关注 UI 和功能，而忽略了本来的需求……后来意识到，应该是工具适应我的需求，而不是我去适应工具。  
 - [瑞·达利欧](https://m.sohu.com/a/258981318_384324)   
