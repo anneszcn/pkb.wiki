@@ -1288,6 +1288,19 @@ Team ASUS
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
 「迟来的正义非正义」（Justice delayed is justice denied）  
+
+
+“正义不但要伸张，还要被看着伸张！”（Justice not only must be served, it must be seen to be served!）  
+世上有两样东西不可直视，一是太阳，二是人心。  
+道德是靠不住的,真正靠得住的是力量的平衡。  
+欲悲闻鬼叫，我哭豺狼笑。洒泪祭雄杰，扬眉剑出鞘。  
+人们对“深刻”的追求，存在误区。常识就是从最深刻的道理和最频繁的实践中拎出来的。常识是深刻中的深刻。  
+社会的进步，至少从我们每个人都不做假开始；把标准再放低点：至少从我们每个人不配合做假开始。  
+做假与配合：一个主动一个被动；一个趋利一个避害；一个明确了责任主体，一个虚化掉责任主体——在适者生存趋利避害的生存本能面前，不后好像真的比不前更困难。  
+软件的精髓在于设计，设计是一件很费大脑的事件。对于软件来说，设计没有完美的，它总是一件需要取舍需要权衡的事，比如：时间换空间，空间换时间，TCP或UDP，同步还是异步，数据冗余还不冗余等等。  
+工业软件的本质是工业品。它从来都是工业的结晶，而非IT的产物。工业软件是工业化长期积累的工业知识与诀窍的结晶，是工业化进程的不可缺少的伴生物。  
+- quotes by famous people,etc  
+“在核心技术领域，一个伟大而自尊的民族决不能幻想别人的恩赐，自主创新之路，注定是一条艰辛之路，但更是一条希望之路。”------ 中国航空发动机之父吴大观  
 幸福的生活有三个不可缺少的因素：一是有希望，二是有事做，三是能爱人。出自当代英国爱尔兰著名《圣经》注释学家巴克莱博士《花香满径》开篇。  
 Happy life there  are three indispensable factors:one  is the hope,the two is something to do,three is to love.  William Barclay  
 What does not kill me, makes me stronger.  
@@ -1296,25 +1309,16 @@ Power tends to corrupt; absolute power corrupts absolutely.
 I know not with what weapons World War III will be fought, but World War IV will be fought with sticks and stones.  
 Two things are infinite: the universe and human stupidity; and I’m not sure about the universe.  
 I leave no trace of wings in the air,but I am glad I have had my flight. 
-There  is a crack in everything,that's how the light get in.  
+There is a crack in everything,that's how the light get in. ---Leonard Cohen《Anthem》  
 Bill Gates:Don't compare yourself with anyone in this world...if you do so,you are insulting yourself.  
 There are two forms of life in the world: one is rotten and the other is burning.  
 生命的形式无外乎两种，一种是燃烧，一种是腐朽。  
+I have suffered and despaired and known the death and I am glad that I am in this great world.  
 我曾经受苦过，曾经失望过，曾经体会过死亡，于是我以我在这伟大的世界里为乐。  
-I have suffered and despaired and known death,and I am glad that I am in  this great world.  
-“正义不但要伸张，还要被看着伸张！”（Justice not only must be served, it must be seen to be served!）  
-世上有两样东西不可直视，一是太阳，二是人心。  
 在无情地破除一系列自我异化的物态追求之后，自私因无聊而受到嘲弄；真正的自我在剥除虚妄后变得既本真又空灵。《相约星期二》  
 有两种东西，我对它们的思考越是深沉和持久，它们在我心灵中唤起的惊奇和敬畏就会越来越历久弥新，一个是我们头顶浩瀚灿烂的星空，另一个就是我们心中崇高的道德法则。  
-未经思考的人生毫无意义。  
-道德是靠不住的,真正靠得住的是力量的平衡。  
-黑夜给了我黑色的眼睛, 我却用它来寻找光明。  
-欲悲闻鬼叫，我哭豺狼笑。洒泪祭雄杰，扬眉剑出鞘。  
-人们对“深刻”的追求，存在误区。常识就是从最深刻的道理和最频繁的实践中拎出来的。常识是深刻中的深刻。  
-社会的进步，至少从我们每个人都不做假开始；把标准再放低点：至少从我们每个人不配合做假开始。  
-做假与配合：一个主动一个被动；一个趋利一个避害；一个明确了责任主体，一个虚化掉责任主体——在适者生存趋利避害的生存本能面前，不后好像真的比不前更困难。  
-软件的精髓在于设计，设计是一件很费大脑的事件。对于软件来说，设计没有完美的，它总是一件需要取舍需要权衡的事，比如：时间换空间，空间换时间，TCP或UDP，同步还是异步，数据冗余还不冗余等等。  
-工业软件的本质是工业品。它从来都是工业的结晶，而非IT的产物。工业软件是工业化长期积累的工业知识与诀窍的结晶，是工业化进程的不可缺少的伴生物。  
+未经思考的人生毫无意义。 
+黑夜给了我黑色的眼睛, 我却用它来寻找光明。 
 - [瑞·达利欧](https://m.sohu.com/a/258981318_384324)   
 亚里士多德：悲剧往往都是因为当局者某些性格缺陷所引起的。  
 大多数人之所以一事无成，都是因为两个障碍：一是自我意识障碍，二是思维盲点障碍。自我意识障碍：就是每个人潜意识中的防卫机制，它使人难以接受自己的错误和弱点，并且把建设性的批评教训看做是对自己的冒犯。思维盲点障碍：我们思考问题的结果，往往并不取决于问题本身，而是我们的思维方式，而每个人的思维方式都是有局限性的，因为我们无法理解自己看不到或想象不到的东西。  
@@ -1322,8 +1326,7 @@ I have suffered and despaired and known death,and I am glad that I am in  this g
 坦白说，亲爱的，我不在乎。  
 Frankly, my dear, l don't give a damn.  
 只要足够的勇气，你无需虚名。  
-With enough courage, you can do without a reputation. 
-“在核心技术领域，一个伟大而自尊的民族决不能幻想别人的恩赐，自主创新之路，注定是一条艰辛之路，但更是一条希望之路。”------ 中国航空发动机之父吴大观  
+With enough courage, you can do without a reputation.   
 “中国在国际上那么隐忍退让，甚至以大慈善家的豪气用巨资援助他国，为何国际上还不断提及中国威胁论？”一位位德国人说了一句话：“一个敢卖给自己同胞有毒食品的民族，一个不惜以残害自己同胞来追逐金钱的民族，一个不懂得爱自己同胞的国家，底线在哪里？什么事不敢做？你难道不觉得这很可怕吗？”  
 摄影时机身后面的头比前面的头更重要  
 户外安全只与参与者的心态、对安全的意识及责任感有关，无关于装备。最安全的装备是自己大脑中的那一根弦！人是最根本的，意識是最重要的。  
