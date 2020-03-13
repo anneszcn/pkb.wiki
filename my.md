@@ -1286,10 +1286,32 @@ other reasons.                           The seller is unable to ship my order b
 <details>
 <summary>Logistics</summary>
 
-[JNET](www.j-net.cn)  
-[yw](www.yw56.com.cn)  
-[17track](www.17track.net)  
-[cainiao](global.cainiao.com)  
+[JNET](https://www.j-net.cn)  
+[yw](https://www.yw56.com.cn)  
+[17track](https://www.17track.net)  
+[cainiao](https://global.cainiao.com)  
+</details>
+
+<details>
+  <summary>English</summary>
+  
+- words and expression  
+```
+rest assured(that)  
+fooling around瞎折腾  
+```
+- sentence
+```
+Chance favors the prepared mind.
+Dear fans,
+we know you've been excited to get your hands on the ROG phone II. While we have had steady availability for long,but due to the disruption in supply chain caused by the prevailing situation in Asia.
+Rest assured we are working hard to ensure that your favourite gaming smartphone will be back in stock soon,we will keep you updated.
+Thank you for your patience!
+
+Team ASUS
+
+```
+- 列表项2    
 </details>
 
 </details>
