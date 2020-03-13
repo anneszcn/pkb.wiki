@@ -18,6 +18,7 @@
 `##### 五级标题`
 `###### 六级标题`  
 2. 链接  
+(圆括号内链接前有：https://)  
 [GitHub](https://github.com)  
 [i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
 ![i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg) 
