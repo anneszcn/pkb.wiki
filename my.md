@@ -199,6 +199,10 @@ void inputandoutput(void)
     char *w="76Faf0821c0bc21";
     char *z="79163Ee48fb9b2698f";
     char *_="↓";
+    char *s1="29852@6#361618";
+    char *s2="automation";
+    char *s3="3%72^964&8";
+    char *s4="XXXgpssz..";
     char *symbol[]={"△","▲","□","■","☆","★","○","●","√","≠","≤","≥","≈","≡","∞","℃","©","♂","♀","「","」"};
     char *character[]={"岜沙bia","饕餮tāo tiè","耄耋mào dié","圐圙kū lüè","夶","猇"};
     enum GreekAlphabet={α,β,γ,δ,ε,ζ,η,θ,ι,κ,λ,μ,ν,ξ,ο,π,ρ,σ,τ,υ,φ,χ,ψ,ω};
