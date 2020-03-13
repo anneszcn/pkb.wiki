@@ -1,6 +1,14 @@
 <details>
 <summary>inbox</summary>
 
+Dear  #buyer#,
+    Hope everything goes well with you.
+    First,terribly sorry for having not communicated with you for a long time.
+    Second,coronavirus is serious in China,hope you and your country stay safe and healthy. We will surely overcome the virus in the end by effort of the people all over the world.
+    And,according to the policy of our company,we have closed some stores on Aliexpress...now you are warmly welcome to the store:https://www.aliexpress.com/store/2654185...it is my great honor to serve you. Rest assured we will continue to provide high quality products & services and bring you happy shopping experience.
+Thank you for your support!
+
+Best Regards
 </details>
 
 ***
