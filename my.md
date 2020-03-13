@@ -1282,7 +1282,6 @@ other reasons.                           The seller is unable to ship my order b
 - amazon  
 [skywalker](https://www.amazon.com/sp?_encoding=UTF8&asin=B07Q2P4V2R&isAmazonFulfilled=0&isCBA=&marketplaceID=ATVPDKIKX0DER&orderID=&seller=A2PKNZXPNIZ66N&tab=&vasStoreID=) 
 </details>
-</details>
 
 <details>
   <summary>Logistics</summary>
@@ -1313,6 +1312,7 @@ Team ASUS
 
 ```
 - 列表项2    
+</details>
 </details>
 
 ***
