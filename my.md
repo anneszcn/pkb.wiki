@@ -1237,7 +1237,7 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 </details>
 
 <details>
-  <summary>OA,app,etc</summary>
+<summary>OA,app,etc</summary>
   
 [1024](https://1024tools.com/)  
 [coolshell](https://coolshell.cn/)  
@@ -1285,34 +1285,9 @@ other reasons.                           The seller is unable to ship my order b
 
 <details>
 <summary>Logistics</summary>
-  
-[JNET](www.j-net.cn)  
-[yw](www.yw56.com.cn)  
-[17track](www.17track.net)  
-[cainiao](global.cainiao.com)  
+
 </details>
 
-<details>
-  <summary>English</summary>
-  
-- words and expression  
-```
-rest assured(that)  
-fooling around瞎折腾  
-```
-- sentence
-```
-Chance favors the prepared mind.
-Dear fans,
-we know you've been excited to get your hands on the ROG phone II. While we have had steady availability for long,but due to the disruption in supply chain caused by the prevailing situation in Asia.
-Rest assured we are working hard to ensure that your favourite gaming smartphone will be back in stock soon,we will keep you updated.
-Thank you for your patience!
-
-Team ASUS
-
-```
-- 列表项2    
-</details>
 </details>
 
 ***
