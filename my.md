@@ -1333,6 +1333,8 @@ Team ASUS
 <details>
   <summary>other</summary>
 
+[中国现代精英人物](https://www.docin.com/p-919561859.html)  
+[陆士嘉](https://www.sohu.com/a/365436657_120271802)  
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
