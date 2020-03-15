@@ -198,7 +198,8 @@ void inputandoutput(void)
     char *va="<<";
     char *w="76Faf0821c0bc21";
     char *z="79163Ee48fb9b2698f";
-    char *_="↓";
+    char *_="↓";;
+    char *h={"heaven","102361503","hell"}
     char *s1="29852@6#361618";
     char *s2="automation";
     char *s3="3%72^964&8";
