@@ -1263,16 +1263,19 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 <details>
 <summary>aliexpress</summary>
 
-<details>
-<summary>store</summary>
-
 ```
+正常放款是在买家确认收货的15天后  
+提前放款，这个是根据店铺销售额好评率纠纷率等指标核实的，符合要求会自动加入，目前不支持主动申请。  
+
 不计入成交不卖                             计入成交不卖
 I do not need this order any more.       The sellers raised the price of this order.
 other reasons.                           The seller is unable to ship my order by selected shipping method.
                                          The seller did not respond to my question.
                                          Products out of stock.
 ```
+<details>
+<summary>store</summary>
+
 - top brand  
   - [junsun](https://junsun.aliexpress.com/store/1182006)  
   - [qss](https://okqss.aliexpress.com/store/916581)   
@@ -1340,8 +1343,6 @@ Team ASUS
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
 「迟来的正义非正义」（Justice delayed is justice denied）  
-
-
 Justice not only must be served, it must be seen to be served!  
 世上有两样东西不可直视，一是太阳，二是人心。  
 道德是靠不住的,真正靠得住的是力量的平衡。  
@@ -1359,6 +1360,7 @@ Justice not only must be served, it must be seen to be served!
 嫌弃父母除了给本来亲近的亲子关系带来裂痕以外，基本毫无用处。试想你父母活了四五十岁，他们自身的世界观价值观已经成型，你不过十几二十岁，还想把他们活了几十年的价值观改过来？更不用说你还是他们的子女，在传统意义上需要孝“顺”父母。与其怨天尤人，不如自强不息，靠自己的成功让父母过上上一个阶层的生活，或许能改变一点点他们的价值观。既然无用，那么为什么要嫌弃父母呢？归根结底还是埋怨父母没有给自己带来更好的生活，所以基本可以断定有此想法的人都有依靠外力的习惯，生活出了问题喜欢从外部找原因而不是自身。所谓子不嫌母丑，狗不嫌家贫，出身是一个人不能选择的，是命，这是每个人必须认识到的生活的残酷一面。与其怨天尤人，不如逆天改命，我命由我不由天，有时候人真的需要一点情怀才能更好地面对现实的残酷。  
 “Morir cuerdo y Vivir loco”。译为“一生惑幻，监殁见真”的这句墓志铭可解释为“人生在世时沉迷于其中，顿然醒悟时却已走到尽头”。要记住塞万提斯曾说过，“除了死亡，世上没有什么解决不了的事情”。
 很多时候，经常会听到人说，死都不怕，还怕活着吗，为什么要选择去自杀？这里面有逃避，应该也有解脱的成分，没有勇气再去面对，却产生了不惧死的新勇气，自杀也并是那么简单的，让你站在天台上跳下去，也许给你一万个理由，你都不会跳，**但对于折磨致残的精神来说，跳下去的这个肉体已经死了，那一刻要解放的其实是灵魂。** 
+刑事侦查普及的说分为基础性工作和研究性工作：基础性就是照本宣科的工作，痕迹检验、现场勘查、材料比对、数据采集；广义上来讲的话还包括群防群治、犯罪预防、社会管理；研究性工作就是依赖前一工作进行数据处理，推断犯罪分子的手法、特征、侦破方向，逐步缩小侦查范围。  
 - to HK  
 [大逃港](http://m.kdnet.net/share-7976387.html)  
 [马思聪](https://www.meipian.cn/1f8d7r0q)  
