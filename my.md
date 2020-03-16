@@ -1337,6 +1337,7 @@ Team ASUS
 <details>
   <summary>other</summary>
 
+[USA](https://www.douban.com/note/279938160/)  
 [中国现代精英人物](https://www.docin.com/p-919561859.html)  
 [陆士嘉](https://www.sohu.com/a/365436657_120271802)  
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
