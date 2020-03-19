@@ -1367,7 +1367,8 @@ Justice not only must be served, it must be seen to be served!
 [马思聪](https://www.meipian.cn/1f8d7r0q)  
 [陈子美](https://wenku.baidu.com/view/848bd0456d85ec3a87c24028915f804d2a168752.html)  
 - quotes by famous people,etc  
-到岁数了，找合适的人结婚，过正常的性生活，和爱上某人，是截然不同的事情。  ——王小波
+到岁数了，找合适的人结婚，过正常的性生活，和爱上某人，是截然不同的事情。  ——王小波  
+爱情发生的概率微乎其微，绝大多数人一辈子也遇不到一次。  ——李银河  
 “在核心技术领域，一个伟大而自尊的民族决不能幻想别人的恩赐，自主创新之路，注定是一条艰辛之路，但更是一条希望之路。”------ 中国航空发动机之父吴大观  
 Happy life there are three indispensable factors:one is the hope,the two is something to do,three is to love.  William Barclay  
 What does not kill me, makes me stronger.  
