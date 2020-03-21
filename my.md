@@ -1345,9 +1345,10 @@ Team ASUS
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
+[丰子恺：找到人生的新出口](http://blog.sina.com.cn/s/blog_14f639f630102zcu6.html?tj=1)  
 「迟来的正义非正义」（Justice delayed is justice denied）  
 Justice not only must be served, it must be seen to be served!  
-世上有两样东西不可直视，一是太阳，二是人心。  
+世上有两样东西不可直视，一是太阳，二是人心。 ——东野圭吾《白夜行》，一读者书评中的一句  
 道德是靠不住的,真正靠得住的是力量的平衡。  
 欲悲闻鬼叫，我哭豺狼笑。洒泪祭雄杰，扬眉剑出鞘。  
 人们对“深刻”的追求，存在误区。常识就是从最深刻的道理和最频繁的实践中拎出来的。常识是深刻中的深刻。  
