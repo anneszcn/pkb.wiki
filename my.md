@@ -1351,6 +1351,8 @@ Team ASUS
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
 [丰子恺：找到人生的新出口](http://blog.sina.com.cn/s/blog_14f639f630102zcu6.html?tj=1)  
+[抗日战争](https://www.sohu.com/a/331328729_622067)  
+[世界的真相](https://zhuanlan.zhihu.com/p/56470988)  
 「迟来的正义非正义」（Justice delayed is justice denied）  
 Justice not only must be served, it must be seen to be served!  
 世上有两样东西不可直视，一是太阳，二是人心。 ——东野圭吾《白夜行》，一读者书评中的一句  
