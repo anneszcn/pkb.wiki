@@ -1067,6 +1067,7 @@ void swap(int v[],int i,int j)
 
 - algorithm  
 Program=Data Structure+Algorithm  
+任何语言上的技巧，都是下策。保存好你写过的所有的程序--那是你最好的积累之一。  
 time complexity:O(1),O(logn),O(n),O(nlogn),O(n^2),O(2^n),O(n!),O(n^n)  
 correct:  程序执行逻辑正是自己设定和期待的，执行结果正确  
 clear:让自己（及别人）在N年之后稍加研究即可迅速理解、看懂；不刻意追求极致效率和简洁而牺牲可读性；多用简单、易懂、成熟、稳定的代码、算法等   
