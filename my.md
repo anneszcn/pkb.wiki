@@ -1066,7 +1066,7 @@ void swap(int v[],int i,int j)
   <summary>algorithm</summary>
 
 - algorithm  
-Program=Data Structure+Algorithm  
+Program=Data Structure+Algorithm 可维护、可扩展、可移植    
 任何语言上的技巧，都是下策。保存好你写过的所有的程序--那是你最好的积累之一。  
 time complexity:O(1),O(logn),O(n),O(nlogn),O(n^2),O(2^n),O(n!),O(n^n)  
 correct:  程序执行逻辑正是自己设定和期待的，执行结果正确  
