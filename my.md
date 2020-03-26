@@ -164,7 +164,27 @@ a-b=a+2<sup>n</sup>-b
 <summary>input & output</summary>
 
 ``` c
-void inputandoutput(void)
+/* 输入检测 */
+g_inputcnt=0; /* 全局变量，用于输入检测，给3次输入机会 */
+void InputCheck(void)
+{
+    int n;
+
+    do {
+	g_inputcnt++;
+	
+	CLEARBUFFER /* 宏，清空输入缓冲区 */
+	if (1==scanf("%d",&n)) break;
+	
+	printf("input error,%d times",g_inputcnt);
+	if (3==g_inputcnt) {
+	    printf("...exit!\n");
+	    return;
+	}else printf("\n");
+    } while (1);
+}
+
+void InputandOutput(void)
 {
     char *month[]={
                       "January",
