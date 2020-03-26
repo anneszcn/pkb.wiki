@@ -180,19 +180,19 @@ while (scanf("%s %c %c", str, &oldchar, &newchar) == 3) /* 或!= EOF , 但前者
 ```
 ``` c
 /* 输入检测 */
-int g_inputcnt=0; /* 全局变量，用于输入检测，给3次输入机会 */
+int inputcnt=0; /* 计数器，给3次输入机会 */
 void InputCheck(void)
 {
     int n;
 
     do {
-	g_inputcnt++;
+	inputcnt++;
 	
 	CLEARBUFFER /* 宏，清空输入缓冲区 */
 	if (1==scanf("%d",&n)) break;
 	
-	printf("input error,%d times",g_inputcnt);
-	if (3==g_inputcnt) {
+	printf("input error,%d times",inputcnt);
+	if (3==inputcnt) {
 	    printf("...exit!\n");
 	    return;
 	}else printf("\n");
