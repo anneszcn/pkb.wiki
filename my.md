@@ -165,7 +165,7 @@ a-b=a+2<sup>n</sup>-b
 
 ``` c
 /* 输入检测 */
-g_inputcnt=0; /* 全局变量，用于输入检测，给3次输入机会 */
+int g_inputcnt=0; /* 全局变量，用于输入检测，给3次输入机会 */
 void InputCheck(void)
 {
     int n;
@@ -182,6 +182,9 @@ void InputCheck(void)
 	    return;
 	}else printf("\n");
     } while (1);
+
+    //TODO
+    
 }
 
 void InputandOutput(void)
