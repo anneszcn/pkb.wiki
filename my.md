@@ -112,6 +112,11 @@ void memmove(char*des,char*res,int n)
 ‘\0’作为字符，等价于’ ’，输出一个空格；在字符串中时（如出现在printf中），表示字符串结束  
 当字符数组中有一个元素为’\0’时，则它同时也是一个字符串；当有多个时，第一个起作用  
 字符串，在最后隐含加了一个’\0’，占据内存空间，但不计入字符串长度；当有多个时，第一个起作用；一般而言，即是最后元素为’\0’的字符数组  
+- [return/exit](https://blog.csdn.net/qq_29350001/article/details/53096908?depth_1-utm_source=distribute.pc_relevant.none-task&utm_source=distribute.pc_relevant.none-task)    
+return 是函数的退出(返回)；exit 是进程的退出  
+在stdlib.h中定义  
+#define EXIT_FAILURE 1 //异常  
+#define EXIT_SUCCESS 0 //正常  
 <details>
 <summary>complement</summary>
   
