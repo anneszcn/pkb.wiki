@@ -1433,7 +1433,7 @@ Bill Gates:Don't compare yourself with anyone in this world...if you do so,you a
 There are two forms of life in the world: one is rotten and the other is burning.  
 生命的形式无外乎两种，一种是燃烧，一种是腐朽。  
 I have suffered and despaired and known the death and I am glad that I am in this great world.    
-在无情地破除一系列自我异化的物态追求之后，自私因无聊而受到嘲弄；真正的自我在剥除虚妄后变得既本真又空灵。《相约星期二》  
+在无情地破除一系列自我异化的物态追求之后，自私因无聊而受到嘲弄；**真正的自我在剥除虚妄后变得既本真又空灵。**《相约星期二》  
 有两种东西，我对它们的思考越是深沉和持久，它们在我心灵中唤起的惊奇和敬畏就会越来越历久弥新，一个是我们头顶浩瀚灿烂的星空，另一个就是我们心中崇高的道德法则。  
 未经思考的人生毫无意义。  
 黑夜给了我黑色的眼睛, 我却用它来寻找光明。  
