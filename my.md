@@ -102,16 +102,6 @@ CO<sub>2</sub>
 功能：编程  
 性能：（技术基础）操作系统的文件管理，进程调度，内存管理，网络的七层模型，TCP/UDP的协议，语言用法、编译和类库的实现，数据结构，算法等  
 智能：（计算机学院派论文）搜索算法，推荐算法，预测，统计，机器学习，图像识别，分布式架构和算法等  
-
-- 重定向  
-清空输入缓冲区  
-char ch;  
-while ((ch = getchar()) != '\n' && ch != EOF);  
-freopen("in.txt", "r", stdin);          输入重定向   
-freopen("Debug\\out.txt", "w", stdout); 输出重定向  
-freopen("CON", "r", stdin);             切换为标准输入（重定向到控制台）  
-freopen("CON", "w", stdout);            切换为标准输出（重定向到控制台）  
-<details>
 - 内存拷贝  
 内存拷贝函数：将起始位置des长度n的内存以字节为单位拷贝到起始位置res  
 void memcpy(char*des,char*res,int n)    
@@ -122,7 +112,6 @@ void memmove(char*des,char*res,int n)
 ‘\0’作为字符，等价于’ ’，输出一个空格；在字符串中时（如出现在printf中），表示字符串结束  
 当字符数组中有一个元素为’\0’时，则它同时也是一个字符串；当有多个时，第一个起作用  
 字符串，在最后隐含加了一个’\0’，占据内存空间，但不计入字符串长度；当有多个时，第一个起作用；一般而言，即是最后元素为’\0’的字符数组  
-
 <details>
 <summary>complement</summary>
   
@@ -163,6 +152,14 @@ a-b=a+2<sup>n</sup>-b
 <details>
 <summary>input & output</summary>
 
+- 清空输入缓冲区  
+char ch;  
+while ((ch = getchar()) != '\n' && ch != EOF);  
+- 重定向  
+freopen("in.txt", "r", stdin);          输入重定向   
+freopen("Debug\\out.txt", "w", stdout); 输出重定向  
+freopen("CON", "r", stdin);             切换为标准输入（重定向到控制台）  
+freopen("CON", "w", stdout);            切换为标准输出（重定向到控制台）  
 ``` c
 /* 输入检测 */
 int g_inputcnt=0; /* 全局变量，用于输入检测，给3次输入机会 */
