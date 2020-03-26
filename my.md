@@ -160,7 +160,7 @@ freopen("in.txt", "r", stdin);          输入重定向
 freopen("Debug\\out.txt", "w", stdout); 输出重定向  
 freopen("CON", "r", stdin);             切换为标准输入（重定向到控制台）  
 freopen("CON", "w", stdout);            切换为标准输出（重定向到控制台）  
-- scanf返回值  
+- [scanf返回值](https://www.douban.com/note/220299804/)  
 ``` c
 ①正整数，表示正确输入参数的个数。例如执行 scanf("%d %d", &a, &b);   
   如果用户输入"3 4"，可以正确输入，返回2（正确输入了两个变量）；  
