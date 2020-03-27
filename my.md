@@ -1317,6 +1317,12 @@ I do not need this order any more.       The sellers raised the price of this or
 other reasons.                           The seller is unable to ship my order by selected shipping method.
                                          The seller did not respond to my question.
                                          Products out of stock.
+
+以下活动不计入历史最低价
+试用，金币，预售，拼团，平台大促活动。
+俄团不计入其他活动的历史最低价，但会计入俄团自己的最低价。
+flash deal不计入其他活动的历史最低价，但会计入flash deal自己的最低价。
+[详细规则](https://mypromotion.aliexpress.com/promotion_rule.htm?spm=a311a.7996332.0.0.1c19OVQyOVQyAZ)
 ```
 <details>
 <summary>store</summary>
