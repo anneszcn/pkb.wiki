@@ -1389,6 +1389,9 @@ Team ASUS
 <details>
   <summary>other</summary>
 
+[一部蒙古史-消失在风中的草原帝国](http://www.doc88.com/p-9703790298049.html)  
+[蛇之魅惑与心之彷徨:试析《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html)  
+[周晓枫《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html)  
 [USA](https://www.douban.com/note/279938160/)  
 [中国现代精英人物](https://www.docin.com/p-919561859.html)  
 [陆士嘉](https://www.sohu.com/a/365436657_120271802)  
