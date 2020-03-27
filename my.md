@@ -1308,22 +1308,22 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 <details>
 <summary>aliexpress</summary>
 
-```
+- 放款  
 正常放款是在买家确认收货的15天后  
 提前放款，这个是根据店铺销售额好评率纠纷率等指标核实的，符合要求会自动加入，目前不支持主动申请。  
 
-不计入成交不卖                             计入成交不卖
-I do not need this order any more.       The sellers raised the price of this order.
-other reasons.                           The seller is unable to ship my order by selected shipping method.
-                                         The seller did not respond to my question.
-                                         Products out of stock.
+- 成交不卖  
+不计入成交不卖                             计入成交不卖  
+I do not need this order any more.       The sellers raised the price of this order.  
+other reasons.                           The seller is unable to ship my order by selected shipping method.   
+                                         The seller did not respond to my question.  
+                                         Products out of stock.  
 
-以下活动不计入历史最低价
-试用，金币，预售，拼团，平台大促活动。
-俄团不计入其他活动的历史最低价，但会计入俄团自己的最低价。
-flash deal不计入其他活动的历史最低价，但会计入flash deal自己的最低价。
-[详细规则](https://mypromotion.aliexpress.com/promotion_rule.htm?spm=a311a.7996332.0.0.1c19OVQyOVQyAZ)
-```
+- 不计入历史最低价  
+试用，金币，预售，拼团，平台大促活动。  
+俄团不计入其他活动的历史最低价，但会计入俄团自己的最低价。  
+flash deal不计入其他活动的历史最低价，但会计入flash deal自己的最低价。  
+[详细规则](https://mypromotion.aliexpress.com/promotion_rule.htm?spm=a311a.7996332.0.0.1c19OVQyOVQyAZ)   
 <details>
 <summary>store</summary>
 
