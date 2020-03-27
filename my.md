@@ -1,6 +1,13 @@
 <details>
 <summary>inbox</summary>
 
+- Program=Data Structure+Algorithm  
+任何语言上的技巧，都是下策。  
+保存好你写过的所有的程序--那是你最好的积累之一。  
+  1. 效率（时、空等资源消耗）、健壮性  
+  2. 高复用（模块化）、通用性  
+  3. 可维护（可读、可扩展、可移植）  
+---
 Dear  #buyer#,
     Hope everything goes well with you.
     First,terribly sorry for having not communicated with you for a long time.
@@ -87,12 +94,6 @@ CO<sub>2</sub>
 </details>
 
 *** 
-- Program=Data Structure+Algorithm  
-任何语言上的技巧，都是下策。  
-保存好你写过的所有的程序--那是你最好的积累之一。  
-  1. 效率（时、空等资源消耗）、健壮性  
-  2. 高复用（模块化）、通用性  
-  3. 可维护（可读、可扩展、可移植）  
 <details>
 <summary>c</summary>
 
