@@ -1350,6 +1350,8 @@ flash deal不计入其他活动的历史最低价，但会计入flash deal自己
   - [infitary official](https://www.aliexpress.com/store/1491927)  
 - ezt  
   - [ezt](https://www.aliexpress.com/store/5491050) 
+- other  
+YMAX RAISCUBE [CREOZONE](https://creozone-3d-tech.aliexpress.com/store/3107049)  
 - amazon  
 [skywalker](https://www.amazon.com/sp?_encoding=UTF8&asin=B07Q2P4V2R&isAmazonFulfilled=0&isCBA=&marketplaceID=ATVPDKIKX0DER&orderID=&seller=A2PKNZXPNIZ66N&tab=&vasStoreID=) 
 </details>
