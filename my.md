@@ -1405,6 +1405,7 @@ Team ASUS
 [世界的真相](https://zhuanlan.zhihu.com/p/56470988)  
 「迟来的正义非正义」（Justice delayed is justice denied）  
 Justice not only must be served, it must be seen to be served!  
+**要得到你想要的某样东西，最可靠的办法是让你自己配得上它。**  
 世上有两样东西不可直视，一是太阳，二是人心。 ——东野圭吾《白夜行》，读者书评  
 在无情地破除一系列自我异化的物态追求之后，自私因无聊而受到嘲弄；**真正的自我在剥除虚妄后变得既本真又空灵。**《相约星期二》  
 道德是靠不住的,真正靠得住的是力量的平衡。  
