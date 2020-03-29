@@ -1453,7 +1453,11 @@ Justice not only must be served, it must be seen to be served!
 - 战争  
 [中日俄混战](https://www.sohu.com/a/331328729_622067)  
 [世界的真相](https://zhuanlan.zhihu.com/p/56470988)  
-[日军精于战术，疏于战略](https://www.sohu.com/a/130748190_662051)    
+<detail>
+<summary>[日军精于战术，疏于战略](https://www.sohu.com/a/130748190_662051)</summary>
+
+ttt
+</detail>  
 - to HK  
 [大逃港](http://m.kdnet.net/share-7976387.html)  
 [马思聪](https://www.meipian.cn/1f8d7r0q)  
