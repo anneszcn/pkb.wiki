@@ -1348,6 +1348,7 @@ flash deal不计入其他活动的历史最低价，但会计入flash deal自己
   - [hillpow official](https://www.aliexpress.com/store/5246058)  
   - [infitary VIP](https://www.aliexpress.com/store/1859798)  
   - [infitary official](https://www.aliexpress.com/store/1491927)  
+  - [Luna](https://www.aliexpress.com/store/2819098)  
 - ezt  
   - [ezt](https://www.aliexpress.com/store/5491050) 
 - other  
