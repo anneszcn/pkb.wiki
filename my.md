@@ -1313,7 +1313,7 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 默认情况下IE的收藏夹路径为： C:"Documents and Settings"Administrator"Favorites ，我们可以通过修改注册表的方式来修改收藏夹的路径，打开注册表： HKEY_USERs"Software"Microsoft"Windows"CurrentVersion"Explorer"User Shell Folders ，而后把“Favorites”键值修改成Dropbox目录下的一个文件夹路径即可。在多台电脑都进行这样的操作，就可以实现多台电脑自动同步IE收藏夹的功能。  
 - 区域中找不到无线网络  
   一种可能原因：Wireless Zero Configruation依赖于Eventlog服务，如果其被停止则启动之，如果还是找不到无线网络，则点击Wireless Zero configuration之依存关系，应包括Event Log项，如果没有，手工添加之，方法如下：  
-进入注册表[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services]，找到 “WZCSVC” 项目, 双击它的值项“DependOnService”，在值设置窗口输入一行：“Eventlog” （不含引号），点击确定后保存。正常值有下面三项：
+进入注册表[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services]，找到 “WZCSVC” 项目, 双击它的值项“DependOnService”，在值设置窗口输入一行：“Eventlog” （不含引号），点击确定后保存。正常值有下面三项：  
 RpcSs  
 Ndisuio  
 Eventlog  
