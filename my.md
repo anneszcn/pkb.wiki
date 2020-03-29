@@ -1504,6 +1504,9 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 蜘蛛结网、蚯蚓松土为了活着，缸里的金鱼摆尾、架上的鹦鹉学舌为了活着、满世界蜂忙蝶乱、牛马奔走、狗跳鸡飞谁个不是为了活着？！  
 可是人呢，人生在世也只是为了活着？！  
 人，万物之灵长亿斯年修炼的形骸，天地间无与伦比的精魂，也只是为了活着？！  
+- 农村老人  
+[残酷的真相](https://baijiahao.baidu.com/s?id=1604334352067336107&wfr=spider&for=pc)  
+[有多严重](https://www.zhihu.com/question/24670438?sort=created)  
 - beauty  
 [曾之乔](http://n.sinaimg.cn/ent/4_img/upload/79e6b5ad/753/w690h863/20200320/1021-ireifzh0638352.jpg)  
 </details>
