@@ -1303,8 +1303,31 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
   
 [1024](https://1024tools.com/)  
 [coolshell](https://coolshell.cn/)  
-- item 1  
-- item 2    
+- 百度网盘文件无法下载  
+  将其扩展名修改为mp4，打开（出现媒体播放器）即可下载。  
+- 电脑假死  
+  打开任务管理器，结束进程explorer.exe...后打开：【文件】--->【新建任务】，输入"d:"即可（不含引号）。  
+- 收藏夹  
+  （1）注册表内收藏夹HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Applets\Regedit\Favorites  
+  （2）用Dropbox同步IE收藏夹  
+默认情况下IE的收藏夹路径为： C:"Documents and Settings"Administrator"Favorites ，我们可以通过修改注册表的方式来修改收藏夹的路径，打开注册表： HKEY_USERs"Software"Microsoft"Windows"CurrentVersion"Explorer"User Shell Folders ，而后把“Favorites”键值修改成Dropbox目录下的一个文件夹路径即可。在多台电脑都进行这样的操作，就可以实现多台电脑自动同步IE收藏夹的功能。  
+- 区域中找不到无线网络  
+  一种可能原因：Wireless Zero Configruation依赖于Eventlog服务，如果其被停止则启动之，如果还是找不到无线网络，则点击Wireless Zero configuration之依存关系，应包括Event Log项，如果没有，手工添加之，方法如下：  
+进入注册表[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services]，找到 “WZCSVC” 项目, 双击它的值项“DependOnService”，在值设置窗口输入一行：“Eventlog” （不含引号），点击确定后保存。正常值有下面三项：
+RpcSs  
+Ndisuio  
+Eventlog  
+之后必须重新启动 “Wireless Zero Configuration” 服务即可。  
+- 文件夹快捷方式（以资源管理器方式打开）  
+  c:\WINDOWS\explorer.exe /e,d:\  
+- 导出文件夹目录  
+   tree [directory] /f  >xxx.txt  
+- PS启动时提示“不能打开暂存盘文件”  
+  打开PS同时一直按住ctrl+alt，改暂存盘即可。  
+- 让浏览器变成文本编辑器  
+  在地址栏输入：data:text/html,<html contenteditable>  
+
+
 </details>
 
 ***
