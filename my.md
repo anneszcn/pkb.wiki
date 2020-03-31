@@ -1550,4 +1550,6 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 [有多严重](https://www.zhihu.com/question/24670438?sort=created)  
 - beauty  
 [曾之乔](http://n.sinaimg.cn/ent/4_img/upload/79e6b5ad/753/w690h863/20200320/1021-ireifzh0638352.jpg)  
+- know yourself  
+[INTJ 专家型——追求能力与独立](https://www.apesk.com/mbti/submit_email_date.asp?code=223.73.241.5&user=26113380)  
 </details>
