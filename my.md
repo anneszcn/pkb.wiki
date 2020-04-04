@@ -1432,6 +1432,7 @@ Team ASUS
 - Favorites  
 [tiantang](http://j.tiantang6.com/md/102361503)  [WhatsInput](https://sspai.com/post/26146)  
 </details>
+
 「迟来的正义非正义」（Justice delayed is justice denied）  
 Justice not only must be served, it must be seen to be served!  
 **要得到你想要的某样东西，最可靠的办法是让你自己配得上它。**  
