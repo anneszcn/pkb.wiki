@@ -1415,7 +1415,8 @@ Team ASUS
 ***
 <details>
   <summary>other</summary>
-
+[你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml)  
+[让我们一起惊叹造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml)  
 [皮绠杀僧王](https://www.sohu.com/a/237520831_241009)  
 [一部蒙古史-消失在风中的草原帝国](http://www.doc88.com/p-9703790298049.html)  
 [蛇之魅惑与心之彷徨:试析《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html)  
