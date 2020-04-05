@@ -1579,5 +1579,5 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 “无矛盾”和“完备”是不能同时满足！  
 逻辑不能带来新的东西（创新）。  
 - Ken Liu  
-[立体的人](http://www.wcsfa.com/scfbox-2668.html)  [多维度的人生](http://blog.sina.com.cn/s/blog_62f5e5b90102v5ax.html)  [“摧心刘”](https://www.sohu.com/a/214105605_161623)  
-</details>  [刘有成](https://baike.baidu.com/item/%E5%88%98%E6%9C%89%E6%88%90/11111?fr=aladdin)  
+[立体的人](http://www.wcsfa.com/scfbox-2668.html)  [多维度的人生](http://blog.sina.com.cn/s/blog_62f5e5b90102v5ax.html)  [“摧心刘”](https://www.sohu.com/a/214105605_161623)  [刘有成](https://baike.baidu.com/item/%E5%88%98%E6%9C%89%E6%88%90/11111?fr=aladdin)  
+</details>
