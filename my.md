@@ -1122,6 +1122,7 @@ cost:时间、空间等资源的消耗
 <details>
 <summary>recurse</summary>
 
+L. Peter Deutsch：To Iterate is Human, to Recurse, Divine.中文译为：人理解递推，神理解递归。  
 ```
 一个小朋友坐在第10排，他的作业本被小组长扔到了第1排，
 小朋友要拿回他的作业本，可以怎么办？他可以拍拍第9排小朋友，说“帮我拿第1排的本子”，
