@@ -1421,8 +1421,8 @@ Team ASUS
 <summary>Link</summary>
 
 [壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆](https://1024tools.com/)  
-[汪敬洁](https://bbs.hupu.com/33125460.html)  [你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml)  [让我们一起惊叹造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml)  [皮绠杀僧王](https://www.sohu.com/a/237520831_241009)  [周晓枫《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html)  [鹰与马的寓言](http://blog.sina.com.cn/s/blog_4cedb1e801000ajn.html)  [让右手成为右手](https://www.sohu.com/a/112323887_444361)  
-[永远有两个机会](https://www.sohu.com/a/383535590_120067187)  
+[汪敬洁](https://bbs.hupu.com/33125460.html) [你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml) [让我们一起惊叹造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml) [皮绠杀僧王](https://www.sohu.com/a/237520831_241009) [周晓枫《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html) [鹰与马的寓言](http://blog.sina.com.cn/s/blog_4cedb1e801000ajn.html)  
+[让右手成为右手](https://www.sohu.com/a/112323887_444361) [永远有两个机会](https://www.sohu.com/a/383535590_120067187)  
 [一部蒙古史-消失在风中的草原帝国](http://www.doc88.com/p-9703790298049.html)  [蛇之魅惑与心之彷徨:试析《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html)  [埋藏了两千年的真理](http://text.xuefo.net/show1.asp?id=229077)  
 [USA](https://www.douban.com/note/279938160/)  
 [中国现代精英人物](https://www.docin.com/p-919561859.html)  
