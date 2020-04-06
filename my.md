@@ -1,29 +1,7 @@
 <details>
 <summary>inbox</summary>
+  
 
-[leetcode](https://github.com/azl397985856/leetcode)  
-[LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
-[方法论：不仅仅是算法](https://mp.weixin.qq.com/s/7cpixzxE2DLaEn7F615AqQ)  
-不完美其实是常态，根本不会影响我们学习更多更深入的内容。背了一个list，能多记一个词，都是进步。就算一个词都没记住，模糊有了印象，也是一种进步。  
-对什么领域感兴趣了，第一件事就是到图书馆，借十本相关书籍回来翻看。通常不同的作者对同一个事物从不同的角度做解读，是能够帮助你更深刻的认识一个概念的。  
-debug 才是最重要的能力。（通常在一个领域里，你最不喜欢做的事情，就是这个领域的核心竞争力：）是计算机领域异常重要的一项技能。自己理解了算法的逻辑，按照自己的理解，把算法写出来。  
-大多数问题，其实都是需要“回头看”的。随着你对一个领域理解的越深入，回头再去看那些曾经的问题，都会产生新的视角，对于很多曾经想不明白的问题也豁然开朗。  
-- Program=Data Structure+Algorithm  
-学习语言是为了设计程序，它本身绝不是目的。算法是程序设计的灵魂，有了算法，用任何语言进行编码都不应当有什么困难。  
-任何语言上的技巧，都是下策。  
-保存好你写过的所有的程序--那是你最好的积累之一。  
-  1. 效率（时、空等资源消耗）、健壮性  
-  2. 高复用（模块化）、通用性  
-  3. 可维护（可读、可扩展、可移植）  
----
-Dear  #buyer#,
-    Hope everything goes well with you.
-    First,terribly sorry for having not communicated with you for a long time.
-    Second,coronavirus is serious in China,hope you and your country stay safe and healthy. We will surely overcome the virus in the end by effort of the people all over the world.
-    And,according to the policy of our company,we have closed some stores on Aliexpress...now you are warmly welcome to the store:https://www.aliexpress.com/store/2654185...it is my great honor to serve you. Rest assured we will continue to provide high quality products & services and bring you happy shopping experience.
-Thank you for your support!
-
-Best Regards
 </details>
 
 ***
@@ -1120,12 +1098,16 @@ void swap(int v[],int i,int j)
 <details>
   <summary>algorithm</summary>
 
-- algorithm   
+- Program=Data Structure+Algorithm 
+[leetcode](https://github.com/azl397985856/leetcode)  
+[LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
+[方法论：不仅仅是算法](https://mp.weixin.qq.com/s/7cpixzxE2DLaEn7F615AqQ)      
+学习语言是为了设计程序，它本身绝不是目的。算法是程序设计的灵魂，有了算法，用任何语言进行编码都可以。
+**任何语言上的技巧，都是下策。**保存好你写过的所有的程序--那是你最好的积累之一。  
+  1. 效率（时、空等资源消耗）（正常情况）、健壮性（异常情况）  
+  2. 高复用（模块化）、通用性  
+  3. 可维护（可读、可扩展、可移植）  
 time complexity:O(1),O(logn),O(n),O(nlogn),O(n^2),O(2^n),O(n!),O(n^n)  
-correct:  程序执行逻辑正是自己设定和期待的，执行结果正确  
-clear:让自己（及别人）在N年之后稍加研究即可迅速理解、看懂；不刻意追求极致效率和简洁而牺牲可读性；多用简单、易懂、成熟、稳定的代码、算法等   
-Robustness:容错、安全，对各种（非法、无效、错误等）输入及各种边界、临界、极限、特例等情况都能正确处理  
-cost:时间、空间等资源的消耗  
 <details>
 <summary>recurse</summary>
 
@@ -1407,6 +1389,7 @@ fooling around瞎折腾
 - sentence
 ```
 Chance favors the prepared mind.
+
 Dear fans,
 we know you've been excited to get your hands on the ROG phone II. While we have had steady availability for long,but due to the disruption in supply chain caused by the prevailing situation in Asia.
 Rest assured we are working hard to ensure that your favourite gaming smartphone will be back in stock soon,we will keep you updated.
@@ -1414,6 +1397,14 @@ Thank you for your patience!
 
 Team ASUS
 
+Dear  #buyer#,
+    Hope everything goes well with you.
+    First,terribly sorry for having not communicated with you for a long time.
+    Second,coronavirus is serious in China,hope you and your country stay safe and healthy. We will surely overcome the virus in the end by effort of the people all over the world.
+    And,according to the policy of our company,we have closed some stores on Aliexpress...now you are warmly welcome to the store:https://www.aliexpress.com/store/2654185...it is my great honor to serve you. Rest assured we will continue to provide high quality products & services and bring you happy shopping experience.
+Thank you for your support!
+
+Best Regards
 ```
 - 列表项2    
 </details>
