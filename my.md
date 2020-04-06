@@ -3,6 +3,7 @@
 
 [leetcode](https://github.com/azl397985856/leetcode)  
 [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
+[方法论：不仅仅是算法](https://mp.weixin.qq.com/s/7cpixzxE2DLaEn7F615AqQ)  
 不完美其实是常态，根本不会影响我们学习更多更深入的内容。背了一个list，能多记一个词，都是进步。就算一个词都没记住，模糊有了印象，也是一种进步。  
 对什么领域感兴趣了，第一件事就是到图书馆，借十本相关书籍回来翻看。通常不同的作者对同一个事物从不同的角度做解读，是能够帮助你更深刻的认识一个概念的。  
 debug 才是最重要的能力。（通常在一个领域里，你最不喜欢做的事情，就是这个领域的核心竞争力：）是计算机领域异常重要的一项技能。自己理解了算法的逻辑，按照自己的理解，把算法写出来。  
