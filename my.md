@@ -1,6 +1,8 @@
 <details>
 <summary>inbox</summary>
 
+[leetcode](https://github.com/azl397985856/leetcode)  
+[LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
 - Program=Data Structure+Algorithm  
 学习语言是为了设计程序，它本身绝不是目的。算法是程序设计的灵魂，有了算法，用任何语言进行编码都不应当有什么困难。  
 任何语言上的技巧，都是下策。  
