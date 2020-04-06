@@ -1098,7 +1098,7 @@ void swap(int v[],int i,int j)
 <details>
   <summary>algorithm</summary>
 
-- Program=Data Structure+Algorithm 
+- Program=Data Structure+Algorithm  
 [leetcode](https://github.com/azl397985856/leetcode)  
 [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
 [方法论：不仅仅是算法](https://mp.weixin.qq.com/s/7cpixzxE2DLaEn7F615AqQ)      
@@ -1385,6 +1385,7 @@ YMAX RAISCUBE [CREOZONE](https://creozone-3d-tech.aliexpress.com/store/3107049) 
 ```
 rest assured(that)  
 fooling around瞎折腾  
+tradeoff权衡（取舍）  
 ```
 - sentence
 ```
