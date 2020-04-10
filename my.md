@@ -22,9 +22,8 @@
 (圆括号内链接前有：https://)  
 [GitHub](https://github.com)  
 [i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
-![i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg) 
+![i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
 [向你伸出“援助”之手的人，并不是真的想帮你](https://imgsrc.baidu.com/forum/w%3D580/sign=46d684c39c22720e7bcee2f24bca0a3a/25e8aacc7cd98d104ec82d90253fb80e7bec9023.jpg)  
-![向你伸出“援助”之手的人，并不是真的想帮你](https://imgsrc.baidu.com/forum/w%3D580/sign=46d684c39c22720e7bcee2f24bca0a3a/25e8aacc7cd98d104ec82d90253fb80e7bec9023.jpg)  
 3. 字体、上下标等  
 **粗体**  
 *斜体*  
