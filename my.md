@@ -1613,5 +1613,5 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 大体上来说，襄阳西边是四川盆地的大山，东侧是大别山，再东是江淮水网地带，不适合北方军队。因此只有襄阳是适合北方军队进入南方的通道。  
 ![位置](https://pic1.zhimg.com/80/v2-f610e34aab3d6065ac63a3803b46b3ba_720w.jpg)  
 ![铁路网](https://pic4.zhimg.com/80/v2-6c27518d68dfd7596da17cfca7314532_720w.jpg)  
-![南征渡江](https://pic4.zhimg.com/80/v2-f8edd9233ec916951d670db7617aa665_720w.jpg)  
+![](https://pic4.zhimg.com/80/v2-f8edd9233ec916951d670db7617aa665_720w.jpg)  
 </details>
