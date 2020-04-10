@@ -1610,4 +1610,9 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 逻辑不能带来新的东西（创新）。  
 - Ken Liu  
 [立体的人](http://www.wcsfa.com/scfbox-2668.html)  [多维度的人生](http://blog.sina.com.cn/s/blog_62f5e5b90102v5ax.html)  [“摧心刘”](https://www.sohu.com/a/214105605_161623)  [刘有成](https://baike.baidu.com/item/%E5%88%98%E6%9C%89%E6%88%90/11111?fr=aladdin)  
+- [襄阳战略位置](https://www.zhihu.com/question/24065801)  
+大体上来说，襄阳西边是四川盆地的大山，东侧是大别山，再东是江淮水网地带，不适合北方军队。因此只有襄阳是适合北方军队进入南方的通道。  
+![位置](https://pic1.zhimg.com/80/v2-f610e34aab3d6065ac63a3803b46b3ba_720w.jpg)  
+![铁路网](https://pic4.zhimg.com/80/v2-6c27518d68dfd7596da17cfca7314532_720w.jpg)  
+![南征渡江](https://pic4.zhimg.com/80/v2-f8edd9233ec916951d670db7617aa665_720w.jpg)  
 </details>
