@@ -1129,6 +1129,7 @@ void swap(int v[],int i,int j)
 - Program=Data Structure+Algorithm  
 [leetcode](https://github.com/azl397985856/leetcode)  
 [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
+[fucking-algorithm](https://github.com/labuladong/fucking-algorithm)  
 [方法论：不仅仅是算法](https://mp.weixin.qq.com/s/7cpixzxE2DLaEn7F615AqQ)      
 学习语言是为了设计程序，它本身绝不是目的。算法是程序设计的灵魂，有了算法，用任何语言进行编码都可以。  
 **任何语言上的技巧，都是下策。** 保存好你写过的所有的程序--那是你最好的积累之一。  
