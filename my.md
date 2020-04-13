@@ -8,10 +8,10 @@
 <details>
 <summary>GitHub</summary>
 
-[GitHub使用指南](https://github.com/xirong/my-git/blob/master/how-to-use-github.md)  
-[Github的wiki编写](https://blog.csdn.net/qq_33373173/article/details/81811199)  
-[奇技淫巧](https://zhuanlan.zhihu.com/p/28987530)  
-[rename a directory/folder](https://github.blog/2013-03-15-moving-and-renaming-files-on-github/)  
+[Markdown basic](https://github.com/xirong/my-git/blob/master/how-to-use-github.md)  
+[Markdown advanced](https://zhuanlan.zhihu.com/p/28987530)  
+[Github wiki](https://blog.csdn.net/qq_33373173/article/details/81811199)  
+[GitHub rename a directory/folder](https://github.blog/2013-03-15-moving-and-renaming-files-on-github/)  
 1. 标题    
 （注意：#后有一个空格）   
 `# 一级标题`  
