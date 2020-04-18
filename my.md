@@ -1656,7 +1656,6 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
        }  
        doSomething();
 
-
        void getIsWorkDay()  {  
            if(IsWorkDay())  {  
               printf("Error,is work day");  
@@ -1668,17 +1667,17 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
               }  
            }  
        }
-修改后：
-void getIsWorkDay() {   
-   if(IsWorkDay()) {  
-      printf("Error,is work day");  
-      return;  
-   }  
-   if(IsWorkTime())  {  
-      printf("Error,is work time");  
-      return;  
-  } 
-  rest();  
+       修改后：
+       void getIsWorkDay() {   
+          if(IsWorkDay()) {  
+             printf("Error,is work day");  
+             return;  
+          }  
+          if(IsWorkTime())  {  
+             printf("Error,is work time");  
+             return;  
+         } 
+         rest();  
        测试的要决是：**测试你最担心出错的部分**，这样你就能从测试工作中得到最大利益。  
        当你感觉需要撰写注释时，请先尝试重构，试着**让所有注释都变得多余**；可把需要说明的东西写进一个独立函数中，并以其用途（而非实现方法）命令。  
 ```
