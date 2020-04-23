@@ -10,6 +10,7 @@ testtest
 
 [Markdown basic](https://github.com/xirong/my-git/blob/master/how-to-use-github.md)  
 [Markdown advanced](https://zhuanlan.zhihu.com/p/28987530)  
+[Markdown advanced2](https://www.jianshu.com/p/3344f61b053c)  
 [Github wiki](https://blog.csdn.net/qq_33373173/article/details/81811199)  
 [GitHub rename a directory/folder](https://github.blog/2013-03-15-moving-and-renaming-files-on-github/)  
 1. 标题    
@@ -1141,7 +1142,7 @@ void swap(int v[],int i,int j)
 <details>
   <summary>algorithm</summary>
 
-- Program=Data Structure+Algorithm  
+- <font color="#FF4500">Program=Data Structure+Algorithm#FF4500</font>  
 [leetcode](https://github.com/azl397985856/leetcode)  
 [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
 [fucking-algorithm](https://github.com/labuladong/fucking-algorithm)  
