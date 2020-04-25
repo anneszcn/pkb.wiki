@@ -12,6 +12,7 @@ testtest
 [Markdown advanced](https://zhuanlan.zhihu.com/p/28987530)  
 [Github wiki](https://blog.csdn.net/qq_33373173/article/details/81811199)  
 [GitHub rename a directory/folder](https://github.blog/2013-03-15-moving-and-renaming-files-on-github/)  
+[中文文案排版指北（转自 Github）](https://www.jianshu.com/p/a05ecfe0fea5)  
 1. 标题    
 （注意：#后有一个空格）   
 `# 一级标题`  
