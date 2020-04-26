@@ -1142,7 +1142,7 @@ void swap(int v[],int i,int j)
 <details>
   <summary>algorithm</summary>
 
-- Program=Data Structure+Algorith  
+- Program=Data Structure+Algorithm  
 [leetcode](https://github.com/azl397985856/leetcode)  
 [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation)  
 [fucking-algorithm](https://github.com/labuladong/fucking-algorithm)  
