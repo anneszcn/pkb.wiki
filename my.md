@@ -1698,8 +1698,6 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 </details>
 
-</details>
-
 ***
 <details>
   <summary>day</summary>
