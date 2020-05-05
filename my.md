@@ -1536,6 +1536,7 @@ Justice not only must be served, it must be seen to be served!
 [马思聪](https://www.meipian.cn/1f8d7r0q)  
 [陈子美](https://wenku.baidu.com/view/848bd0456d85ec3a87c24028915f804d2a168752.html)  
 - quotes by famous people,etc  
+做人要知足，做事要知不足，做学问要不知足。 ——裘法祖  
 **这个世界根本不存在“不会做”、“不能做”，只有“不想做”和“不敢做”。当你失去所有依靠的时候，你自然就什么都会了！ ———尼克·胡哲**  
 到岁数了，找合适的人结婚，过正常的性生活，和爱上某人，是截然不同的事情。  ——王小波  
 爱情发生的概率微乎其微，绝大多数人一辈子也遇不到一次。  ——李银河  
