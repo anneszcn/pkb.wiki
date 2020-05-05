@@ -1700,7 +1700,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 ***
 <details>
-<summary>day~~~</summary>
+  <summary>day</summary>
 
 - 2020-5-5  
 下午午睡起来，5/6点钟，发现一只小鸭死了，青脚麻公也快不行，后来也死了，先后埋葬；  
