@@ -1,7 +1,11 @@
 <details>
 <summary>inbox</summary>
   
-testtest
+[CCP](http://www.doc88.com/p-990310325158.html)  
+[飞越触控](https://xin.baidu.com/company_detail_19035472782041)  
+[迪限](http://www.digtec.com.cn/)  
+[武汉北大营电子工程技术有限公司](https://www.tianyancha.com/search?key=%E6%AD%A6%E6%B1%89%E5%8C%97%E5%A4%A7%E8%90%A5%E7%94%B5%E5%AD%90%E5%B7%A5%E7%A8%8B%E6%8A%80%E6%9C%AF%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8)  
+力阳达、通鼎达、恒制  
 </details>
 
 ***
@@ -1709,7 +1713,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
   <summary>day</summary>
 
 <details>
-<summary>day</summary>
+<summary>my</summary>
 
 中庸之道，不偏不倚；否极泰来，两极相通。既坚持原则又不失灵活；参差多态，求同存异，兼容并包，有主有次。  
 最悲莫过于：丧失自我，自我矮化、贬抑，不相信自己，失去生命的活力和激情；把希望寄托在别人身上，自己的命运被别人掌控。  
@@ -1730,6 +1734,9 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 输入（收集、搜索、学习）=>归纳、整理、分析、推导=>输出（写作：写作是一种深度思考）
 
 </details>
+
+- 2020-5-8  
+早上起来发现最后一只小鸭也不行了，过了一会儿就死了，深坑葬之；
 - 2020-5-5  
 下午午睡起来，5/6点钟，发现一只小鸭死了，青脚麻公也快不行，后来也死了，先后埋葬；  
 L邦退出搭伙群；  
