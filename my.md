@@ -1509,7 +1509,7 @@ Justice not only must be served, it must be seen to be served!
 - [四个参数画大象，五个参数鼻子晃](https://www.zhihu.com/question/282603620)  
 相传，冯·诺依曼有一次参加一个会议，某物理研究员在报告一个研究进展，用了一个非常复杂的模型，试图论证实验数据点都落在同一条曲线上，符合模型预期。。于是冯·诺依曼就吐槽了一句，还不如说这些点都在同一个平面上。。最后，冯·诺依曼留下了一句名言：“With four parameters I can fit an elephant, and with five I can make him wiggle his trunk.” 以上，就是冯·诺依曼著名的故事，四个参数画大象，五个参数鼻子晃。。  
 越简单的公式越是深刻，越简单的东西越接近真理，或者说越简单的做法效率越高。  
-哪怕是一个错误的物理模型（托勒密地心说），只要引入足够多的参数，也能让结果和现实进行拟合，但真理往往只需要最少的参数。 
+哪怕是一个错误的物理模型（托勒密地心说），只要引入足够多的参数，也能让结果和现实进行拟合，但真理往往只需要最少的参数。  
 [费米与大象](http://blog.sciencenet.cn/blog-3779-803730.html)   
 [越简单越深刻](https://baijiahao.baidu.com/s?id=1648977100122384592&wfr=spider&for=pc)  
 - 直击本质  
