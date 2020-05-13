@@ -1747,6 +1747,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 <summary>beauty</summary>
 
 [越南选美冠军](https://www.sohu.com/a/283839746_120065792)  
+[越南美女](http://5b0988e595225.cdn.sohucs.com/images/20181028/aa61345a2e3e45efa5c68bf8a132aed5.jpg)  
 [瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
 </details>
 
