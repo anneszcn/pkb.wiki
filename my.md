@@ -1467,7 +1467,7 @@ Best Regards
 [王春芳](http://cf.hzau.edu.cn/info/1013/2680.htm) [尤利华](http://user.scnu.edu.cn/profile/index/user.html?site=maths&uid=9731) [李春梅](http://wxy.scnu.edu.cn/shiziduiwu/) [WANG Jiwei](http://www.mysmu.edu/faculty/jwwang/) [Daniel Q. Tong](https://www.arl.noaa.gov/about/staff-directory/) [马明奎](https://weibo.com/1890125202/HoX1y0bgp?type=comment)   
 [汪敬洁](https://bbs.hupu.com/33125460.html) [你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml) [造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml) [Kill僧王](https://www.sohu.com/a/237520831_241009) [《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html) [Learning to be](http://blog.sina.com.cn/s/blog_4cedb1e801000ajn.html) [让右手成为右手](https://www.sohu.com/a/112323887_444361) [永远有两个机会](https://www.sohu.com/a/383535590_120067187)  
 [草原帝国](http://www.doc88.com/p-9703790298049.html)  [《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html) [埋藏了两千年的真理](http://text.xuefo.net/show1.asp?id=229077)  [疯娘](http://www.360doc.com/content/18/0607/09/200041_760327223.shtml)  [原谅父母的不完美](http://www.360doc.com/content/19/0211/18/61772706_814290920.shtml)  [钟南山“精英家族”](https://m.k.sohu.com/d/430925106?channelId=5&page=1)  [陆士嘉](https://www.sohu.com/a/365436657_120271802)  
-[“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs) [越南选美冠军](https://www.sohu.com/a/283839746_120065792)   
+[“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs)  
 [USA](https://www.douban.com/note/279938160/)  
 [中国现代精英人物](https://www.docin.com/p-919561859.html)  
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
@@ -1705,7 +1705,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 ***
 <details>
-  <summary>day</summary>
+  <summary>day~~~</summary>
 
 <details>
 <summary>my</summary>
@@ -1746,8 +1746,12 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 <details>
 <summary>beauty</summary>
 
+[越南选美冠军](https://www.sohu.com/a/283839746_120065792)  
 [瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
 </details>
+
+<details>
+<summary>diary</summary>
 
 - 2020-5-13  
 早上6/7点就醒了，约11点才起来，发现一只小白鹅死了：它们晚上休息的纸盒是开口的，顶部一圈用红色塑料带（绳）穿孔作为提手，小鹅脖子勒在细绳上，同时一只小麻鹅的腿也缠在该细绳上，估计是：早上，小鹅活动了，探头探脑想出来，脖子搁在细绳上，碰巧麻鹅的腿也缠在细绳上，麻鹅拼命挣脱，用劲拽绳，结果细绳使劲勒住小白鹅脖子致其窒息而死。。。哎，这么大了，一根细绳，早知道早点儿去掉就没事了，另一只小白鹅没伴儿了，好可怜；挖了个深坑，将红细绳扯下来陪葬。  
@@ -1774,6 +1778,7 @@ L邦退出搭伙群；
 两袋饲料、3盒药、一个小水桶  
 总计：¥190  
 - 开始清理堰塘  
+</details>
 </details>
 
 </details>
