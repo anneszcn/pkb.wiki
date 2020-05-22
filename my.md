@@ -1467,7 +1467,7 @@ Best Regards
 [王春芳](http://cf.hzau.edu.cn/info/1013/2680.htm) [尤利华](http://user.scnu.edu.cn/profile/index/user.html?site=maths&uid=9731) [李春梅](http://wxy.scnu.edu.cn/shiziduiwu/) [WANG Jiwei](http://www.mysmu.edu/faculty/jwwang/) [Daniel Q. Tong](https://www.arl.noaa.gov/about/staff-directory/) [马明奎](https://weibo.com/1890125202/HoX1y0bgp?type=comment)   
 [汪敬洁](https://bbs.hupu.com/33125460.html) [你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml) [造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml) [Kill僧王](https://www.sohu.com/a/237520831_241009) [《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html) [Learning to be](http://blog.sina.com.cn/s/blog_4cedb1e801000ajn.html) [让右手成为右手](https://www.sohu.com/a/112323887_444361) [永远有两个机会](https://www.sohu.com/a/383535590_120067187)  
 [草原帝国](http://www.doc88.com/p-9703790298049.html)  [《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html) [埋藏了两千年的真理](http://text.xuefo.net/show1.asp?id=229077)  [疯娘](http://www.360doc.com/content/18/0607/09/200041_760327223.shtml)  [原谅父母的不完美](http://www.360doc.com/content/19/0211/18/61772706_814290920.shtml)  [钟南山“精英家族”](https://m.k.sohu.com/d/430925106?channelId=5&page=1)  [陆士嘉](https://www.sohu.com/a/365436657_120271802)  
-[“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs)  [蒋超良](http://m.sinotf.com/News.html?id=342185)  
+[“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs)  
 [USA](https://www.douban.com/note/279938160/)  
 [中国现代精英人物](https://www.docin.com/p-919561859.html)  
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
@@ -1509,6 +1509,9 @@ Justice not only must be served, it must be seen to be served!
 奴化式的教育，愚民化的传媒……孙立平教授说：＂别老说正路邪路那些莫名其妙的话，人们要求简单明了，你把你家孩子往哪里带，就把百姓往哪里带。＂你们一个个都把自己的孩子送到了民主国家，却告诉我们民主是邪路，鬼都不信你们！猪圈主人当然要告诉猪圈里的猪，外面很危险，当然猪是会相信的。毛左只是被权贵利用的挡箭牌，权贵只有花钱雇佣大量的毛左才能伪装成“看，这是很大一部分民意哦”,然后把自己包装成“很理性的中间派”，“我们不走老路不走邪路，我们才是正统”，如果没了毛左，他们就直接成了众矢之的，在世界潮流面前是抵挡不住自由派全方位的攻势的，所以，巧妙而有分寸地利用毛左，用死皮赖脸的疲劳战术与自由派周旋，把老百姓彻底绕蒙圈，是权贵们非常聪明的计谋，是很高明的驭民之术。  
 我们知道他们在说谎，他们也知道他们在说谎，他们知道我们知道他们在说谎，我们也知道他们知道我们知道他们在说谎，但是他们依然在说谎。  
 天之痕有个水井可以下去，那里是一个彩蛋，里面有有一些很变态的图片，可以说性的程度远高于仙剑了，看了之后很讨厌天之痕。[怪图](https://tieba.baidu.com/p/6298590058?red_tag=3148236025)  
+- [蒋超良](http://m.sinotf.com/News.html?id=342185)  
+从只专注于一点，到重视宏观、思考大局，并把政治形势、国家发展走向作为自己思考问题的出发点，试图用自己的专业能力为当下政治形势服务，这是**技术人员成为真正领导干部**的必备素质。  
+还只是一个出色的办公室干部，也许他文采飞扬，也许他机敏过人，也许他勤奋忘我，但这都不足以让他走向更高的平台。一战成名，这是万古不变的真理。  
 - 信息安全（隐私）  
 手机实名制后，垃圾短信、骚扰电话绝迹了吗？并没有，某加强control而已；  
 敏感词、功夫墙、拦截上访……道路自信、理论自信、制度自信、文化自信，who怕who啊？  
