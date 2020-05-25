@@ -259,7 +259,9 @@ void InputandOutput(void)
     char *ga="***************";
     char *gh=">";
     char *_163r="111A1c3f2e7a2d4";
-    char *_163h="S18Kgd26971qkzj";
+    char *a="S18Kgd2697";
+    char *b="WlmQkm5018";
+    char *c="scYzsmpdcbthsdh";
     char *q8="^";
     char *q16="<";
     char *q17=">>";
@@ -284,6 +286,7 @@ void InputandOutput(void)
     char *S6="M:/328AE"
     char *symbol[]={"△","▲","□","■","☆","★","○","●","√","≠","≤","≥","≈","≡","∞","℃","©","♂","♀","「","」"};
     char *character[]={"岜沙bia","饕餮tāo tiè","耄耋mào dié","圐圙kū lüè","夶","猇"};
+    char *bookpark[]={"呻吟语","菜根谭","幽梦影","普达措","碧塔海","硕都湖"};
     enum GreekAlphabet={α,β,γ,δ,ε,ζ,η,θ,ι,κ,λ,μ,ν,ξ,ο,π,ρ,σ,τ,υ,φ,χ,ψ,ω};
     enum GreekAlphabet2={Γ,Π,Σ,Φ,Ψ,Ω};
     enum RomanNumerals={I,II,III,IV,V,VI,VII,VIII,IX,X,XL=40,L=50,XC=90,C=100,CD=400,D=500,CM=900,M=1000};
