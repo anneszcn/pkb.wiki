@@ -1471,7 +1471,7 @@ Best Regards
 [汪敬洁](https://bbs.hupu.com/33125460.html) [你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml) [造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml) [Kill僧王](https://www.sohu.com/a/237520831_241009) [《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html) [Learning to be](http://blog.sina.com.cn/s/blog_4cedb1e801000ajn.html) [让右手成为右手](https://www.sohu.com/a/112323887_444361) [永远有两个机会](https://www.sohu.com/a/383535590_120067187)  
 [草原帝国](http://www.doc88.com/p-9703790298049.html)  [《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html) [埋藏了两千年的真理](http://text.xuefo.net/show1.asp?id=229077)  [疯娘](http://www.360doc.com/content/18/0607/09/200041_760327223.shtml)  [原谅父母的不完美](http://www.360doc.com/content/19/0211/18/61772706_814290920.shtml)  [钟南山“精英家族”](https://m.k.sohu.com/d/430925106?channelId=5&page=1)  [陆士嘉](https://www.sohu.com/a/365436657_120271802)  
 [“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs)  
-[USA](https://www.douban.com/note/279938160/)  
+[USA](https://www.douban.com/note/279938160/) [cnvcs](http://www.cnvcs.com/)  
 [中国现代精英人物](https://www.docin.com/p-919561859.html)  
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
@@ -1782,7 +1782,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 <summary>diary</summary>
 
 - 2020-5-27  
-Ta将婆婆屋清空，小鸡弄到老屋了。农村，绝非小桥流水、田园诗歌那么惬意浪漫，而是封闭、窒息、愚昧、没有发展机会；而城市里的多数公司呢，都是没有啥技术含量的，靠压榨劳动力生产低劣但能用而更重要的是足够便宜，而非实业的那些多半是忽悠、蒙骗、巧取豪夺、敲骨吸髓盘剥……真正提供高质量高技术产品或极高专业水准服务的，少！   
+Ta将婆婆屋清空，小鸡弄到老屋了；晚上7点后下楼，框子里发现一只死鸡（土杂母），再数个数，发现活着的只有10只，另外一只土杂母估计早死了，他们处理了，我把这只死的埋在厕所旁边……17只，死了7只，最可惜的是哪知勒颈窒息而死的小白鹅；农村，绝非小桥流水、田园诗歌那么惬意浪漫，而是封闭、窒息、愚昧、没有发展机会；而城市里的多数公司呢，都是没有啥技术含量的，靠压榨劳动力生产低劣但能用而更重要的是足够便宜，而非实业的那些多半是忽悠、蒙骗、巧取豪夺、敲骨吸髓盘剥……真正提供高质量高技术产品或极高专业水准服务的，少！   
 - 2020-5-26  
 这些天有些心烦意乱；下午提交淘宝开店阿里人证（视频动作，身份证照片），后发现发布牦牛肉、咸鸭蛋等产品需要生产许可证编号、产品标准号等信息，直接厂家做这个才有优势啊，倒手的掮客没得玩儿啊；要是07年左右就弄个淘宝店该多好啊。  
 赌王去世，享年98岁，一代传奇谢幕。  
