@@ -1749,6 +1749,20 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
   <summary>day~~~</summary>
 
 <details>
+<summary>Know-How</summary>
+
+- photoshop  
+Ctrl+D取消选区  
+Shift+Ctrl+D重新选择最近选区  
+Ctrl+Shift+I反选  
+Ctrl+Delete背景色填充选区  
+Alt+Delete前景色填充选区  
+矩形/椭圆选区：按Alt，以鼠标为中心；按Shift，正方形或圆  
+Ctrl+回车：将路径转为选区  
+Ctrl+T：自由变换  
+</details>
+
+<details>
 <summary>my</summary>
 
 [张永力](http://www.cn3x.com.cn/yichang/2019/0705/139114.html)  
