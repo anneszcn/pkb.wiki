@@ -1336,38 +1336,6 @@ int qpow_matrix(matrix a, int n) {	//矩阵快速幂，矩阵a的n次幂
 </details>
 </details>
 
-<details>
-<summary>OA,app,etc</summary>
-  
-[1024](https://1024tools.com/)  
-[coolshell](https://coolshell.cn/)  
-- 百度网盘文件无法下载  
-  将其扩展名修改为mp4，打开（出现媒体播放器）即可下载。  
-- 电脑假死  
-  打开任务管理器，结束进程explorer.exe...后打开：【文件】--->【新建任务】，输入"d:"即可（不含引号）。  
-- 收藏夹  
-  （1）注册表内收藏夹HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Applets\Regedit\Favorites  
-  （2）用Dropbox同步IE收藏夹  
-默认情况下IE的收藏夹路径为： C:"Documents and Settings"Administrator"Favorites ，我们可以通过修改注册表的方式来修改收藏夹的路径，打开注册表： HKEY_USERs"Software"Microsoft"Windows"CurrentVersion"Explorer"User Shell Folders ，而后把“Favorites”键值修改成Dropbox目录下的一个文件夹路径即可。在多台电脑都进行这样的操作，就可以实现多台电脑自动同步IE收藏夹的功能。  
-- 区域中找不到无线网络  
-  一种可能原因：Wireless Zero Configruation依赖于Eventlog服务，如果其被停止则启动之，如果还是找不到无线网络，则点击Wireless Zero configuration之依存关系，应包括Event Log项，如果没有，手工添加之，方法如下：  
-进入注册表[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services]，找到 “WZCSVC” 项目, 双击它的值项“DependOnService”，在值设置窗口输入一行：“Eventlog” （不含引号），点击确定后保存。正常值有下面三项：  
-RpcSs  
-Ndisuio  
-Eventlog  
-之后必须重新启动 “Wireless Zero Configuration” 服务即可。  
-- 文件夹快捷方式（以资源管理器方式打开）  
-  c:\WINDOWS\explorer.exe /e,d:\  
-- 导出文件夹目录  
-   tree [directory] /f  >xxx.txt  
-- PS启动时提示“不能打开暂存盘文件”  
-  打开PS同时一直按住ctrl+alt，改暂存盘即可。  
-- 让浏览器变成文本编辑器  
-  在地址栏输入：data:text/html,<html contenteditable>  
-
-
-</details>
-
 ***
 <details>
 <summary>aliexpress</summary>
@@ -1483,6 +1451,9 @@ Best Regards
 
 [壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆](https://1024tools.com/)  
 </details>
+
+<details>
+<summary>Fragmented knowledge </summary>
 
 「迟来的正义非正义」（Justice delayed is justice denied）  
 Justice not only must be served, it must be seen to be served!  
@@ -1743,6 +1714,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 软件开发，本来就是搞软件的人来实现行业的需求。软件就是一种服务。不过前提是，行业专家要有清晰表达需求的能力，或者说，建模能力。很多人都没法把问题用无歧义模型的方式清晰表达清楚。  
 架构师的标准，就是单兵战力。鉴别真正的架构师，就是看他能否独立的开发一个大规模的软件。结构良好，可读性强，简单直观，任何初级程序员，都能很快的知道如何使用他设计的类库。抽象得好，理解起来就简单。  
 工业软件的本质是工业品。是工业化长期积累的工业知识与诀窍的结晶，工业是“皮”，工业软件是“毛”，皮之不存，毛将焉附！没有完成工业化进程，就没有深厚的工业技术积累；没有深厚的工业技术积累，就无法将工业技术软件化。工业软件的本质是什么？“本质是事物运行规律的代码化，是指导甚至控制物理世界高效、有序乃至创造性运转的工具，是工业和商业技术体系的载体，也是人类经验、知识和智慧的结晶。”工业软件的本质是CPS（赛博物理系统），核心内容是工业知识，是经过千锤百炼、反复应用中沉淀、积累下来的、证明行之有效的工业知识。这些工业知识是人类智力的延伸，最终以工业软件的形式实现了为机器赋能，形成了“机·智”。  
+</details>
 
 ***
 <details>
@@ -1751,6 +1723,31 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 <details>
 <summary>Know-How</summary>
 
+[1024](https://1024tools.com/)  
+[coolshell](https://coolshell.cn/)  
+- 百度网盘文件无法下载  
+  将其扩展名修改为mp4，打开（出现媒体播放器）即可下载。  
+- 电脑假死  
+  打开任务管理器，结束进程explorer.exe...后打开：【文件】--->【新建任务】，输入"d:"即可（不含引号）。  
+- 收藏夹  
+  （1）注册表内收藏夹HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Applets\Regedit\Favorites  
+  （2）用Dropbox同步IE收藏夹  
+默认情况下IE的收藏夹路径为： C:"Documents and Settings"Administrator"Favorites ，我们可以通过修改注册表的方式来修改收藏夹的路径，打开注册表： HKEY_USERs"Software"Microsoft"Windows"CurrentVersion"Explorer"User Shell Folders ，而后把“Favorites”键值修改成Dropbox目录下的一个文件夹路径即可。在多台电脑都进行这样的操作，就可以实现多台电脑自动同步IE收藏夹的功能。  
+- 区域中找不到无线网络  
+  一种可能原因：Wireless Zero Configruation依赖于Eventlog服务，如果其被停止则启动之，如果还是找不到无线网络，则点击Wireless Zero configuration之依存关系，应包括Event Log项，如果没有，手工添加之，方法如下：  
+进入注册表[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services]，找到 “WZCSVC” 项目, 双击它的值项“DependOnService”，在值设置窗口输入一行：“Eventlog” （不含引号），点击确定后保存。正常值有下面三项：  
+RpcSs  
+Ndisuio  
+Eventlog  
+之后必须重新启动 “Wireless Zero Configuration” 服务即可。  
+- 文件夹快捷方式（以资源管理器方式打开）  
+  c:\WINDOWS\explorer.exe /e,d:\  
+- 导出文件夹目录  
+   tree [directory] /f  >xxx.txt  
+- PS启动时提示“不能打开暂存盘文件”  
+  打开PS同时一直按住ctrl+alt，改暂存盘即可。  
+- 让浏览器变成文本编辑器  
+  在地址栏输入：data:text/html,<html contenteditable>  
 - photoshop  
 Ctrl+D取消选区  
 Shift+Ctrl+D重新选择最近选区  
