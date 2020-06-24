@@ -1916,17 +1916,18 @@ L邦退出搭伙群；
 <details>
 <summary>real society</summary>
 
-[隆胸硅胶破模特碎尸案](http://www.ybxww.com/content/2014-3/27/20143272149043128931.htm) 
+[隆胸硅胶破模特碎尸案](http://www.ybxww.com/content/2014-3/27/20143272149043128931.htm)  
 [乔立夫](http://blog.sina.com.cn/s/blog_61b418470102x4px.html)：为情拳头杀人的散打王  
 [程树良](http://www.thecover.cn/news/11359) ： 教授奔丧疑抓嫖跳车亡  
 [徐重阳](http://news.sohu.com/20040717/n221050538.shtml)    
 [苟晶](https://new.qq.com/rain/a/20200624A05EY500)：两年被人冒名顶替上大学  
 [杜培武](http://m.kdnet.net/share-12750919.html?from=groupmessage) ：中国版“肖申克救赎”   
-罗洪玲：闪婚后发现老公是gay愤而跳楼  
+[罗洪玲](http://bbs.tianya.cn/post-free-2615225-1.shtml)：闪婚后发现老公是gay愤而跳楼  
 [余虹](http://net.blogchina.com/blog/article/2158771)：肮脏龌龊的社会对一个理想完美主义者的压力  
 [浙大海归女飞来峰遇害](https://www.sohu.com/a/276550254_563929)    
 [南医大女生](http://news.sina.com.cn/s/2020-02-25/doc-iimxxstf4190083.shtml)  
 [白银恶魔](https://baijiahao.baidu.com/s?id=1664418122737616364&wfr=spider&for=pc)  
 [徐洪慈——中国版肖申克的救赎](http://m.kdnet.net/share-11776067.html)  [知乎](https://www.zhihu.com/question/48849277?sort=created)   
+[苏享茂翟欣欣](https://blog.csdn.net/UzV80PX5V412NE/article/details/78130587?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase)  
 
 </details>
