@@ -1913,7 +1913,7 @@ L邦退出搭伙群；
 </details>
 
 ***
-<detail>
+<details>
 <summary>real society</summary>
 
 [隆胸硅胶破模特碎尸案](http://www.ybxww.com/content/2014-3/27/20143272149043128931.htm) 
@@ -1929,4 +1929,4 @@ L邦退出搭伙群；
 [白银恶魔](https://baijiahao.baidu.com/s?id=1664418122737616364&wfr=spider&for=pc)  
 [徐洪慈——中国版肖申克的救赎](http://m.kdnet.net/share-11776067.html)  [知乎](https://www.zhihu.com/question/48849277?sort=created)   
 
-</detail>
+</details>
