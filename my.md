@@ -1431,7 +1431,7 @@ Best Regards
 
 ***
 <details>
-  <summary>other</summary>
+  <summary>Fragmented</summary>
 
 <details>
 <summary>Link</summary>
@@ -1455,7 +1455,7 @@ Best Regards
 </details>
 
 <details>
-<summary>Fragmented knowledge </summary>
+<summary>Information</summary>
 
 「迟来的正义非正义」（Justice delayed is justice denied）  
 Justice not only must be served, it must be seen to be served!  
@@ -1746,6 +1746,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 </details>
 </details>
+
 ***
 <details>
   <summary>day~~~</summary>
