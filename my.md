@@ -1727,11 +1727,6 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 </details>
 
-***
-
-</details>
-
-***
 <details>
 <summary>real society</summary>
 
@@ -1750,7 +1745,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 [苏享茂翟欣欣](https://blog.csdn.net/UzV80PX5V412NE/article/details/78130587?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase)  
 
 </details>
-
+</details>
 ***
 <details>
   <summary>day~~~</summary>
