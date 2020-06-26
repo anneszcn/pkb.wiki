@@ -1394,6 +1394,7 @@ YMAX RAISCUBE [CREOZONE](https://creozone-3d-tech.aliexpress.com/store/3107049) 
 [17track](https://www.17track.net)  
 [cainiao](https://global.cainiao.com)  
 </details>
+</details>
 
 <details>
   <summary>English</summary>
@@ -1423,10 +1424,7 @@ Dear  #buyer#,
 Thank you for your support!
 
 Best Regards
-```
-- 列表项2    
-</details>
-
+```   
 </details>
 
 ***
