@@ -1838,6 +1838,7 @@ Ctrl+T：自由变换
 <summary>beauty</summary>
 
 一个女人只要肯笑，就什么都好办了！  
+[Alizee  La Isla Bonita](https://haokan.baidu.com/v?vid=1315405880715349757&pd=bjh&fr=bjhauthor&type=video)   
 [越南选美冠军](https://www.sohu.com/a/283839746_120065792)  
 [越南美女](http://5b0988e595225.cdn.sohucs.com/images/20181028/aa61345a2e3e45efa5c68bf8a132aed5.jpg)  
 [瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
