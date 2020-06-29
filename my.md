@@ -1446,7 +1446,7 @@ Best Regards
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
 [丰子恺：找到人生的新出口](http://blog.sina.com.cn/s/blog_14f639f630102zcu6.html?tj=1)  
 - Favorites  
-[tiantang](http://j.tiantang6.com/md/102361503)  [WhatsInput](https://sspai.com/post/26146)  
+[tiantang](http://j.tiantang6.com/md/102361503)  [WhatsInput](https://sspai.com/post/26146) [知识引擎（WolframAlpha,Mag[i]）](https://www.ifanr.com/1279347)  
 
 
 [壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆](https://1024tools.com/)  
