@@ -1759,7 +1759,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 ***
 <details>
-<summary>Know-How</summary>
+<summary>[Know-how](https://www.sohu.com/a/136347439_640051)</summary>
 
 [1024](https://1024tools.com/)  
 [coolshell](https://coolshell.cn/)  
@@ -1796,8 +1796,8 @@ Alt+Delete前景色填充选区
 Ctrl+回车：将路径转为选区  
 Ctrl+T：自由变换  
 </details>
-***
 
+***
 <details>
 <summary>diary</summary>
 
