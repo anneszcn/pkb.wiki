@@ -1435,7 +1435,7 @@ Best Regards
 <summary>Link</summary>
 
 [壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆](https://1024tools.com/)  
-[王春芳](http://cf.hzau.edu.cn/info/1013/2680.htm) [尤利华](http://user.scnu.edu.cn/profile/index/user.html?site=maths&uid=9731) [李春梅](http://wxy.scnu.edu.cn/shiziduiwu/) [WANG Jiwei](http://www.mysmu.edu/faculty/jwwang/) [Daniel Q. Tong](https://www.arl.noaa.gov/about/staff-directory/) [马明奎](https://weibo.com/1890125202/HoX1y0bgp?type=comment)   
+[王春芳](http://cf.hzau.edu.cn/info/1013/2680.htm) [尤利华](http://user.scnu.edu.cn/profile/index/user.html?site=maths&uid=9731) [李春梅](http://wxy.scnu.edu.cn/shiziduiwu/) [WANG Jiwei](http://www.mysmu.edu/faculty/jwwang/) [Daniel Q. Tong](https://www.arl.noaa.gov/about/staff-directory/) [马明奎](https://weibo.com/1890125202/HoX1y0bgp?type=comment) [李铁](https://www.zhihu.com/question/60083106)  
 [汪敬洁](https://bbs.hupu.com/33125460.html) [你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml) [造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml) [Kill僧王](https://www.sohu.com/a/237520831_241009) [《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html) [Learning to be](http://blog.sina.com.cn/s/blog_4cedb1e801000ajn.html) [让右手成为右手](https://www.sohu.com/a/112323887_444361) [永远有两个机会](https://www.sohu.com/a/383535590_120067187)  
 [草原帝国](http://www.doc88.com/p-9703790298049.html)  [《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html) [埋藏了两千年的真理](http://text.xuefo.net/show1.asp?id=229077)  [疯娘](http://www.360doc.com/content/18/0607/09/200041_760327223.shtml)  [原谅父母的不完美](http://www.360doc.com/content/19/0211/18/61772706_814290920.shtml)  [钟南山“精英家族”](https://m.k.sohu.com/d/430925106?channelId=5&page=1)  [陆士嘉](https://www.sohu.com/a/365436657_120271802)  
 [“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs)  
@@ -1593,6 +1593,7 @@ Thinking is the hardest work there is, which is probably the reason so few engag
 假如别人和我一样深刻和持久地思考数学,他们也会做出同样的发现。——高斯  
 - 关于工具  
 不要刻意追求工具的使用，不要为了「使用工具」而使用工具。就像用再好的笔，也不能写出更好的文章。一味追求新工具的使用，过分关注 UI 和功能，而忽略了本来的需求……后来意识到，应该是工具适应我的需求，而不是我去适应工具。  
+一般而言，只要不是（专门研发&制造工具的）工具厂商而只是普通的使用者：1，在不影响工作的前提下，没有必要刻意追求最新的版本，一个满足需求的稳定版本即可；2，深入研究现有工具，把它弄懂弄透，能灵活应用。  
 - [瑞·达利欧](https://m.sohu.com/a/258981318_384324)   
 亚里士多德：悲剧往往都是因为当局者某些性格缺陷所引起的。  
 大多数人之所以一事无成，都是因为两个障碍：一是自我意识障碍，二是思维盲点障碍。自我意识障碍：就是每个人潜意识中的防卫机制，它使人难以接受自己的错误和弱点，并且把建设性的批评教训看做是对自己的冒犯。思维盲点障碍：我们思考问题的结果，往往并不取决于问题本身，而是我们的思维方式，而每个人的思维方式都是有局限性的，因为我们无法理解自己看不到或想象不到的东西。  
@@ -1790,6 +1791,21 @@ Ctrl+T：自由变换
 </details>
 
 <details>
+<summary>beauty</summary>
+
+一个女人只要肯笑，就什么都好办了！  
+[Alizee  La Isla Bonita](https://haokan.baidu.com/v?vid=1315405880715349757&pd=bjh&fr=bjhauthor&type=video)   
+[越南选美冠军](https://www.sohu.com/a/283839746_120065792)  
+[越南美女](http://5b0988e595225.cdn.sohucs.com/images/20181028/aa61345a2e3e45efa5c68bf8a132aed5.jpg)  
+[瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
+[sex technique](https://xian.qq.com/a/20100504/000268.htm)  
+</details>
+</details>
+
+<details>
+<summary>diary</summary>
+
+<details>
 <summary>my</summary>
 
 [张永力](http://www.cn3x.com.cn/yichang/2019/0705/139114.html)  
@@ -1834,24 +1850,8 @@ Ctrl+T：自由变换
 说到底，只是一个凡人而已，不要想着讨巧、逃避、偷懒、耍滑等等，低谷时不沉沦不自弃，高峰时不显摆不得意忘形，既过得了苦日子，也能享受好日子。时时刻刻，不断磨砺、提升自己，让家人过上舒适、安心和幸福的生活。  
 重剑无锋，大巧不工，大悲无泪，大悟无言。   
 </details>
-
-<details>
-<summary>beauty</summary>
-
-一个女人只要肯笑，就什么都好办了！  
-[Alizee  La Isla Bonita](https://haokan.baidu.com/v?vid=1315405880715349757&pd=bjh&fr=bjhauthor&type=video)   
-[越南选美冠军](https://www.sohu.com/a/283839746_120065792)  
-[越南美女](http://5b0988e595225.cdn.sohucs.com/images/20181028/aa61345a2e3e45efa5c68bf8a132aed5.jpg)  
-[瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
-[sex technique](https://xian.qq.com/a/20100504/000268.htm)  
-</details>
-</details>
-
-<details>
-<summary>diary</summary>
-
 - 2020-6-30  
-下午2点多出去吃饭，后去客栈待会儿，他们买了些花回来种。  
+下午2点多出去吃饭，后去客栈待会儿，他们买了些花回来种；在前台上网，可以浏览小众软件网站（www.appinn.com），此前，我在自己的笔记本上总是不能浏览，提示使用了不受支持的协议，简言之，就是我的电脑系统太老了。哎！  
 - 2020-6-29  
 上午11点醒来，新冠肺炎全球死亡人数超过50万了，记得4月中旬突破10万，国外太疯狂了，除美国外，近期猛增的是：巴西、墨西哥和印度……2020真是不太平。  
 - 2020-6-28  
