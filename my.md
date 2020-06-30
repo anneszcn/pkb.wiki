@@ -1445,10 +1445,6 @@ Best Regards
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
 [丰子恺：找到人生的新出口](http://blog.sina.com.cn/s/blog_14f639f630102zcu6.html?tj=1)  
-- Favorites  
-[tiantang](http://j.tiantang6.com/md/102361503)  [WhatsInput](https://sspai.com/post/26146) [知识引擎（WolframAlpha,Mag[i]）](https://www.ifanr.com/1279347)  
-
-
 [壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆](https://1024tools.com/)  
 </details>
 
@@ -1764,6 +1760,17 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 [What is Know-how?](https://www.sohu.com/a/136347439_640051)  
 [1024](https://1024tools.com/)  
 [coolshell](https://coolshell.cn/)  
+
+<details>
+<summary>Favorites</summary>  
+[tiantang](http://j.tiantang6.com/md/102361503) [知识引擎（WolframAlpha,Mag[i]）](https://www.ifanr.com/1279347)
+</details>
+<details>
+<summary>app</summary>
+
+- 多终端协同  
+[WhatsInput](https://sspai.com/post/26146)  
+</details>
 - 百度网盘文件无法下载  
   将其扩展名修改为mp4，打开（出现媒体播放器）即可下载。  
 - 电脑假死  
