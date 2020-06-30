@@ -1759,8 +1759,9 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 ***
 <details>
-<summary>[Know-how](https://www.sohu.com/a/136347439_640051)</summary>
+<summary>Know-how</summary>
 
+[What is Know-how?](https://www.sohu.com/a/136347439_640051)  
 [1024](https://1024tools.com/)  
 [coolshell](https://coolshell.cn/)  
 - 百度网盘文件无法下载  
