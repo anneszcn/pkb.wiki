@@ -1763,6 +1763,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 
 <details>
 <summary>Favorites</summary>
+
 [tiantang](http://j.tiantang6.com/md/102361503) [知识引擎（WolframAlpha,Mag[i]）](https://www.ifanr.com/1279347)
 </details>
 
