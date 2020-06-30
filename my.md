@@ -1800,10 +1800,10 @@ Ctrl+T：自由变换
 
 ***
 <details>
-<summary>diary</summary>
+<summary>day~~~</summary>
 
 <details>
-<summary>my</summary>
+<summary>thinking</summary>
 
 [张永力](http://www.cn3x.com.cn/yichang/2019/0705/139114.html)  
 郝柏林院士当时评价说：张永力没有神童一样的童年，但却凭着自身的努力，一步一步走上物理的高峰，这是一个很好的榜样，他的努力过程能够对后代有着很大的激励，因为我们大多数人都是普通人，神童只是个别，但普通人也能够通过努力而改变自己的人生。  
