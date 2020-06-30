@@ -1751,9 +1751,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 [瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
 [sex technique](https://xian.qq.com/a/20100504/000268.htm)  
 </details>
-</details>
 
-***
 <details>
 <summary>Know-how</summary>
 
@@ -1806,6 +1804,7 @@ Alt+Delete前景色填充选区
 矩形/椭圆选区：按Alt，以鼠标为中心；按Shift，正方形或圆  
 Ctrl+回车：将路径转为选区  
 Ctrl+T：自由变换  
+</details>
 </details>
 
 ***
