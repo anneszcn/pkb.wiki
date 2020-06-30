@@ -1743,14 +1743,21 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 [白银恶魔](https://baijiahao.baidu.com/s?id=1664418122737616364&wfr=spider&for=pc)  
 [徐洪慈——中国版肖申克的救赎](http://m.kdnet.net/share-11776067.html)  [知乎](https://www.zhihu.com/question/48849277?sort=created)   
 [苏享茂翟欣欣](https://blog.csdn.net/UzV80PX5V412NE/article/details/78130587?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase)  
+</details>
 
+<details>
+<summary>beauty</summary>
+
+一个女人只要肯笑，就什么都好办了！  
+[Alizee  La Isla Bonita](https://haokan.baidu.com/v?vid=1315405880715349757&pd=bjh&fr=bjhauthor&type=video)   
+[越南选美冠军](https://www.sohu.com/a/283839746_120065792)  
+[越南美女](http://5b0988e595225.cdn.sohucs.com/images/20181028/aa61345a2e3e45efa5c68bf8a132aed5.jpg)  
+[瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
+[sex technique](https://xian.qq.com/a/20100504/000268.htm)  
 </details>
 </details>
 
 ***
-<details>
-  <summary>day~~~</summary>
-
 <details>
 <summary>Know-How</summary>
 
@@ -1789,18 +1796,7 @@ Alt+Delete前景色填充选区
 Ctrl+回车：将路径转为选区  
 Ctrl+T：自由变换  
 </details>
-
-<details>
-<summary>beauty</summary>
-
-一个女人只要肯笑，就什么都好办了！  
-[Alizee  La Isla Bonita](https://haokan.baidu.com/v?vid=1315405880715349757&pd=bjh&fr=bjhauthor&type=video)   
-[越南选美冠军](https://www.sohu.com/a/283839746_120065792)  
-[越南美女](http://5b0988e595225.cdn.sohucs.com/images/20181028/aa61345a2e3e45efa5c68bf8a132aed5.jpg)  
-[瑜伽美女](https://www.iqiyi.com/w_19s49x7vbl.html)  
-[sex technique](https://xian.qq.com/a/20100504/000268.htm)  
-</details>
-</details>
+***
 
 <details>
 <summary>diary</summary>
@@ -1850,6 +1846,7 @@ Ctrl+T：自由变换
 说到底，只是一个凡人而已，不要想着讨巧、逃避、偷懒、耍滑等等，低谷时不沉沦不自弃，高峰时不显摆不得意忘形，既过得了苦日子，也能享受好日子。时时刻刻，不断磨砺、提升自己，让家人过上舒适、安心和幸福的生活。  
 重剑无锋，大巧不工，大悲无泪，大悟无言。   
 </details>
+
 - 2020-6-30  
 下午2点多出去吃饭，后去客栈待会儿，他们买了些花回来种；在前台上网，可以浏览小众软件网站（www.appinn.com），此前，我在自己的笔记本上总是不能浏览，提示使用了不受支持的协议，简言之，就是我的电脑系统太老了。哎！  
 - 2020-6-29  
