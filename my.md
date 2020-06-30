@@ -1762,15 +1762,17 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 [coolshell](https://coolshell.cn/)  
 
 <details>
-<summary>Favorites</summary>  
+<summary>Favorites</summary>
 [tiantang](http://j.tiantang6.com/md/102361503) [知识引擎（WolframAlpha,Mag[i]）](https://www.ifanr.com/1279347)
 </details>
+
 <details>
 <summary>app</summary>
 
 - 多终端协同  
-[WhatsInput](https://sspai.com/post/26146)  
+[WhatsInput](https://sspai.com/post/26146)
 </details>
+
 - 百度网盘文件无法下载  
   将其扩展名修改为mp4，打开（出现媒体播放器）即可下载。  
 - 电脑假死  
