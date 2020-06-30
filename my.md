@@ -1438,7 +1438,7 @@ Best Regards
 [王春芳](http://cf.hzau.edu.cn/info/1013/2680.htm) [尤利华](http://user.scnu.edu.cn/profile/index/user.html?site=maths&uid=9731) [李春梅](http://wxy.scnu.edu.cn/shiziduiwu/) [WANG Jiwei](http://www.mysmu.edu/faculty/jwwang/) [Daniel Q. Tong](https://www.arl.noaa.gov/about/staff-directory/) [马明奎](https://weibo.com/1890125202/HoX1y0bgp?type=comment) [李铁](https://www.zhihu.com/question/60083106)  
 [汪敬洁](https://bbs.hupu.com/33125460.html) [你又凹凸了](http://bbs.tianya.cn/post-funinfo-1859592-1.shtml) [造物主的神奇](http://bbs.tianya.cn/post-funinfo-1974600-1.shtml) [Kill僧王](https://www.sohu.com/a/237520831_241009) [《斑纹》](http://www.5156edu.com/page/09-10-07/49881.html) [Learning to be](http://blog.sina.com.cn/s/blog_4cedb1e801000ajn.html) [让右手成为右手](https://www.sohu.com/a/112323887_444361) [永远有两个机会](https://www.sohu.com/a/383535590_120067187)  
 [草原帝国](http://www.doc88.com/p-9703790298049.html)  [《白蛇传》](http://blog.sina.com.cn/s/blog_a2e9a18001013dto.html) [埋藏了两千年的真理](http://text.xuefo.net/show1.asp?id=229077)  [疯娘](http://www.360doc.com/content/18/0607/09/200041_760327223.shtml)  [原谅父母的不完美](http://www.360doc.com/content/19/0211/18/61772706_814290920.shtml)  [钟南山“精英家族”](https://m.k.sohu.com/d/430925106?channelId=5&page=1)  [陆士嘉](https://www.sohu.com/a/365436657_120271802)  
-[“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs)  
+[“教父”的生意](http://www.xcar.com.cn/bbs/viewthread.php?tid=20724137)  [进口大国,出口小国](https://wenwen.sogou.com/z/q871184983.htm?ch=ww.xqy.xgzs&pid=ww.xqy.xgzs) [是谁杀了你，黄家驹](http://ent.ifeng.com/c/7xick6SV6Ro)  
 [USA](https://www.douban.com/note/279938160/) [cnvcs](http://www.cnvcs.com/)  
 [中国现代精英人物](https://www.docin.com/p-919561859.html)  
 [Film Top 250](https://movie.douban.com/top250?start=0&filter=)  
@@ -1482,6 +1482,8 @@ Justice not only must be served, it must be seen to be served!
 在波尔布特执政的短短3年8个月时间里柬埔寨人口骤减了三分之一(《国际统计年鉴》1995年版），这在历史上是没有先例的。在速度上，它超过斯大林的肃反；在广泛性上超过中国的文化大革命； 在残暴和野蛮的程度上超过希特勒纳粹， 在毁国毁民的程度上超过非洲的卢旺达； 在死亡人数和国民人口相对值上它创造了世界纪录。[反人类、反人道、反文明、反理性]  
 滚刀肉战略：打的时候议和，议和的时候打，和的时候骚扰、打实现实际利益，打的时候又嘴上说和拖慢明打的速度再减轻打的强度攫取实际利益：这时候比的是谁的决策系统扁平化，谁的决策快。除非打定主意从战略高度就一直打，伤尽其元气，否则就得承受高成本长时间对抗。  
 [为何中国的工厂大多都是血汗工厂？](https://www.zhihu.com/question/380888467)因为中国本来就是出口导向型经济，通过出口退税，低价倾销，压榨工人劳动时间，提高强度，减少劳动保护，东西便宜得不行。**核心竞争力就是东西马马虎虎，但是够便宜。**你真以为我国还有什么大优势，一切优势都是建立在低价的人工成本上，都2020年了 深圳最低工资标准还是2200，东莞是1720，这是22天8小时的工资，其余全靠加班，不流血流汗加班活的下去？  
+- [汪峰](https://baijiahao.baidu.com/s?id=1605959538565106772&wfr=spider&for=pc)  
+可有些人的人生就是充满戏剧性的，从小不爱说话，腼腆又听话的汪峰，在二十岁后的某一天，一下子[亲手掀翻了这么多年的乖小孩形象](https://www.zhihu.com/question/21403845)。  
 - [德国](http://www.360doc.com/content/19/1126/09/158671_875518845.shtml)  
 在一次记者招待会上，一位外国记者问西门子总裁：" 为什么区区 8000 万人口的德国，竟然会有 2300 多个世界名牌？"  
 对方回答：德国的工匠精神会对每个生产细节非常重视，他们承担着生产顶级产品的职责，和良好的售后服务，所以德国涌现出奔驰，宝马，奥迪，阿迪达斯…  
