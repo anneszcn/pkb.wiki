@@ -1861,7 +1861,7 @@ Ctrl+T：自由变换
 </details>
 
 - 2020-7-1  
-升级微信到最新版，修改微信号：palXCIX  
+Upgrade WeChat to the newest version and modify account to palXCIX  
 - 2020-6-30  
 下午2点多出去吃饭，后去客栈待会儿，他们买了些花回来种；在前台上网，可以浏览小众软件网站（www.appinn.com），此前，我在自己的笔记本上总是不能浏览，提示使用了不受支持的协议，简言之，就是我的电脑系统太老了。哎！晚上8点多出去吃晚饭，后去客栈，知阿坚有事晚上回广东了。  
 - 2020-6-29  
