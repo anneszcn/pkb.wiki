@@ -1757,15 +1757,15 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 <details>
 <summary>Know-how</summary>
 
-[What is Know-how?](https://www.sohu.com/a/136347439_640051)  
-[1024](https://1024tools.com/)  
-[coolshell](https://coolshell.cn/)  
+[What is Know-how?](https://www.sohu.com/a/136347439_640051)    
 
 <details>
 <summary>Favorites</summary>
 
 [tiantang](http://j.tiantang6.com/md/102361503) [知识引擎（WolframAlpha,Mag[i]）](https://www.ifanr.com/1279347)
-</details>
+</details> [HiFiNi音乐磁场](https://www.hifini.com/)  
+[少数派](sspai.com) [ifanr](www.ifanr.com) [最美应用](www.zuimeia.com) [小众软件](www.appinn.com) [csdn](www.csdn.net) [酷壳](https://coolshell.cn/) [月光博客](www.williamlong.info)  
+[1024tools](https://1024tools.com/) [力扣](https://leetcode-cn.com/) [MOOC](https://www.icourse163.org/)  
 
 <details>
 <summary>app</summary>
