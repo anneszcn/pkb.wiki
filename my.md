@@ -1,4 +1,4 @@
-[elephant](https://pic2.zhimg.com/50/v2-1cdba8c19c8d7cbe2a3519aa427b2e0b_hd.webp)  
+![i chocolate you](http://img2.zol.com.cn/product/4/682/cek3tNZf0FRKU.jpg)  
 ![elephant](https://pic2.zhimg.com/50/v2-1cdba8c19c8d7cbe2a3519aa427b2e0b_hd.webp)  
 
 心不静，在哪里都是流浪。不仰望、不悲伤，包容而释然，让依旧存在的残酷变得不那么残酷。  
