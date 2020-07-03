@@ -2,10 +2,7 @@
 
 <details>
 <summary>inbox</summary>
-
-- one  
-    - 1.1  
-    - 1.2  
+  
 </details>
 
 ***
