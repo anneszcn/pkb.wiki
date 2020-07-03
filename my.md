@@ -1672,41 +1672,39 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 提炼函数（精炼拆分）：将代码放进一个独立函数中（细粒度），并将函数名称解释该函数的用途（函数签名）；**简单就是高类聚低耦合**，使得职责更清晰。   
 将复杂表达式（或其中一部分）的结果放进一个临时变量，以此变量名称来解释表达式用途。  
 {卫语句](http://www.houxiurong.com/Java/46.html)Replace Nested Conditional with Guard Clauses (以卫语句取代嵌套条件表达式)的精髓是：给某个分支以特别的重视。它告诉阅读者：这种情况很罕见，如果它真的发生了，请做一些必要的整理工作，然后退出。**卫语句可以把我们的视线从异常处理中解放出来，集中精力到正常处理的代码中。**
-```c  
-if（obj != null）{  
-  doSomething();  
-}
-修改后：
-if(obj == null){  
-   return;  
-}  
-doSomething();
-
-void getIsWorkDay()  {  
-    if(IsWorkDay())  {  
-       printf("Error,is work day");  
-   }else {  
-       if(IsWorkTime())  {  
-        printf("Error ,is work time");  
-       }else {  
-          rest();  
-       }  
-    }  
-}
-修改后：
-void getIsWorkDay() {   
-   if(IsWorkDay()) {  
-      printf("Error,is work day");  
+   ```c  
+   if（obj != null）{  
+     doSomething();  
+   }
+   修改后：
+   if(obj == null){  
       return;  
    }  
-   if(IsWorkTime())  {  
-      printf("Error,is work time");  
-      return;  
-  } 
-  rest();    
-```
+   doSomething();
 
-
+   void getIsWorkDay()  {  
+       if(IsWorkDay())  {  
+          printf("Error,is work day");  
+      }else {  
+          if(IsWorkTime())  {  
+           printf("Error ,is work time");  
+          }else {  
+             rest();  
+          }  
+       }  
+   }
+   修改后：
+   void getIsWorkDay() {   
+      if(IsWorkDay()) {  
+         printf("Error,is work day");  
+         return;  
+      }  
+      if(IsWorkTime())  {  
+         printf("Error,is work time");  
+         return;  
+     } 
+     rest();    
+   ```
   - 测试  
 测试的要决是：测试你最担心出错的部分，这样你就能从测试工作中得到最大利益。  
 当你感觉需要撰写注释时，请先尝试重构，试着让所有注释都变得多余；可把需要说明的东西写进一个独立函数中，并以其用途（而非实现方法）命令。  
