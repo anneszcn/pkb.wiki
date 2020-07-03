@@ -1818,7 +1818,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 </details>
 
 - 2020-7-3  
-中午，罗伟雄回来；突然发现GitHub wiki丢失了一部分内容，马上对照历史记录补齐；下午去东门（广东厨房东边未来青旅）帮会儿忙。  
+中午，罗伟雄回来；突然发现GitHub wiki丢失了一部分内容，马上对照历史记录补齐；下午去东门（广东厨房东边未来青旅）帮会儿忙；晚上在丁老师协助下网上填独克宗商会年审表格。    
 - 2020-7-2  
 About 7 PM,the grade of the 3 people of PAL come to 99,a little tired.  
 About 2 AM,Upgrade WeChat to the newest version and modify account to palXCIX  
