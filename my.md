@@ -4,16 +4,8 @@
 <summary>inbox</summary>
 
 - one  
-  i 111  
-    - 333  
-      - 444  
-    - 222  
-  ii two  
-    - 111  
-    - 222  
-  iii three
-    - 111  
-    - 222  
+  - 1.1  
+  - 1.2  
 </details>
 
 ***
