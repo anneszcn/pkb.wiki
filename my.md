@@ -1823,8 +1823,12 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 重剑无锋，大巧不工，大悲无泪，大悟无言。  
 </details>
 
+- 2020-7-5  
+上午继续搬太热能热水管，下午协助贴瓷砖师傅干活，晚上和师傅一起吃饭。  
+- 2020-7-4  
+下午和罗伟雄将太阳能热水管从原雨静客栈搬到东门。  
 - 2020-7-3  
-中午，罗伟雄回来；突然发现GitHub wiki丢失了一部分内容，马上对照历史记录补齐；下午去东门（广东厨房东边未来青旅）帮会儿忙；晚上在丁老师协助下网上填独克宗商会年审表格。    
+中午，罗伟雄回来；突然发现GitHub wiki丢失了一部分内容，马上对照历史记录补齐；下午去东门（广东厨房东边二层8间房，据说要做成长租房）帮会儿忙；晚上在丁老师协助下网上填独克宗商会年审表格。    
 - 2020-7-2  
 About 7 PM,the grade of the 3 people of PAL come to 99,a little tired.  
 About 2 AM,Upgrade WeChat to the newest version and modify account to palXCIX  
