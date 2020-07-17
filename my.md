@@ -1492,10 +1492,10 @@ Justice not only must be served, it must be seen to be served!
 - don't judge  
 《了不起的盖茨比》：Whenever you feel like criticizing anyone, just remember that all of the people in the world haven't had the advantages that you've had. 每当你想要批评任何人的时候，你要记得，这个世界上的人，并不是个个都拥有和你一般的优越条件。  
 “Don’t judge”更具体地说也应该是“ Don’t you dare judge ”——别用你的标准批判。  
-第一个原因——你永远不知道别人遭受了什么。  
-第二个原因是：价值观上并没有那么严格的对错。  
+第一个原因——你永远不知道别人遭受了什么。（你不是我，怎知我走过的路，心中的乐与苦。——列夫.托尔斯泰）  
+第二个原因是：价值观上并没有那么严格的对错。（真理的对立面不一定是谬误，也可以是另一个真理。正确的价值观的对立面，也可以是另一种好的价值观。他们可以有高下，却不一定有对错。）  
 第三个原因是太多人在评判时都希望别人“do as I say”而不是“do as I do”。他们的评判基于无知，基于看不见人的本性。  
-Don’t judge的本质是呼吁理解和包容。经历地越多的人越是能够看到别人的无奈，也越能看到人性之普遍。接受自己视野的局限，接受他人的普通，而不是以上帝视角去看待和评判。真理的对立面不一定是谬误，也可以是另一个真理。正确的价值观的对立面，也可以是另一种好的价值观。他们可以有高下，却不一定有对错。所以，Don’t judge.Don't judge by your standards!  
+Don’t judge的本质是呼吁理解和包容。经历地越多的人越是能够看到别人的无奈，也越能看到人性之普遍。接受自己视野的局限，接受他人的普通，而不是以上帝视角去看待和评判。所以，Don’t judge.Don't judge by your standards!  
 - 1942  
 [他们现在做啥我也不信!](https://v.youku.com/v_show/id_XNDExNDMzNTI3Mg==)(I don't believe anything they say)  
 “”：打工，不想费神，不想冒险，不做计划。最大理想就是被一个看起来还算公正和善的东家带着做事，**被圈养** ——更靠近那些更明确、被咀嚼过的简单事务上；老板，劳心劳力（盯着要做成的事情，做到什么样子，然后把这些要求分发给自己的属下），注意在更靠近源头、不确定性更强的事务上——**目标、方法&步骤、反馈&微调、结果** 。  
