@@ -277,7 +277,9 @@ void InputandOutput(void)
     char *dt="00D8103d1970d03";
     char *da="4Edaf0ae4ebabd7";
     char *g_g_steel="";
-    char *o="C8d672b6eacc811";
+    char *o_b="C8d672b6eacc811";
+    char *o1="[PB](https://www.u179.com/bbs/forum.php?mod=viewthread&tid=4080)"
+    char *o_e="C8d672b6eacc811";
     char *tt="855F581241d761a";
     char *pt="A91906cefc4b508";
     char *pa="Fba32b4b968c305";
@@ -1452,7 +1454,6 @@ Best Regards
 [无法翻译的漂亮单词](https://www.sohu.com/a/15795945_128411)  
 [无法翻译的漂亮单词（续）](http://www.360doc.com/content/18/0624/16/40657597_765017977.shtml)  
 [丰子恺：找到人生的新出口](http://blog.sina.com.cn/s/blog_14f639f630102zcu6.html?tj=1)  
-[PB](https://www.u179.com/bbs/forum.php?mod=viewthread&tid=4080)  
 [壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆伍陆柒捌玖拾壹贰叁肆](https://1024tools.com/)  
 </details>
 
