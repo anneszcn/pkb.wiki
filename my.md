@@ -1872,8 +1872,10 @@ Ctrl+T：自由变换
 **人之所以要努力，就是为了把命运攥在自己手里。** 没有谁可以一直帮你，也没有人能够替你成长，靠自己的力量一步步往前走，你才能离想要的生活越来越近。  
 </details>
 
+[fucking algorithm](https://github.com/labuladong/fucking-algorithm)  
 [CS-Book](https://github.com/iamshuaidi/CS-Book)  
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
+
 - 2020-8-7  
 又是周末了。下午2点多到蒙古处，他和天津妹都没有发觉，稍后，他们外出，竟然没有发现在我在里面，笔记本电脑屏幕还亮着呢，哎！于是，我被锁在屋里了。  
 - 2020-8-6  
