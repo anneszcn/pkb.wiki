@@ -1873,7 +1873,7 @@ Ctrl+T：自由变换
 </details>
 
 [CS-Book](https://github.com/iamshuaidi/CS-Book)  
-[CS-Book](https://github.com/iamshuaidi/algo-basic)  
+[algo-basic](https://github.com/iamshuaidi/algo-basic)  
 - 2020-8-7  
 又是周末了。下午2点多到蒙古处，他和天津妹都没有发觉，稍后，他们外出，竟然没有发现在我在里面，笔记本电脑屏幕还亮着呢，哎！于是，我被锁在屋里了。  
 - 2020-8-6  
