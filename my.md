@@ -1786,7 +1786,7 @@ KISS 原则是用户体验的高层境界，很多人误以为KISS原则是“�
 <details>
 <summary>app</summary>
 
-[WhatsInput](https://sspai.com/post/26146) [便签](http://www.mz6.net/news/pingce/6776.html) [随手写](http://www.appchina.com/app/com.fiistudio.fiinote)  
+[WhatsInput](https://sspai.com/post/26146) [便签](http://www.mz6.net/news/pingce/6776.html) [随手写](http://www.appchina.com/app/com.fiistudio.fiinote) [Tap, Tap](https://sspai.com/post/61948) [Tap, Tap](https://www.coolapk.com/apk/com.kieronquinn.app.taptap)  
 </details>
 
 - 百度网盘文件无法下载  
@@ -1876,9 +1876,11 @@ Ctrl+T：自由变换
 [CS-Book](https://github.com/iamshuaidi/CS-Book)  
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
 
+- 2020-8-10  
+
 - 2020-8-9  
 早上8点，吴光荣来电，他昨到沙井了（又和朋友合伙做事么？），我谎称经广州到拉萨一段时了。  
-昨夜及今天上午，看完了《程序是怎样跑起来的》，最后一章讲了个“猜拳”游戏的例子，程序逐步优化，有了点儿AI的感觉。另，程序总行数快2万了。下午到东门，罗转了师傅¥1500。  
+昨夜及今天上午，看完了《程序是怎样跑起来的》，最后一章讲了个“猜拳”游戏的例子，程序逐步优化，有了点儿AI的感觉。另，程序总行数快2万了。下午到东门，罗转了师傅¥1500。傍晚，在雨静，罗布顿珠向罗催房租¥11000，我说这样硬逼会出人命的。后到蒙古处，和天津妹喝红酒。      
 - 2020-8-8  
 一天在屋看昨天下的电子书……晚10点多蒙古处，我带了10串烤肉串。  
 - 2020-8-7  
