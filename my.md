@@ -1876,6 +1876,8 @@ Ctrl+T：自由变换
 [CS-Book](https://github.com/iamshuaidi/CS-Book)  
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
 
+- 2020-8-14  
+心烦意乱，上午11点多才起来。  
 - 2020-8-13  
 中午才起来……东门厨房据说明天开业、8间房无动静、池廊岗餐厅正常营业了；18点后到蒙古处，店关着，后来蒙古告知外出办事要我看店。   
 - 2020-8-12  
