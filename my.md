@@ -1876,6 +1876,10 @@ Ctrl+T：自由变换
 [CS-Book](https://github.com/iamshuaidi/CS-Book)  
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
 
+- 2020-8-26  
+上午帮搬（从雨静客栈）太阳能架子、（从风云客栈）水塔到东门，并吊上屋顶，在吊水塔时，快到屋顶时，铁皮罐从底座脱落，幸好没有伤到人。  
+- 2020-8-25  
+帮罗输了一份租赁合同。  
 - 2020-8-24  
 10点左右起来，无所事事，心中一片悲凉。  
 - 2020-8-23  
