@@ -1876,6 +1876,8 @@ Ctrl+T：自由变换
 [CS-Book](https://github.com/iamshuaidi/CS-Book)  
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
 
+- 2020-8-30  
+东门吃早餐，后到蒙古店，逆康托展开（排列）有点儿烧脑，int tmp=k/factor[n-1-i]表示未出现的元素中第tmp大的（从0开始）。  
 - 2020-8-29  
 上午到蒙古店，经反复调试，发现d2为普通变量时，会出现不可预知的错误，必须显式指定为常数或定义为整型常量const int；下午帮罗布顿珠从泽娃路搬桌椅到韵雅客栈；帮风云客栈拆天花板、地毯、床架、床垫。    
 - 2020-8-28  
