@@ -1877,6 +1877,11 @@ Ctrl+T：自由变换
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
 
 <details>
+<summary>2021</summary>
+
+</details>
+
+<details>
 <summary>2020</summary>
 
 - 2020-9-2  
@@ -2111,6 +2116,11 @@ L邦退出搭伙群；
 - 开始清理堰塘  
 2020-1-22到屋，直到5月初，主要工作：1、数据结构学习；2、速卖通店管理。 2019之10月末到上早；  
 2019之9月末到10月中旬到新澜；  
+</details>
+
+<details>
+<summary>before</summary>
+
 </details>
 
 </details>
