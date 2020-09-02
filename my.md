@@ -1877,7 +1877,7 @@ Ctrl+T：自由变换
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
 
 <details>
-<summary>2020</sumary>
+<summary>2020</summary>
 
 - 2020-9-2  
 早起去百鸡寺，后去风云客栈，上午主要事情：拔横梁上的直钉、撬房间地面边缘的木条。  
