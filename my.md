@@ -1878,7 +1878,7 @@ Ctrl+T：自由变换
 [CS-Book](https://github.com/iamshuaidi/CS-Book)  
 [algo-basic](https://github.com/iamshuaidi/algo-basic)  
 
-<details
+<details>
 <summary>2021</summary>
 
 </details>
@@ -1921,7 +1921,7 @@ Ctrl+T：自由变换
 10点多到良栖……晚上六涧住满客人，有点儿忙乱。  
 - 2020-10-1  
 早上9点，和谭瑞去百鸡寺，后去东门小马那里……晚上入住了9间，只剩2个单床房了，另推了一个客人到花筑，回扣就有100……算下来，入住了10间，仅剩1间。  
-<details>
+</details>
 
 <details>
 <summary>三</summary>
