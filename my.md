@@ -535,7 +535,7 @@ void GenList_Destroy(glist head)
     }
     
     free(head);
-    head=NULL;
+    head=NULL;……
 }
 
 void GenList_AddHead(glist head,glist *p)
@@ -1890,7 +1890,7 @@ Ctrl+T：自由变换
 <summary>四</summary>
 
 - 2020-10-15  
-上午个龙华房管员转¥300……下午2点多起来洗澡。  
+上午个龙华房管员转¥300……下午2点多起来洗澡，换上蒙古买的鞋；晚上深圳大姐DIY晚餐……我善意谎言，80年结婚生子。  
 - 2020-10-14  
 竟然下午2点才醒来……罗过来了，竟然不怎么着急；回房东电话，社会很无情啊；晚上给一深圳大姐（非凡人啊）介绍巴拉格宗。  
 - 2020-10-13  
