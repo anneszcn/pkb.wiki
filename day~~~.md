@@ -2,10 +2,9 @@
 <summary>2020</summary>
 
 - 2020-11-9  
-拜登当选总统  
-[《苏联行为的根源》](https://zhuanlan.zhihu.com/p/143405563)  
-[Asia after Viet Nam](http://www.doc88.com/p-0012079029359.html)  
-拜登“对华三条”  
+拜登当选总统，“对华三条”  
+[《苏联行为的根源》](https://zhuanlan.zhihu.com/p/143405563) [Asia after Viet Nam](http://www.doc88.com/p-0012079029359.html)  
+晚上6点多出去……得一辆没锁的单车，先去人民路星巴克，回来后到附近招聘栏看下……到屋0:30，哎！  
 - 2020-11-8  
 字符串内单词翻转……仅仅一个月前的代码就不忍直视了，哎！  
 - 2020-11-5  
