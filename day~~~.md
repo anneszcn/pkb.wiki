@@ -1,8 +1,7 @@
-<detais>
+<details>
 <summary>2021</summary>
 
 </details>
-
 <details>
 <summary>2020</summary>
 
