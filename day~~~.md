@@ -5,8 +5,7 @@
 实现Prime Number Check System Online。  
 
 [Sieve Of Atkin](https://www.xuebuyuan.com/675826.html)  
-[meissel-lehmer 算法]
-(https://www.cnblogs.com/Y25t/p/13547026.html)  
+[meissel-lehmer 算法](https://www.cnblogs.com/Y25t/p/13547026.html)  
 - 2021-3-4  
 现在下午3点多，杳无音讯，心越发悲凉，5:30他们下班，我再次电话，回复太忙忘通知我了，他们已另有人选。  
 - 2021-3-3  
