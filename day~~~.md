@@ -2,7 +2,7 @@
 <summary>2021</summary>
 
 - 2021-3-5  
-实现Prime Number Check System Online。
+实现Prime Number Check System Online。  
 
 [Sieve Of Atkin](https://www.xuebuyuan.com/675826.html)  
 [meissel-lehmer 算法]
