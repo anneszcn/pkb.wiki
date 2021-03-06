@@ -3,6 +3,7 @@
 
 - 2021-3-6  
 （4792素数表+bitmap之32/64倍压缩+欧拉筛）动态生成INT_MAX及以内素数判定全局数组，耗时约21秒，之后O(1)即可判定任意整数素性。  
+森德拉姆（Sundaram，1934）筛法矩阵  
 - 2021-3-5  
 实现Prime Number Check System Online。  
 
