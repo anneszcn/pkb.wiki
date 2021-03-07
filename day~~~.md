@@ -2,10 +2,10 @@
 <summary>2021</summary>
 
 - 2021-3-7  
-上午研究森德拉姆矩阵……prime number is probably the deepest secret in the universe.  
+上午研究森德拉姆矩阵。   
 - 2021-3-6  
 （4792素数表+bitmap之32/64倍压缩+欧拉筛）动态生成INT_MAX及以内素数判定全局数组，耗时约20秒，之后O(1)即可判定任意整数素性。  
-森德拉姆（Sundaram，1934）筛法矩阵  
+[森德拉姆（Sundaram，1934）筛法矩阵](http://www.geocities.ws/goodprimes/SSundaram.html)    
 - 2021-3-5  
 实现Prime Number Check System Online。  
 
