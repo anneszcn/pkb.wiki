@@ -1,6 +1,9 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-2  
+昨晚通宵+今天中午至晚7点，在此前基础上，基本实现了一微型文件管理系统。  
+[清除输入缓冲区](https://blog.csdn.net/konghouy/article/details/80560383)  
 - 2021-6-1  
 翻看在HW记的日记……这些年，我在干啥呀？！  
 - 2021-5-28  
