@@ -1,6 +1,8 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-4  
+宅一天一口气看完《沧浪之水》。  
 - 2021-6-2  
 昨晚通宵+今天中午至晚7点，在此前基础上，基本实现了一微型文件管理系统。  
 [清除输入缓冲区](https://blog.csdn.net/konghouy/article/details/80560383)  
