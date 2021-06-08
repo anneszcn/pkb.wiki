@@ -1,6 +1,9 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-8  
+实现：（平面）直线方程  
+[-0.0](https://www.codingdict.com/questions/4185)  
 - 2021-6-7  
 实现：（通过化为上三角阵）计算行列式。  
 - 2021-6-6  
