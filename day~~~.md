@@ -1,6 +1,9 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-9  
+实现：一元二次方程  
+有序链表创建BST，类似中序遍历，精妙！  
 - 2021-6-8  
 实现：（平面）直线方程  
 [-0.0](https://www.codingdict.com/questions/4185)  
