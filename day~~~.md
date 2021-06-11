@@ -5,7 +5,7 @@
 实现：Huffman编码，[参考](http://bitjoy.net/2016/08/18/the-implementation-of-huffman-code/)  
 实现：n层满二叉树（从1编号）  
 - 2021-6-10  
-实现：二叉树直观打印（昨晚通宵），[参考](https://blog.csdn.net/qunhao/article/details/109347992)  
+实现：二叉树直观打印（昨晚通宵），[参考](https://blog.csdn.net/qunhao/article/details/109347992) [参考2](https://blog.csdn.net/weixin_42127182/article/details/87072069)  
 实现：随机数，[0,9]  
 此前三天要求打疫苗，我没去；晚上理发。  
 - 2021-6-9  
