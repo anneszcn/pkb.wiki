@@ -1,6 +1,9 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-11  
+实现：Huffman编码  
+实现：n层满二叉树（从1编号）  
 - 2021-6-10  
 实现：二叉树直观打印（昨晚通宵），[参考](https://blog.csdn.net/qunhao/article/details/109347992)  
 实现：随机数，[0,9]  
