@@ -1,6 +1,8 @@
 <details>
 <summary>2021</summary>
 
+- 2021-612  
+强大的类库吞噬了知识，掩盖了内部的复杂性。深度学习，需要严格的数学论证。只有凤毛麟角的专家，能深入到模型最深处，用数值分析和理论证明给出严谨的答案。  
 - 2021-6-11  
 实现：Huffman编码，[参考](http://bitjoy.net/2016/08/18/the-implementation-of-huffman-code/)  
 实现：n层满二叉树（从1编号）  
