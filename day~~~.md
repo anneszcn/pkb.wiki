@@ -41,9 +41,8 @@
 - 2021-5-28  
 完全二叉树求结点数O(h^2)算法，根据右子树最左结点是否触底，分离出一个满二叉树……如此递归；  
 二叉树的不同形态<=>不同进栈出栈顺序，其数目为Catalan数，求法有三：数学推导（左右子数结点数）；暴力求可行二叉树数量；进出栈过程模拟。  
-[出栈序列合法性](https://blog.csdn.net/qq_1932568757/article/details/82752325)  [出栈系列](https://blog.csdn.net/qq_38939675/article/details/79299020)  
-[参考](http://blog.sina.cn/dpool/blog/s/blog_6bd5f6580101cc71.html)  
-- 2021-5-25  
+[出栈序列合法性](https://blog.csdn.net/qq_1932568757/article/details/82752325)  [出栈系列](https://blog.csdn.net/qq_38939675/article/details/79299020) [参考](http://blog.sina.cn/dpool/blog/s/blog_6bd5f6580101cc71.html)  
+- 2021-5-25 [参考2](https://blog.csdn.net/liujian20150808/article/details/50754608)  
 [二叉树遍历（葡萄）](https://blog.csdn.net/weixin_45525272/article/details/105837185)  
 - 2021-5-22  
 三云转账了，我转了￥1500给房东交三个月的房租。  
