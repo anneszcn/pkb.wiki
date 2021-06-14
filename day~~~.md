@@ -3,7 +3,7 @@
 
 - 2021-6-14  
 研究：scanf("%[^ \n]",s) [参考](https://blog.csdn.net/weixin_39945531/article/details/112101273)  
-[输入缓冲区判空(stdin)](https://www.it1352.com/1977100.html) [参考](http://www.voidcn.com/article/p-qhfgntpk-bvk.html)  
+[输入缓冲区判空(stdin)](https://www.it1352.com/1977100.html) [参考](http://www.voidcn.com/article/p-qhfgntpk-bvk.html) [参考2](https://www.thinbug.com/q/16684463)  
 fseek（stdin，0，SEEK_END）;  
 num = ftell（stdin）;  
 - 2021-6-13  
