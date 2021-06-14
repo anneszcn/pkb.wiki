@@ -3,7 +3,9 @@
 
 - 2021-6-14  
 研究：scanf("%[^ \n]",s)  
-[输入缓冲区判空](https://www.it1352.com/1977100.html)  
+[输入缓冲区判空(stdin)](https://www.it1352.com/1977100.html)  
+fseek（stdin，0，SEEK_END）;  
+num = ftell（stdin）;  
 - 2021-6-13  
 实现：（通过出栈序列得到）n对括号  
 实现：进出栈可视化  
