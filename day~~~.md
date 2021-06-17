@@ -1,6 +1,8 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-17  
+[编译提示：输入行太长](https://blog.csdn.net/llrraa2010/article/details/8460435)  
 - 2021-6-16  
 扫雷记：昨晚通宵至今晚7点，仿windows扫雷做了个控制台简版的……dfs参数列表，误将width写在height之前而浑然不觉……导致诡异bug，折腾半天时间，最后几近抓狂、崩溃才偶然发现，哎！  
 - 2021-6-15  
