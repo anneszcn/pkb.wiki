@@ -4,7 +4,8 @@
 - 2021-6-19  
 优化：将原ds部分对应合并到ultimate。  
 - 2021-6-18  
-优化：扫雷增加回车已出齐的数字将显示八连通。  
+优化：扫雷增加回车已出齐的数字将显示八连通。 
+开始玩《枫之舞》。  
 - 2021-6-17  
 [编译提示：输入行太长](https://blog.csdn.net/llrraa2010/article/details/8460435)  
 [void**](https://hanhaidi.blog.csdn.net/article/details/12915323) [参考2](https://blog.csdn.net/wcybrain/article/details/78300445)  
