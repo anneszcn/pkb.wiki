@@ -1,6 +1,8 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-21  
+爱因斯坦的思考题  
 - 2021-6-20  
 实现：（昨通宵至今中午及17～21点）阿拉伯数字与中文数字相互转换。  
 [字符串作map的Key](http://m.myexceptions.net/cpp/372591.html)  
