@@ -1,6 +1,8 @@
 <details>
 <summary>2021</summary>
 
+- 2021-6-24  
+优化：冼镜光非递归hanoi塔 [Gray与hanoi](https://blog.csdn.net/weixin_30314793/article/details/98667265)  
 - 2021-6-23  
 优化：量水（状态1---[动作或做选择（状态转移）]---状态2  
 晚通宵，参考冼镜光又实现一Gray码方法，同时修正此前镜像复制生成Gray码一微小但隐秘bug（位操作优先级低，要加括号），一丝丝成就感。  
