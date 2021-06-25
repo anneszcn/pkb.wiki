@@ -2,7 +2,7 @@
 <summary>2021</summary>
 
 - 2021-6-25  
-[Gray<->二进制](https://blog.csdn.net/jingfengvae/article/details/51691124)  
+优化：[Gray<->二进制](https://blog.csdn.net/jingfengvae/article/details/51691124)  
 - 2021-6-24  
 优化：冼镜光非递归hanoi塔---方向的一致性处理精妙 [Gray与hanoi](https://blog.csdn.net/weixin_30314793/article/details/98667265)  
 - 2021-6-23  
