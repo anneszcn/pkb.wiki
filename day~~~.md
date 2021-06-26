@@ -1,6 +1,10 @@
-<details>
+<d1etails>
 <summary>2021</summary>
 
+- 2021-6-26  
+研究：snoob、ntz（后缀0）；  
+实现：（参考snoob和下一个排列）元素递增顺序子集。  
+数组顺序（左->右）和内存O1串顺序（左<-右）相反。  
 - 2021-6-25  
 优化：[Gray<->二进制](https://blog.csdn.net/jingfengvae/article/details/51691124)  
 - 2021-6-24  
