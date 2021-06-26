@@ -2,7 +2,7 @@
 <summary>2021</summary>
 
 - 2021-6-26  
-研究：snoob、ntz（后缀0）；  
+研究：[snoob](https://www.cnblogs.com/openix/p/2691173.html)、ntz（后缀0）；  
 实现：（参考snoob和下一个排列）元素递增顺序子集；  
 优化：非递归hanoi塔；  
 数组顺序（左->右）和内存O1串顺序（左<-右）相反。  
