@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-6-30  
+研究：埃及分数 [参考](https://m.sohu.com/a/334484639_653653) [IDS](https://blog.csdn.net/u014800748/article/details/47376435)  
 - 2021-6-29  
 优化：由根到结点的移动序列创建二叉树  
 研究： Warren Smith棋盘模型  
