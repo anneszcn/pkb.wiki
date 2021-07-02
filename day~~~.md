@@ -1,8 +1,12 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-7-2  
+优化：歌曲播放  
+- 2021-7-1  
+实现：埃及分数之构造法  
 - 2021-6-30  
-研究：埃及分数 [参考](https://m.sohu.com/a/334484639_653653) [IDS](https://blog.csdn.net/u014800748/article/details/47376435) [参考2](https://m.sohu.com/a/287948838_495675) [参考3](http://wap.sciencenet.cn/blog-1646100-817076.html?mobile=1)  
+实现：埃及分数之贪心法、回溯法 [参考](https://m.sohu.com/a/334484639_653653) [IDS](https://blog.csdn.net/u014800748/article/details/47376435) [参考2](https://m.sohu.com/a/287948838_495675) [参考3](http://wap.sciencenet.cn/blog-1646100-817076.html?mobile=1)  
 - 2021-6-29  
 优化：由根到结点的移动序列创建二叉树  
 研究： Warren Smith棋盘模型  
