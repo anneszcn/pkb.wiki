@@ -3,6 +3,7 @@
 
 - 2021-7-5  
 昨晚通宵，基本实现Win32SDK计算器。  
+[华为马电事件](http://www.360doc.cn/article/65203904_848206375.html)  
 - 2021-7-4  
 Win32SDK：增加计算器资源  
 [卡脖子领域](https://m.antpedia.com/news/2381206.html)  
