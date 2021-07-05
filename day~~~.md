@@ -1,7 +1,9 @@
 <d1etails>
 <summary>2021</summary>
 
-- 2821-7-4  
+- 2021-7-5  
+昨晚通宵，基本实现Win32SDK计算器。  
+- 2021-7-4  
 Win32SDK：增加计算器资源  
 [卡脖子领域](https://m.antpedia.com/news/2381206.html)  
 - 2021-7-3  
