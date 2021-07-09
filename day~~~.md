@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-7-8  
+nlz、ntz  
 - 2021-7-7  
 优化：计算器增加M功能（文本垂直居中），十六进制。   
 墩背刨食不易，爽洋洋、茶萃吧相继关门；此前功夫汉堡、志胜汉堡关门。  
@@ -38,7 +40,7 @@ Win32SDK：增加计算器资源
 优化：[snoob](https://www.cnblogs.com/openix/p/2691173.html)  
 实现：（snoob和下一个排列）元素递增顺序子集；  
 优化：非递归hanoi塔；  
-数组顺序（左->右）和内存O1串顺序（左<-右）相反。  
+数组顺序（左->右）和内存01串顺序（左<-右）相反。  
 - 2021-6-25  
 优化：[Gray<->二进制](https://blog.csdn.net/jingfengvae/article/details/51691124)  
 - 2021-6-24  
