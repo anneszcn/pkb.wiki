@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-9-17  
+查理·芒格：“想得到你想要的东西，最好的办法就是让自己配得上它。”  
 - 2021-9-14  
 [平衡二叉树](https://blog.csdn.net/weixin_45278641/article/details/103756409)  
 注册牛客、POJ。  
