@@ -1,6 +1,9 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2019-9-19  
+人生三宝：自制的力量、冷静的头脑和充满希望的信心（《花香满径》Dec 2nd）。  
+[西海情歌英文版](https://m.baidu.com/video/page?pd=video_page&nid=8538222780202447865&sign=11978068067483408648&word=%E8%B6%8A%E5%8D%97%E8%AF%AD%E7%BF%BB%E5%94%B1%E3%80%8A%E8%A5%BF%E6%B5%B7%E6%83%85%E6%AD%8C%E3%80%8BT%C3%ACnh+Ca+T%C3%A2y+H%E1%BA%A3i&oword=%E8%A5%BF%E6%B5%B7%E6%83%85%E6%AD%8C%2B%E5%8D%B0%E5%BA%A6&atn=index&frsrcid=5373&ext=%7B%22jsy%22%3A1%7D&top={%22sfhs%22:1,%22_hold%22:2}&sl=4&lid=10542059231481095689&fr0=A&fr1=C)  
 - 2021-9-17  
 查理·芒格：“想得到你想要的东西，最好的办法就是让自己配得上它。”  
 - 2021-9-14  
