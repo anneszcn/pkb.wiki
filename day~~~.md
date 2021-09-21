@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-9-21  
+昨及今，将《死神永生》扫读一遍。  
 - 2019-9-19  
 人生三宝：自制的力量、冷静的头脑和充满希望的信心(Dec 2nd)（《花香满径》，此前看过开头一部分，晚上将剩余部分扫读一遍）。  
 [西海情歌（英文版）](https://m.baidu.com/video/page?pd=video_page&nid=8538222780202447865&sign=11978068067483408648&word=%E8%B6%8A%E5%8D%97%E8%AF%AD%E7%BF%BB%E5%94%B1%E3%80%8A%E8%A5%BF%E6%B5%B7%E6%83%85%E6%AD%8C%E3%80%8BT%C3%ACnh+Ca+T%C3%A2y+H%E1%BA%A3i&oword=%E8%A5%BF%E6%B5%B7%E6%83%85%E6%AD%8C%2B%E5%8D%B0%E5%BA%A6&atn=index&frsrcid=5373&ext=%7B%22jsy%22%3A1%7D&top={%22sfhs%22:1,%22_hold%22:2}&sl=4&lid=10542059231481095689&fr0=A&fr1=C)  
