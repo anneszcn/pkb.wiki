@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-9-30  
+实现：2阶5族同构（自守）数---500位。  
 - 2021-9-25  
 实现：同构数（自守数），数M=M平方的尾部。[参考](https://zhidao.baidu.com/question/539902705.html)  
 - 2021-9-24  
