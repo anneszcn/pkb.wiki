@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-10-6  
+图片合并：用mspaint，so easy!  
 - 2021-10-5  
 [一致性](https://kb.cnblogs.com/page/111781/)  
 - 2021-10-4  
