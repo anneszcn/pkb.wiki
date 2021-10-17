@@ -1,6 +1,9 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-10-17  
+星期天，早上9点多将非诚勿扰顾贞观独白《活着》发朋友圈，后去公司。  
+晚上先用pigcha加速登录gmail邮箱进了github，不容易啊。  
 - 2021-10-12  
 [二叉树非递归遍历统一格式](https://blog.csdn.net/qq_36459536/article/details/80385886)  
 - 2021-10-10  
