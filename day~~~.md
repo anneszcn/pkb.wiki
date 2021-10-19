@@ -2,7 +2,7 @@
 <summary>2021</summary>
 
 - 2021-10-19  
-[直接利用工具将prn文件打印到打印机](https://blog.csdn.net/hanshuangfly/article/details/6005036?spm=1035.2023.3001.6557&utm_medium=distribute.pc_relevant_bbs_down.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-17.nonecase&depth_1-utm_source=distribute.pc_relevant_bbs_down.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-17.nonecase)  
+[直接利用工具将prn文件打印到打印机](https://blog.csdn.net/hanshuangfly/article/details/6005036?spm=1035.2023.3001.6557&utm_medium=distribute.pc_relevant_bbs_down.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-17.nonecase&depth_1-utm_source=distribute.pc_relevant_bbs_down.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-17.nonecase) [官网](http://www.bttsoftware.co.uk/sendtop.html)  
 - 2021-10-18  
 早上很早就醒了……将二叉树非递归遍历之递归模拟函数中去掉了if判断。  
 - 2021-10-17  
