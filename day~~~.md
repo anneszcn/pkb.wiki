@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-10-20  
+[韦东奕](https://m.sohu.com/a/470084170_100282017)  
 - 2021-10-19  
 [直接利用工具将prn文件打印到打印机](https://blog.csdn.net/hanshuangfly/article/details/6005036?spm=1035.2023.3001.6557&utm_medium=distribute.pc_relevant_bbs_down.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-17.nonecase&depth_1-utm_source=distribute.pc_relevant_bbs_down.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-17.nonecase) [官网](http://www.bttsoftware.co.uk/sendtop.html)  
 - 2021-10-18  
