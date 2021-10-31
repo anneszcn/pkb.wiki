@@ -36,7 +36,7 @@
 优化：十进制串加法、乘法、乘方。  
 - 2021-10-3  
 昨及今扫读《斯蒂夫·乔布斯传》  
-优化：大数之平方根（从高位到低位，二分法求每位的值） [参考](https://jingyan.baidu.com/album/f0e83a258d02d522e4910154.html?stepindex=2&wap_detail_test=1&) [原理](https://qb.zuoyebang.com/xfe-question/question/7f069cead3fd794e7a2751a4743439ee.html)  
+优化：大数之平方根（从高位到低位，二分法求每位的值） [参考](https://jingyan.baidu.com/album/f0e83a258d02d522e4910154.html?stepindex=2&wap_detail_test=1&) [原理](https://qb.zuoyebang.com/xfe-question/question/7f069cead3fd794e7a2751a4743439ee.html) [原理2](https://zh.wikihow.com/%CA%D6%CB%E3%C6%BD%B7%BD%B8%F9) [原理3](https://zhuanlan.zhihu.com/p/47112662)  
 杨辉富中午转¥2200，我晚上11点接收。  
 - 2021-10-2  
  实现：大数之平方根（暴搜）  
