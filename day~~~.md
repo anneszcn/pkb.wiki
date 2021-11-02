@@ -3,6 +3,7 @@
 
 - 2021-11-2  
 以前体验过两款计算器app：手写MyScript和Natural Scientific Calculator(作者：stultusstudio)，今天费好大劲下载了。  
+[我想前世必定是我辜负了你的深情，才要我今生这样无悔的等待](https://m.baidu.com/?from=844b&vit=fps)  
 - 2021-10-31  
 上午实现：试商法求平方根和完全平方数在线判定系统。  
 - 2021-10-29  
