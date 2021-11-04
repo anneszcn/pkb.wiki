@@ -1,7 +1,7 @@
 <d1etails>
 <summary>2021</summary>
 
--2021-11-4  
+- 2021-11-4  
 凌晨2、3点醒来，实现：构造法n对括号。  
 - 2021-11-2  
 以前体验过两款计算器app：手写MyScript和Natural Scientific Calculator(作者：stultusstudio)，今天费好大劲下载了。  
