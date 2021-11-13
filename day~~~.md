@@ -2,7 +2,7 @@
 <summary>2021</summary>
 
 - 2021-11-13  
-[自我统一性](https://baijiahao.baidu.com/s?id=1716192497487140442&wfr=spider&for=pc&searchword=%E5%BF%83%E7%90%86%E5%AD%A6:%E6%9C%89%E4%B8%80%E7%A7%8D%E6%96%B9%E6%B3%95,%E5%8F%AF%E4%BB%A5%E5%9C%A8%E6%9E%81%E7%9F%AD%E7%9A%84%E6%97%B6%E9%97%B4%E5%86%85%E5%BD%BB%E5%BA%95%E2%80%9C%E6%AF%81%E6%8E%89%E2%80%9D%E4%B8%80%E4%B8%AA%E4%BA%BA)  
+[自我同一性](https://baijiahao.baidu.com/s?id=1716192497487140442&wfr=spider&for=pc&searchword=%E5%BF%83%E7%90%86%E5%AD%A6:%E6%9C%89%E4%B8%80%E7%A7%8D%E6%96%B9%E6%B3%95,%E5%8F%AF%E4%BB%A5%E5%9C%A8%E6%9E%81%E7%9F%AD%E7%9A%84%E6%97%B6%E9%97%B4%E5%86%85%E5%BD%BB%E5%BA%95%E2%80%9C%E6%AF%81%E6%8E%89%E2%80%9D%E4%B8%80%E4%B8%AA%E4%BA%BA)  
 - 2021-11-12  
 早上5点多醒来，实现：二叉树左旋、右旋。  
 - 2021-11-11  
