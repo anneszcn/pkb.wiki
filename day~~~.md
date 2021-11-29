@@ -1,10 +1,14 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-11-29  
+将SRM的一些界面截图发段小山。  
+[韩国车模](https://haokan.baidu.com/v?pd=wisenatural&vid=8990108541503117915)  
 - 2021-11-28  
 [曾昭抡](https://baijiahao.baidu.com/s?id=1701239421991536143&wfr=spider&for=pc) [曾昭抡2](https://baijiahao.baidu.com/s?id=1676525667119407971&wfr=spider&for=pc)  
 卢鹤绂 卢鹤绅  
 梁思礼 林桦  
+下午段小山过来，先到一禅小坐，后去大浪南路一饭店吃饭，聊了和为s的连续正整数系列，并把公众号链接发他。  
 - 2021-11-26  
 早上很早很早就醒了，优化：itoa和时间戳。  
 - 2021-11-25  
