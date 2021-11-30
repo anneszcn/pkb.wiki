@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-11-30  
+（昨将招行卡号发杨）今晚，他转账。  
 - 2021-11-29  
 将SRM的一些界面截图发段小山。  
 [韩国车模](https://haokan.baidu.com/v?pd=wisenatural&vid=8990108541503117915)  
