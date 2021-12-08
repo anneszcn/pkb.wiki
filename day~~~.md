@@ -2,7 +2,7 @@
 <summary>2021</summary>
 
 - 2021-12-06  
-实现：判断整数能否整除7，[参考](https://m.baidu.com/?from=844b&vit=fps#iact=wiseindex%2Ftabs%2Fnews%2Factivity%2Fnewsdetail%3D%257B%2522linkData%2522%253A%257B%2522name%2522%253A%2522iframe%252Fmib-iframe%2522%252C%2522id%2522%253A%2522feed%2522%252C%2522index%2522%253A0%252C%2522url%2522%253A%2522https%253A%252F%252Fmbd.baidu.com%252Fnewspage%252Fdata%252Flandingpage%253Fs_type%253Dnews%2526dsp%253Dwise%2526context%253D%25257B%252522nid%252522%25253A%252522news_8960026263036365341%252522%25257D%2526pageType%253D1%2526n_type%253D1%2526p_from%253D-1%2526innerIframe%253D1%2522%252C%2522isThird%2522%253Afalse%252C%2522title%2522%253Anull%257D%257D)  
+实现：判断整数能否整除7，[参考](https://m.baidu.com/?from=844b&vit=fps#iact=wiseindex%2Ftabs%2Fnews%2Factivity%2Fnewsdetail%3D%257B%2522linkData%2522%253A%257B%2522name%2522%253A%2522iframe%252Fmib-iframe%2522%252C%2522id%2522%253A%2522feed%2522%252C%2522index%2522%253A0%252C%2522url%2522%253A%2522https%253A%252F%252Fmbd.baidu.com%252Fnewspage%252Fdata%252Flandingpage%253Fs_type%253Dnews%2526dsp%253Dwise%2526context%253D%25257B%252522nid%252522%25253A%252522news_8960026263036365341%252522%25257D%2526pageType%253D1%2526n_type%253D1%2526p_from%253D-1%2526innerIframe%253D1%2522%252C%2522isThird%2522%253Afalse%252C%2522title%2522%253Anull%257D%257D) [参考2](https://zhidao.baidu.com/question/148079993.html) [参考3](https://m.renrendoc.com/paper/86742204.html)  
 - 2021-12-05  
 （此前好似听过马拉车算法）上周日段小山又提到……经过几日钻研，理解原理写出算法，精髓：奇偶统一，（利用回文串对称性及已计算结果）递推计算各字符回转半径。  
 - 2021-11-30  
