@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-12-12  
+菜根谭：人情反覆，世路崎岖。行不去处，须知退一步之法；行得去处，务加让三分之功。  
 - 2021-12-10  
 [Happy Number](https://zhuanlan.zhihu.com/p/354866241)  
 [欧拉计划](https://pe.metaquant.org/index.html)  
