@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
-Fibonacci数列：[通项公式](https://www.bilibili.com/read/cv5267392/?ivk_sa=1024320u) [通项推广](https://wenku.baidu.com/view/89f03c7ff46527d3240ce022.html) [求和(http://www.360doc.com/content/13/1013/17/8062347_321174112.shtml)  
+
+- 2021-12-13  
+Fibonacci数列：[通项公式](https://www.bilibili.com/read/cv5267392/?ivk_sa=1024320u) [通项推广](https://wenku.baidu.com/view/89f03c7ff46527d3240ce022.html) [求和](http://www.360doc.com/content/13/1013/17/8062347_321174112.shtml)  
 - 2021-12-12  
 菜根谭：人情反覆，世路崎岖。行不去处，须知退一步之法；行得去处，务加让三分之功。  
 - 2021-12-10  
