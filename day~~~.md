@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-12-16  
+[编辑框内容选中](http://blog.sina.cn/dpool/blog/s/blog_6b306c2001013xs3.html)  
 - 2021-12-13  
 Fibonacci数列：[通项公式](https://www.bilibili.com/read/cv5267392/?ivk_sa=1024320u) [通项推广](https://wenku.baidu.com/view/89f03c7ff46527d3240ce022.html) [求和](http://www.360doc.com/content/13/1013/17/8062347_321174112.shtml)  
 - 2021-12-12  
