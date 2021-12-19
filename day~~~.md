@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-12-19  
+计算器程序：突发奇想，将基本功能以外的聚合到2nd中；实现：增加了多线程播放歌曲功能。  
 - 2021-12-16  
 [编辑框内容选中](http://blog.sina.cn/dpool/blog/s/blog_6b306c2001013xs3.html)  
 - 2021-12-13  
