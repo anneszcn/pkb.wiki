@@ -3,7 +3,7 @@
 
 - 2021-12-29  
 [Win32 SDK控件设置](https://blog.csdn.net/cnm_1314/article/details/9165241)  
-[GUI](https://zhuanlan.zhihu.com/p/351677672)  
+[GUI](https://zhuanlan.zhihu.com/p/351677672) [那个亮瞎我的第一件东西就是图形用户界面](https://zhuanlan.zhihu.com/p/51089574)  
 - 2021-12-28  
 一直觉得计算器有点儿单薄……早上突发奇想，在下面加上重要&紧急四象限，尝试一番后，感觉Todo/Done两部分更好。  
 - 2021-12-27  
