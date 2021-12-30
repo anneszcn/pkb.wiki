@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2021-12-30  
+“我认为人生的价值观有两种，一种是用昂贵的手表彰显自己身价百倍。而我更希望自己是另一种，一块廉价的手表，因为是我佩戴过的而身价百倍！”一个人的价值，是自我升华，而绝非依靠身外之物标榜。  
 - 2021-12-29  
 [Win32 SDK控件设置](https://blog.csdn.net/cnm_1314/article/details/9165241)  
 [GUI](https://zhuanlan.zhihu.com/p/351677672) [那个亮瞎我的第一件东西就是图形用户界面](https://zhuanlan.zhihu.com/p/51089574)  
