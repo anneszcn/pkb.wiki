@@ -1,6 +1,13 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2022-1-5  
+[鼠标：单击、双击、三击](
+https://blog.csdn.net/zhangting1987/article/details/2198059?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-2.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-2.no_search_link&utm_relevant_index=5)  
+[win32中如何区别“鼠标单击”和 “鼠标双击”](
+https://blog.csdn.net/shu19880720/article/details/7905071?spm=1035.2023.3001.6557&utm_medium=distribute.pc_relevant_bbs_down.none-task-blog-2~default~OPENSEARCH~default-18.nonecase&depth_1-utm_source=distribute.pc_relevant_bbs_down.none-task-blog-2~default~OPENSEARCH~default-18.nonecase)  
+[Win32键盘消息与鼠标消息及插入标记](
+https://blog.csdn.net/qq_45021180/article/details/99708684?spm=1001.2101.3001.6650.13&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EOPENSEARCH%7Edefault-13.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EOPENSEARCH%7Edefault-13.no_search_link&utm_relevant_index=16)  
 - 2022-1-3  
 下午爬羊台山（我、小山及其表弟），大、小羊台……下山有点儿偏离路径，走了段陌生的路。  
 - 2021-1-2  
