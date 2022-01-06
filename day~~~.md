@@ -1,6 +1,9 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2022-1-6  
+这几天一直在研究命令按钮响应单击、双击……上午突然意识到，用来调试的MessageBox可能造成了干扰，晚上回来一试果然如此，一口气完成平方根/平方、阶乘/卡特兰数、除法/组合数、乘法/排列数的单、双击功能响应，关键点：用PeekMessage检测消息队列是否为空。  
+Today of three years ago，father went away...RIP.  
 - 2022-1-5  
 [鼠标：单击、双击、三击](
 https://blog.csdn.net/zhangting1987/article/details/2198059?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-2.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-2.no_search_link&utm_relevant_index=5)  
