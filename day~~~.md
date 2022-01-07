@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2022-1-7  
+早上很早醒来，将2nd之Catalan替换为厶ABC。  
 - 2022-1-6  
 这几天一直在研究命令按钮响应单击、双击……上午突然意识到，用来调试的MessageBox可能造成了干扰，晚上回来一试果然如此，一口气完成平方根/平方、阶乘/卡特兰数、除法/组合数、乘法/排列数的单、双击功能响应，关键点：用PeekMessage检测消息队列是否为空。  
 Today of three years ago，father went away...RIP.  
