@@ -1,6 +1,9 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2022-1-8  
+[大牛coders](https://blog.csdn.net/iteye_15968/article/details/81399849)  
+under the hood  
 - 2022-1-7  
 早上很早醒来，将2nd之Catalan替换为厶ABC。 
 晚上：单击1/x/双击（标准）Fibonacci  
