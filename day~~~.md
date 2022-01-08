@@ -2,6 +2,7 @@
 <summary>2021</summary>
 
 - 2022-1-8  
+看了张银奎《观止》(Showstopper)前两章。  
 [大牛coders](https://blog.csdn.net/iteye_15968/article/details/81399849)  
 under the hood  
 - 2022-1-7  
