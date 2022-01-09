@@ -4,10 +4,12 @@
 - 2022-1-9  
 [Keep it simple stupid](https://www.sohu.com/a/367913053_207454)  
 爱因斯坦：如果你无法简单地解释，就说明你没有理解透彻。  
+晚上实现MEMO回车换行、右击清空。  
 - 2022-1-8  
 看了张银奎《观止》(Showstopper)前两章。  
 [大牛coders](https://blog.csdn.net/iteye_15968/article/details/81399849)  
 under the hood  
+晚上，又产生创意，将列表框DONE缩短，下面增加多行编辑框MEMO。  
 - 2022-1-7  
 早上很早醒来，将2nd之Catalan替换为厶ABC。 
 晚上：单击1/x/双击（标准）Fibonacci  
