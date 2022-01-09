@@ -2,8 +2,7 @@
 <summary>2021</summary>
 
 - 2022-1-9  
-[Keep it simple stupid.](https://www.sohu.com/a/367913053_207454
-KISS)  
+[Keep it simple stupid](https://www.sohu.com/a/367913053_207454)  
 爱因斯坦：如果你无法简单地解释，就说明你没有理解透彻。  
 - 2022-1-8  
 看了张银奎《观止》(Showstopper)前两章。  
