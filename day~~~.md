@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2022-1-10  
+早上很早就醒了，在计算器显示前增加了密码输入对话框。  
 - 2022-1-9  
 [Keep it simple stupid](https://www.sohu.com/a/367913053_207454)  
 爱因斯坦：如果你无法简单地解释，就说明你没有理解透彻。  
