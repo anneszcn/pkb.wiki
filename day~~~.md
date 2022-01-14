@@ -1,6 +1,8 @@
 <d1etails>
 <summary>2021</summary>
 
+- 2022-1-14  
+此前计算器小bug：密码框或不能输入或初始未选中，2nd中F1初始选中……今天全部解决，主要是初始化消息return FALSE/TRUE问题以及SetFocus/通过SendMessage函数获得焦点问题。  
 - 2022-1-13  
 晚上增加按钮单/双击：1/142857  
 - 2022-1-11  
