@@ -1,5 +1,5 @@
 <d1etails>
-<summary>2021</summary>
+<summary>2022</summary>
 
 - 2022-1-15  
 昨晚几乎一夜未眠；  
@@ -45,6 +45,11 @@ https://blog.csdn.net/qq_45021180/article/details/99708684?spm=1001.2101.3001.66
 下午3点多出发去羊台山，一直沿公路……冷水坑云峰路出，沿陶元路进入高架桥工地……安丰工业区外墙出来，18点前到墩背。  
 晚上到一禅奶茶店，实现了编辑框响应回车：先用SetWindowlong自定义编辑框回调函数，后在其中响应消息WM_GETDLGCODE即可，[参考](https://www.cnblogs.com/mayingkun/p/4444293.html)；通过自定义列表框回调函数，实现右击删除条目、双击移动条目。  
 [Charles Simonyi](https://www.technologyreview.com/2007/01/01/227178/anything-you-can-do-i-can-do-meta/)  
+</details>
+
+<details>
+<summary>2021</summary>
+
 - 2021-12-31  
 2021年最后一天，将计算器(+todo)带到办公室。  
 [编辑框响应回车](https://blog.csdn.net/YanXiaoxi_123/article/details/121389296)  
