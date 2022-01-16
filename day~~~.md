@@ -1,4 +1,4 @@
-<d1etails>
+<details>
 <summary>2022</summary>
 
 - 2022-1-15  
