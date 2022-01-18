@@ -1,6 +1,8 @@
 <details>
 <summary>2022</summary>
 
+- 2022-1-18  
+中午去吃称菜，开了个不得体的玩笑（套上绳子就可以出去溜了）；下午傻傻地将贝尔金外包装SN码当废纸撕了，哎！  
 - 2022-1-17  
 [ShellExecute](https://www.cnblogs.com/semth/p/10494685.html)  
 - 2022-1-16  
