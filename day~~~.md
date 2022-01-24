@@ -2,7 +2,10 @@
 <summary>2022</summary>
 
 - 2022-1-24  
+√￣  
 [Excel彩蛋](https://www.sohu.com/a/398409403_120099896)  
+[最大的教养，原谅父母的不完美之一](https://zhuanlan.zhihu.com/p/76461874) [之二](
+https://www.meipian.cn/3d6kew4w)  
 - 2022-1-22  
 中午才去，杨要求做个汉森托运单打印模板……用比对的笨方法，耗时2小时完成。  
 - 2022-1-19  
