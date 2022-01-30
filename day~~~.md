@@ -4,10 +4,12 @@
 - 2022-1-30  
 采购：干粮¥200，被子被套枕头席子¥300；计算器RES编辑框响应双击调出软键盘。  
 - 2022-1-29  
+上午9点多去羊台山，下午14:40到墩背。  
 However bad life may seem,there is always some thing you can do,and succeed at.  
 - 2022-1-28  
 谷歌Eric Schmidt：关闭计算机，甚至需要关掉手机，与周围的人打成一片。没有什么比牵着孙子的手迈出他人生的第一步更重要。 灵感和创新不是计划出来的，但要为此做好准备。当机会来临时，一定要冲上去抓住它。  
 蓝思SRM，报价Excel导入试验成功。  
+晚与杨干锅鸡煲，他包了个现金红包¥600。  
 - 2022-1-27  
 计算器增加ASCII和vocabulary。  
 [善用佳软](https://xbeta.info)  
