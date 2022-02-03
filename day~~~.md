@@ -1,6 +1,8 @@
 <details>
 <summary>2022</summary>
 
+- 2022-2-3  
+[三角形三条高交于一点](https://mp.weixin.qq.com/s/mSzjU-5X9rFyH7AbqXDiAA)  
 - 2022-2-2  
 [三角形](https://baijiahao.baidu.com/u?app_id=1648625770293068)  
 - 2022-1-30  
