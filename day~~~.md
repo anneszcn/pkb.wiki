@@ -1,6 +1,9 @@
 <details>
 <summary>2022</summary>
 
+- 2022-2-10  
+京东购物：床上小书桌  
+[丹尼尔·希利斯讲计算机](https://baijiahao.baidu.com/s?id=1724254593342203449&wfr=spider&for=pc&searchword=%E6%9C%80%E5%BF%AB%E8%AE%A1%E7%AE%97%E6%9C%BA%20%E4%B8%B9%E5%B0%BC%E5%B0%94)  
 - 2022-2-9  
 上午10点多去办公室……从年前到年后被催N次之后交了2月房租，一天冷清，心里茫然、悲凉。  
 - 2022-2-8  
