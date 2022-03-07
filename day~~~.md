@@ -1,6 +1,9 @@
 <details>
 <summary>2022</summary>
 
+- 2022-3-6  
+艾媛生了个女儿，今天二月初五。  
+Wind处买茶叶2斤（共¥400）寄大么么。  
 - 2022-3-5  
 [EXCEL词典（XLLEX.dll)文件丢失或损坏？](https://www.zhihu.com/question/23932842)  
 - 2022-3-2  
