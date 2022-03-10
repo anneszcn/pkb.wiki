@@ -1,6 +1,8 @@
 <details>
 <summary>2022</summary>
 
+- 2022-3-10  
+[好看的小姐姐](https://www.163.com/dy/article/H23QJTHP0537OG2H.html)  
 - 2022-3-8  
 EXCEL之条件格式，用到采购订单更新和标签打印。  
 - 2022-3-6  
