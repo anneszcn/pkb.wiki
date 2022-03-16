@@ -5,7 +5,7 @@
 [刘训灼ACM](https://github.com/Xunzhuo/Algorithm-Guide)  
 [OI Wiki](https://oi-wiki.org/)  
 [OI & ACM](https://github.com/hzwer/shareOI)  
-晚上看完《荒野猎人》剩下部分，印象深圳之处：钻马肚、将已死队长立于前面马匹而自己趴在后面那匹马上。  
+晚上看完《荒野猎人》剩下部分，印象深刻之处：钻马肚、将已死队长立于前面马匹而自己趴在后面那匹马上。  
 - 2022-3-15  
 晚宿办公室，看了《荒野猎人》前55分钟。  
 - 2022-3-14  
