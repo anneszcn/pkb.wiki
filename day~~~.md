@@ -1,6 +1,8 @@
 <details>
 <summary>2022</summary>
 
+- 2022-3-15  
+晚宿办公室，看了《荒野猎人》前55分钟。  
 - 2022-3-14  
 [赵潘书](https://flv2.bn.netease.com/d46708380283ff6ce6854924f28f9e76d8f853668982fd04caaafc9e37e25686db316c232355dc1d6c0055a7376e8477807a7bca160048d2a5cf0b0e9fd6dd794360ca22ed5d863013c83d65bf659efdada0dd06fef53c4febe1f2190179e70ae50532e01e245dfbcaa7da40fa322e756e56d367afd2e299.mp4)  
 昨晚10点多被叫到办公室打单……凌晨5点多到屋。 
