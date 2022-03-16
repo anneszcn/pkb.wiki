@@ -1,6 +1,8 @@
 <details>
 <summary>2022</summary>
 
+- 2022-3-16  
+[刘训灼ACM](https://github.com/Xunzhuo/Algorithm-Guide)  
 - 2022-3-15  
 晚宿办公室，看了《荒野猎人》前55分钟。  
 - 2022-3-14  
