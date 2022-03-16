@@ -4,6 +4,7 @@
 - 2022-3-16  
 [刘训灼ACM](https://github.com/Xunzhuo/Algorithm-Guide)  
 [OI Wiki](https://oi-wiki.org/)  
+[OI & ACM](https://github.com/hzwer/shareOI)  
 - 2022-3-15  
 晚宿办公室，看了《荒野猎人》前55分钟。  
 - 2022-3-14  
