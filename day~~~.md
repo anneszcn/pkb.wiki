@@ -1,6 +1,9 @@
 <details>
 <summary>2022</summary>
 
+- 2022-3-18  
+晚上回墩背一趟：理发、洗澡。  
+昨晚及今晚，分两次看完了4小时的《埃及艳后》，1963年的电影，了不起！  
 - 2022-3-16  
 [刘训灼ACM](https://github.com/Xunzhuo/Algorithm-Guide)  
 [OI Wiki](https://oi-wiki.org/)  
