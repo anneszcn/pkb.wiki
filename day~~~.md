@@ -58,6 +58,8 @@ Excel的行列即坐标，match+index
 [丹尼尔·希利斯讲计算机](https://baijiahao.baidu.com/s?id=1724254593342203449&wfr=spider&for=pc&searchword=%E6%9C%80%E5%BF%AB%E8%AE%A1%E7%AE%97%E6%9C%BA%20%E4%B8%B9%E5%B0%BC%E5%B0%94)  
 - 2022-2-9  
 上午10点多去办公室……从年前到年后被催N次之后交了2月房租，一天冷清，心里茫然、悲凉。  
+护眼模式RGB：204,232,207  
+内存数组：=VLOOKUP(Q2,IF({1,0},F:F,D:D),2,0)  
 - 2022-2-8  
 下午去羊台山……经冷水坑大坝右侧到蝴蝶谷、羊台轩、羊台叠翠，沿龙溪下到公路，一直公路出来。    
 - 2022-2-6  
@@ -84,6 +86,7 @@ However bad life may seem,there is always some thing you can do,and succeed at.
 [善用佳软](https://xbeta.info)  
 - 2022-1-25  
 北仪活塞厂家发货190，后来点数，发现多发了1个……点数辛苦又邪门。  
+[老刘] (https://www.jinjugu.com/jz/5334.html)   
 - 2022-1-24  
 √￣  
 [Excel彩蛋](https://www.sohu.com/a/398409403_120099896)  
