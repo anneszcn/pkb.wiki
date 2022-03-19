@@ -20,6 +20,11 @@
 [精讲了33道二叉树经典题目后，我总结了这些！](https://zhuanlan.zhihu.com/p/272791799)  
 [新疆最美的11个草原](https://mp.weixin.qq.com/s/X_nYNsO_eQtdS6GyElqaPw)  
 - 2022-3-11  
+软件是工具，而这个世界始终掌握在控制工具、资源的人的手中，而不是工具的生产者的手中。  
+Coder：运用自己熟练的语言在已有的编程环境写代码，按照既定的设计完成编码即可；  
+Programmer：精通算法、编码技巧和设计模式；精通几种编程语言、开发框架和开发库。能够独立编码，解决现实问题；  
+Software Engineer：了解业务知识，知道为什么这样子可以实现需求，能考虑框架的实现、开发成本、与产品经理沟通后顺利完成业务。  
+[刘未鹏](http://mindhacks.cn/)  
 [创造性](https://blog.csdn.net/loongggdroid/article/details/122334852?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EOPENSEARCH%7ERate-2.pc_relevant_default&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EOPENSEARCH%7ERate-2.pc_relevant_default&utm_relevant_index=5)  
 - 2022-3-10  
 [好看的小姐姐](https://www.163.com/dy/article/H23QJTHP0537OG2H.html)  
@@ -33,10 +38,17 @@ Wind处买茶叶2斤（共¥400）寄大么么。
 - 2022-3-2  
 Win7旗舰版与Win10家庭版（无：本地用户和组、组策略）……折腾多日，实现后者访问前者的共享。  
 [机器人总动员（李泽湘）](https://baijiahao.baidu.com/s?id=1719460663169798273&wfr=spider&for=pc)  
+- 2022-2-27  
+舍财百万，修路施粥，外人见其人有如此财，岂不妒之？亲人见有财用善而不给亲族，岂不恨之？官府见其人收的民心，也岂不会忌之？
+既然外人、亲人、官府都猜忌，此人岂有善终之理。  《人道天堂》  
 - 2022-2-26  
 年前发货15键盘竟没打单，相当于白送了；本周一年后第一次发货，很窘迫……今天知物流运费那里出错了，公式有误；昨报价时将含税价填到未税价那里了。  
+- 2022-2-25  
+兴趣是王道，有兴趣+坚持……有机会就要做自己想做的东西，这就是自由。  
 - 2022-2-21  
 年后第一次发货，折腾到晚上10点多才发走（汉森大朗站），希望一切ok。  
+- 2022-2-17  
+[艾默生：我们优雅地享用我们的正餐，血腥的屠宰场被精心地隐藏起来](https://www.sohu.com/a/325084396_689357)  
 - 2022-2-16  
 Excel的行列即坐标，match+index  
 - 2022-2-13  
