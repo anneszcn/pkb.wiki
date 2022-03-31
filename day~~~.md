@@ -1,6 +1,10 @@
 <details>
 <summary>2022</summary>
 
+- 2022-3-31  
+上午10点多到大厦，发现昨天大叔拿着测温枪在门口，彼此发现，我没停留，去客香园，午饭后去体育公园水中亭小坐……16点之后又去大厦，另一个大叔紧盯着我要看绿码上的时间，否则报警……于是，离开，费劲（到处查码）回到屋……玩秦殇，得到“归隐桃源” 结局。  
+- 2022-3-30  
+午饭回来，大堂，杨和大叔（小黄岳父）在说着什么，大叔说从来没看到我绿码上的时间云云，杨赶忙叫我把快递拿上去……估计杨打小报告我没做核酸。  
 - 2022-3-26  
 [张靓颖](https://m.baidu.com/?from=844b&vit=fps#iact=wiseindex%2Ftabs%2Fnews%2Factivity%2Fnewsdetail%3D%257B%2522linkData%2522%253A%257B%2522name%2522%253A%2522iframe%252Fmib-iframe%2522%252C%2522id%2522%253A%2522feed%2522%252C%2522index%2522%253A0%252C%2522url%2522%253A%2522https%253A%252F%252Fmbd.baidu.com%252Fnewspage%252Fdata%252Flandingpage%253Fs_type%253Dnews%2526dsp%253Dwise%2526context%253D%25257B%252522nid%252522%25253A%252522news_9018505455300204118%252522%25257D%2526pageType%253D1%2526n_type%253D1%2526p_from%253D-1%2526innerIframe%253D1%2522%252C%2522isThird%2522%253Afalse%252C%2522title%2522%253Anull%257D%257D)  
 晚上去奶茶店，嘈杂不堪，心情也不好，哎！  
