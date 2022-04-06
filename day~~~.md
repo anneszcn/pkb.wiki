@@ -1,6 +1,8 @@
 <details>
 <summary>2022</summary>
 
+- 2022-4-6  
+[数组平移](https://www.cnblogs.com/vectors07/p/8312705.html)  
 - 2022-4-5  
 参照《labuladong算法小抄》，实现最长递增子列（耐心排序（纸牌））。  
 [排序](https://www.cnblogs.com/kkun/archive/2011/11/23/2260312.html)  
