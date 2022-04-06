@@ -2,7 +2,7 @@
 <summary>2022</summary>
 
 - 2022-4-6  
-[数组平移](https://www.cnblogs.com/vectors07/p/8312705.html)  
+[数组平移](https://www.cnblogs.com/vectors07/p/8312705.html)，实现第4种方法，并研究了下以前自创的第3种方法---不过，可惜的是，这两种方法背后的数学原理，却了解得不太透彻。  
 - 2022-4-5  
 参照《labuladong算法小抄》，实现最长递增子列（耐心排序（纸牌））。  
 [排序](https://www.cnblogs.com/kkun/archive/2011/11/23/2260312.html)  
