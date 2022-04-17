@@ -136,7 +136,7 @@ However bad life may seem,there is always some thing you can do,and succeed at.
 [善用佳软](https://xbeta.info)  
 - 2022-1-25  
 北仪活塞厂家发货190，后来点数，发现多发了1个……点数辛苦又邪门。  
-[老刘] (https://www.jinjugu.com/jz/5334.html)   
+[老刘](https://www.jinjugu.com/jz/5334.html)  
 - 2022-1-24  
 √￣  
 [Excel彩蛋](https://www.sohu.com/a/398409403_120099896)  
